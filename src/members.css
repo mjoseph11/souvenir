@@ -457,3 +457,14 @@
 .ad-compliments .adc-name { font-size: 56pt; color: var(--maroon); letter-spacing: 1px; line-height: 1.1; }
 .ad-compliments .adc-tag { margin-top: 0.2in; font-size: 16pt; color: #5a4e42; }
 .ad-compliments .adc-contact { font-size: 20pt; color: #333; line-height: 1.6; }
+
+/* "Scan for more pictures" QR badge on picture pages (fullpage "qr", Manoj DM 28 Nov 6:04 PM) */
+.page.framed-art .pic-qr {
+  position: absolute; z-index: 2; bottom: calc(0.72in + var(--bleed, 0in) + 0.12in);
+  display: flex; flex-direction: column; align-items: center; gap: 0.03in;
+  background: #fff; padding: 0.07in 0.07in 0.05in; border: 1.5px solid var(--gold); border-radius: 4px;
+}
+.page.framed-art .pic-qr.right { right: calc(0.12in + var(--bleed, 0in)); }
+.page.framed-art .pic-qr.left { left: calc(0.12in + var(--bleed, 0in)); }
+.page.framed-art .pic-qr img { width: 0.85in; height: 0.85in; display: block; image-rendering: pixelated; }
+.page.framed-art .pic-qr span { font-size: 7pt; line-height: 1.1; color: var(--maroon); font-weight: 600; letter-spacing: 0.3px; white-space: nowrap; }

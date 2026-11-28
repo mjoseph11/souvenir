@@ -503,7 +503,11 @@ function fullPage(f) {
   // (8.5 x 9.5 in; Manoj sizes these at 2818 x 3060 px, i.e. 8.75 in with bleed).
   if (f.title) {
     const pos = f.pos ? `;object-position:${esc(f.pos)}` : '';
-    return shell({ title: f.title, cls: f.title.length > 38 ? 'framed-art long-title' : 'framed-art', body: `    <img class="framed-img" src="${esc(f.src)}" alt="${esc(f.alt || f.title)}" style="object-fit:${esc(f.fit || 'cover')}${pos}">` });
+    // "qr": a small white "Scan for more pictures" badge over the bottom corner ("right" or "left")
+    // pointing at the church's SGMOC Pictures folder (Manoj DM 28 Nov 6:04 PM)
+    const qr = f.qr ? `
+    <div class="pic-qr ${f.qr === 'left' ? 'left' : 'right'}"><img src="images/qr/sgmoc-pictures.png" alt="QR code: SGMOC Pictures"><span>Scan for more pictures</span></div>` : '';
+    return shell({ title: f.title, cls: f.title.length > 38 ? 'framed-art long-title' : 'framed-art', body: `    <img class="framed-img" src="${esc(f.src)}" alt="${esc(f.alt || f.title)}" style="object-fit:${esc(f.fit || 'cover')}${pos}">${qr}` });
   }
   const pos = f.pos ? `;object-position:${esc(f.pos)}` : '';
   return `<div class="page full-page"${f.bg ? ` style="background:${esc(f.bg)}"` : ''}>
