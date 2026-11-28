@@ -1243,7 +1243,7 @@
     {
       "kind": "question",
       "label": "OUR PARISH: CHARTER FAMILIES",
-      "text": "p43 founding members: Manoj is still verifying three names, and sends the list to the MC and board for review this evening (Manoj DM 27 Nov 11:53 AM)",
+      "text": "p43 founding members: Manoj is still verifying three names, and sends the list to the MC and board for review this evening (Manoj DM 27 Nov 11:53 AM) — more corrections applied: Saramma Joseph (27 Nov 4:42 PM), Aleyamma (Alice) Raju (4:44 PM), Susannamma Kurian (5:30 PM), Eliamma Varghese (28 Nov 6:59 AM)",
       "waiting": "Manoj",
       "asked": "2026-11-27"
     },
@@ -1264,9 +1264,17 @@
     {
       "kind": "missing",
       "label": "MEMBER PAGE: K. T. Ninan",
-      "text": "Reji (Thomas) Ninan to send a page for his own family, in addition to this page for his parents (Manoj DM 26 Nov) — Manoj 27 Nov 11:53 AM: Rejicha will give his picture in the next couple of hours",
+      "text": "Reji (Thomas) Ninan to send a page for his own family, in addition to this page for his parents (Manoj DM 26 Nov) — Manoj 27 Nov 11:53 AM: Rejicha will give his picture in the next couple of hours — Received (Manoj DM 27 Nov 7:52 PM, corrected version 28 Nov 8:16 AM): \"Thomas Ninan & Family\" on p191, after his brother Mathew Ninan; his parents' page (p189) replaced with their latest version",
       "waiting": "Reji (Thomas) Ninan",
-      "asked": "2026-11-26"
+      "asked": "2026-11-26",
+      "done": "2026-11-28"
+    },
+    {
+      "kind": "missing",
+      "label": "SPONSOR AD: PRO Community — Manoj Chacko",
+      "text": "PRO Community ad added on p239 (Manoj DM 27 Nov 11:46 AM; 4:48 PM: the Drive Sponsorship version). Both copies are 1201x1309, about 140 dpi at full width - a larger export would print sharper. It also keeps the book even (244 pages) after Reji Ninan's own page",
+      "waiting": "Manoj",
+      "asked": "2026-11-28"
     }
   ],
   "acceptedLowres": [

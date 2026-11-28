@@ -3465,7 +3465,7 @@
       "name": "K. T. Ninan",
       "title": "K. T. Ninan & Saramma Ninan",
       "sort": "Ninan K T ",
-      "layoutNote": "Design folder \"Thomas Ninan\" (3 Nov): KTNinan.pdf, a finished page the family designed (\"Founding members, First elected trustee\"). Kept as sent, rendered at 300 dpi.",
+      "layoutNote": "Design folder \"Thomas Ninan\" (3 Nov): KTNinan.pdf, a finished page the family designed (\"Founding members, First elected trustee\"). Kept as sent, rendered at 300 dpi. 28 Nov: replaced with Reji Ninan's latest version (K.T. Ninan.pdf, via Manoj DM 27 Nov 7:52 PM: \"Please substitute My Parents page with this latest\"), rendered at 300 dpi.",
       "pages": [
         {
           "blocks": [
@@ -3482,6 +3482,29 @@
         }
       ],
       "indexName": "K. T. Ninan & Saramma Ninan"
+    },
+    {
+      "id": "thomas-ninan",
+      "name": "Thomas Ninan",
+      "title": "Thomas Ninan & Family",
+      "sort": "Ninan Thomas ",
+      "layoutNote": "Reji (Thomas) Ninan's own family page, a finished design he made (Thomas Ninan Page.pdf, corrected version via Manoj DM 28 Nov 8:16 AM; the 27 Nov 7:52 PM version is superseded). Kept as sent, rendered at 300 dpi (the picture inside is 1836 px wide, about 216 dpi).",
+      "pages": [
+        {
+          "blocks": [
+            {
+              "type": "photos",
+              "plain": true,
+              "photos": [
+                {
+                  "src": "images/members/thomas-ninan/page.jpg"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "indexName": "Thomas Ninan & Family"
     },
     {
       "id": "john-parackal",
