@@ -241,6 +241,7 @@
     {
       "id": "a-o-abraham",
       "name": "A. O. Abraham",
+      "approved": true,
       "title": "A. O. Abraham & Family",
       "pages": [
         {
@@ -908,6 +909,7 @@
     {
       "id": "mathew-thomas",
       "name": "Mathew Thomas",
+      "approved": true,
       "title": "Mathew Thomas & Family",
       "pages": [
         {
@@ -1018,6 +1020,7 @@
     {
       "id": "rajan-eappen",
       "name": "Rajan Eappen",
+      "approved": true,
       "title": "Rajan Eappen & Family",
       "pages": [
         {
@@ -1043,6 +1046,7 @@
     {
       "id": "rajan-mathew",
       "name": "Rajan Mathew",
+      "approved": true,
       "title": "Dr. Rajan Mathew & Family",
       "pages": [
         {
@@ -1075,6 +1079,7 @@
     {
       "id": "raju-sankarathil",
       "name": "Raju Sankarathil",
+      "approved": true,
       "title": "Raju Sankarathil & Family",
       "pages": [
         {
@@ -1406,6 +1411,7 @@
     {
       "id": "cherian-t-george",
       "name": "Cherian T. George",
+      "approved": true,
       "title": "Cherian T. George & Family",
       "pages": [
         {
@@ -1433,6 +1439,7 @@
     {
       "id": "george-m-mathew",
       "name": "George M. Mathew",
+      "approved": true,
       "title": "George M. Mathew & Family",
       "pages": [
         {
@@ -1493,6 +1500,7 @@
     {
       "id": "vinesh-mathew",
       "name": "Vinesh Mathew",
+      "approved": true,
       "title": "The Mathew Family",
       "pages": [
         {
@@ -1588,6 +1596,7 @@
     {
       "id": "poovathoor-koshy",
       "name": "Dr. Poovathoor Koshy",
+      "approved": true,
       "title": "Dr. Poovathoor Koshy & Mrs. Baby Koshy",
       "pages": [
         {
@@ -1674,6 +1683,7 @@
     {
       "id": "jacob-chacko",
       "name": "Jacob Chacko",
+      "approved": true,
       "title": "Jacob Chacko & Family",
       "pages": [
         {
@@ -1781,6 +1791,7 @@
     {
       "id": "korah-mani",
       "name": "Korah Mani",
+      "approved": true,
       "title": "Korah Mani & Family",
       "pages": [
         {
@@ -1803,6 +1814,7 @@
     {
       "id": "kallelil",
       "name": "Kuruvilla (Saji) Kallelil",
+      "approved": true,
       "title": "Saji and Glory's Family",
       "pages": [
         {
@@ -2012,6 +2024,7 @@
     {
       "id": "samuel-daniel",
       "name": "Samuel Daniel",
+      "approved": true,
       "title": "Samuel Daniel & Family",
       "pages": [
         {
@@ -2043,6 +2056,7 @@
     {
       "id": "varughese-p-issac",
       "name": "Varughese P. Issac",
+      "approved": true,
       "title": "Varughese P. Issac & Family",
       "pages": [
         {
@@ -2219,6 +2233,7 @@
     {
       "id": "yohannan-sankarathil",
       "name": "Yohannan Sankarathil",
+      "approved": true,
       "title": "Yohannan Sankarathil & Family",
       "pages": [
         {
@@ -2322,6 +2337,7 @@
       "id": "paul-varki-memorial",
       "clergyOrder": 5,
       "name": "Rev. Fr. Dr. Paul Varki",
+      "approved": true,
       "title": "Rev. Fr. Dr. Paul Varki",
       "pages": [
         {
@@ -2405,6 +2421,7 @@
       "id": "cherian-mani",
       "clergyOrder": 6,
       "name": "Cherian Mani",
+      "approved": true,
       "title": "Cherian Mani & Family",
       "sort": "Mani Cherian ",
       "layoutNote": "Design folder \"Cherian Mani\". Manoj, 9 Nov 11:24pm: Shemachen and Kochamma as the main photo, all seven photos as a collage (two rows of prints). 10 Nov: main photo ~15% smaller.",
@@ -2662,6 +2679,7 @@
     {
       "id": "v-s-mathew",
       "name": "V. S. Mathew",
+      "approved": true,
       "title": "V. S. Mathew & Family",
       "pages": [
         {
@@ -2720,6 +2738,7 @@
     {
       "id": "thomas-o-abraham",
       "name": "Thomas O. Abraham",
+      "approved": true,
       "title": "Thomas O. Abraham & Family",
       "pages": [
         {
@@ -2791,6 +2810,7 @@
     {
       "id": "thomas-m-george",
       "name": "Thomas M. George",
+      "approved": true,
       "title": "Thomas M. George & Family",
       "pages": [
         {
@@ -2852,6 +2872,7 @@
     {
       "id": "mathew-kandathil",
       "name": "Mathew Kandathil",
+      "approved": true,
       "sort": "Kandathil Mathew ",
       "title": "Dr. Mathew Kandathil & Family",
       "pages": [
@@ -2889,6 +2910,7 @@
     {
       "id": "punnoose-mathai",
       "name": "Punnoose Mathai",
+      "approved": true,
       "title": "Punnoose Mathai & Family",
       "pages": [
         {
@@ -3211,6 +3233,7 @@
     {
       "id": "paul-c-mathai",
       "name": "Paul C Mathai",
+      "approved": true,
       "title": "Paul C Mathai & Family",
       "sort": "Mathai Paul C ",
       "pages": [
@@ -3409,6 +3432,7 @@
     {
       "id": "tv-philip",
       "name": "Dr. T. V. Philip",
+      "approved": true,
       "title": "Dr. T. V. Philip & Family",
       "sort": "Philip T V ",
       "layoutNote": "Design folder \"Dr. T.V Philip\" (26 Oct): one Word file with the text and 6 photos, all small (at most 713 px). All six photos (the family asked for the second graveside one, 7 Nov). One page, as the family asked (Manoj, 6 Nov).",
@@ -3560,6 +3584,7 @@
     {
       "id": "mathews-thomas",
       "name": "Mathews Thomas (Bijoy)",
+      "approved": true,
       "title": "Mathews Thomas (Bijoy) & Family",
       "sort": "Thomas Mathews ",
       "layoutNote": "Google Doc in the Design folder: the icon and two lines of text, no family photo.",
@@ -3631,6 +3656,7 @@
     {
       "id": "shajan-mathew",
       "name": "Shajan Mathew",
+      "approved": true,
       "title": "Shajan Mathew & Family",
       "pages": [
         {
@@ -3694,6 +3720,7 @@
     {
       "id": "sumod-abraham",
       "name": "Sumod Abraham",
+      "approved": true,
       "title": "Sumod Abraham & Family",
       "sort": "Abraham Sumod ",
       "pages": [
@@ -4181,6 +4208,7 @@
     {
       "id": "raju-m-varghese",
       "name": "Raju M. Varghese",
+      "approved": true,
       "title": "Raju M. Varghese & Family",
       "sort": "Varghese Raju M ",
       "layoutNote": "14 Nov: write-up \"Raju M. Varghese Message.txt\" placed below the photo (Manoj). Design folder (12 Oct): one photo at the root; the \"others\" subfolder is left out, like old/.",
@@ -4235,6 +4263,7 @@
     {
       "id": "jiji-philip",
       "name": "Joseph (Jiji) Philip",
+      "approved": true,
       "title": "Joseph (Jiji) Philip & Family",
       "sort": "Philip Joseph Jiji ",
       "layoutNote": "The verse came as a screenshot of Proverbs 3:5–6.",
@@ -4292,6 +4321,7 @@
     {
       "id": "rajan-m-thomas",
       "name": "Dr. Rajan M. Thomas",
+      "approved": true,
       "title": "Dr. Rajan M. Thomas & Family",
       "sort": "Thomas Rajan M ",
       "pages": [
@@ -4328,6 +4358,7 @@
     {
       "id": "james-chacko",
       "name": "James Chacko",
+      "approved": true,
       "title": "James Chacko & Family",
       "sort": "Chacko John 3",
       "sortNote": "Manoj asked for the Chacko pages to run John, Manoj, James.",
@@ -4451,6 +4482,7 @@
     {
       "id": "mathew-abraham",
       "name": "Mathew Abraham",
+      "approved": true,
       "title": "Mathew Abraham & Family",
       "sort": "Abraham Mathew ",
       "layoutNote": "Design folder \"Mathew Abraham\" (Manoj, 9 Nov): Mathew and Sheeja's photo, sent earlier via Sumod; no text.",
@@ -4501,6 +4533,7 @@
     {
       "id": "kurian-p-varghese",
       "name": "Kurian P. Varghese",
+      "approved": true,
       "title": "Kurian P. Varghese & Family",
       "sort": "Varghese Kurian P. ",
       "layoutNote": "14 Nov (Molsey/Manoj, Design/Kurian P. Varghese): Becky's (Rebecca Kurian) testimony; St. Mary icon and DAISY Award photo on half the page, testimony on the other; family photo from her own layout.",
@@ -4571,6 +4604,7 @@
     {
       "id": "thomas-k-abraham",
       "name": "Thomas K Abraham",
+      "approved": true,
       "title": "Thomas K Abraham & Family",
       "sort": "Abraham Thomas K",
       "sourceNote": "Drive Design/Thomas K Abraham (15 Nov): photo + 'Renny Thomas message.txt'. Text as written.",
