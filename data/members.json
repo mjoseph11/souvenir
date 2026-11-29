@@ -2467,6 +2467,7 @@
     {
       "id": "baboo-george",
       "name": "Baboo George",
+      "approved": true,
       "title": "Baboo George & Family",
       "pages": [
         {
@@ -2492,7 +2493,6 @@
           ]
         }
       ],
-      "pending": true,
       "sort": "George Baboo ",
       "indexName": "Baboo George & Family"
     },
@@ -2571,6 +2571,7 @@
     {
       "id": "p-v-thomas",
       "name": "P. V. Thomas",
+      "approved": true,
       "title": "P. V. Thomas & Family",
       "pages": [
         {
@@ -2606,7 +2607,6 @@
           ]
         }
       ],
-      "pending": true,
       "sort": "Thomas P. V. ",
       "indexName": "P. V. Thomas & Family",
       "layoutNote": "20 Nov (Molsey 4:28 PM): daughter and son-in-law Tom Philip & Susan Philip added as the 3rd row; commas added to the last sentence."
