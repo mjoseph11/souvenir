@@ -173,7 +173,7 @@
             {
               "type": "article",
               "photo": {
-                "src": "images/members/mathewkutty-kurian/photo1-crop.jpg"
+                "src": "images/members/mathewkutty-kurian/photo1-crop2.jpg"
               },
               "text": "The Mathew family has been members of this church since 1989. Our journey with the church has been profoundly meaningful, deeply rooted in the teachings of the Orthodox faith. The church community has enriched our lives through its love, guidance, and shared values, fostering a stronger connection with God and one another. We are deeply grateful for the blessings and sense of belonging we have found within this community.",
               "sign": "The Mathewkutty Kurian Family",
@@ -188,7 +188,7 @@
       ],
       "title": "Mathewkutty Kurian & Family",
       "indexName": "Mathewkutty Kurian & Family",
-      "layoutNote": "26 Nov (Manoj DM): side photo cropped below the feet (photo1-crop.jpg) and bigger; at 4.4in tall it is about 150 dpi, the most it can take."
+      "layoutNote": "26 Nov (Manoj DM): side photo cropped below the feet (photo1-crop.jpg) and bigger; at 4.4in tall it is about 150 dpi, the most it can take. 29 Nov (Manoj DM 10:37 AM: \"cropped image section came on the right side top\"): trimmed 14px off the right edge (photo1-crop2.jpg) to remove the picture-frame edge and wall decoration at the top right; heads untouched."
     },
     {
       "id": "thomas-paul",
@@ -2501,7 +2501,8 @@
               },
               "text": "My Mummy is the most beautiful person in the whole world: not only her looks from outside but internally her patience and her unconditional love has made me call her, my Queen, my Angel.",
               "big": true,
-              "textWidth": "2.6in"
+              "textWidth": "2.6in",
+              "textLeft": "0.5in"
             }
           ]
         }
@@ -2509,7 +2510,7 @@
       "pending": true,
       "sort": "Joy Blossom ",
       "indexName": "Blossom Joy & Family",
-      "layoutNote": "26 Nov (Manoj DM): writing narrower and larger to fill the space beside the photo."
+      "layoutNote": "26 Nov (Manoj DM): writing narrower and larger to fill the space beside the photo. 29 Nov (Manoj DM 10:36 AM: \"move text more left\"): writing placed next to the photo, away from the floral border."
     },
     {
       "id": "v-c-thomas",

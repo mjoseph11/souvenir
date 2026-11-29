@@ -178,7 +178,8 @@ const BLOCKS = {
     }
     // "big": larger writing; "textWidth": narrower writing, centred in its column
     // (Blossom Joy, Manoj 26 Nov: "reduce the text section width ... increase text size").
-    const tw = b.textWidth ? ` style="max-width:${esc(b.textWidth)};margin:0 auto"` : '';
+    // "textLeft": a length; the writing moves that far left, away from the border art (Blossom Joy, Manoj 29 Nov: "move text more left").
+    const tw = b.textWidth ? ` style="max-width:${esc(b.textWidth)};margin:${b.textLeft ? `0 ${esc(b.textLeft)} 0 auto` : '0 auto'}"` : '';
     return `<div class="m-side${b.big ? ' big' : ''}"${grow}><div class="m-photos">${figure(b.photo, ctx.alt)}</div><div class="m-text center italic bare"${tw}>${body}</div></div>`;
   },
   names: (b) => `<p class="m-names">${lines(b.text).map(esc).join('<br>')}</p>`,
