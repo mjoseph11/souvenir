@@ -3,6 +3,13 @@
   "items": [
     {
       "kind": "missing",
+      "label": "OUR PARISH HISTORY",
+      "text": "Manoj 29 Nov 9:54 PM: add Late Very Rev. Fr. K. V. Joseph Ramban as the person who helped get the relic from Parumala (Pilgrimage of Faith, Holy Relics paragraph) - line from Manoj to come",
+      "waiting": "Manoj",
+      "asked": "2026-11-29"
+    },
+    {
+      "kind": "missing",
       "label": "MEMBER PAGE: Saji Thomas",
       "text": "p215: the picture is a phone screenshot (both Drive copies) - the arrow tab at the bottom left shows; original photo asked for in the Member Pages group 29 Nov. Black strips top and bottom trimmed.",
       "waiting": "Saji Thomas family",
@@ -18,16 +25,18 @@
     {
       "kind": "question",
       "label": "OUR PARISH: PAST TRUSTEES & SECRETARIES",
-      "text": "p44: Biju Mani suggests one line for 1984 (two rows look like a typo) - \"John P John / V.S Mathew\", \"Varghese M Varghese / K.M Mani\"? Asked Manoj 29 Nov",
+      "text": "p44: Biju Mani suggests one line for 1984 (two rows look like a typo) - \"John P John / V.S Mathew\", \"Varghese M Varghese / K.M Mani\"? Asked Manoj 29 Nov Manoj 9:50 PM: two rows by design - the first is the St. Thomas church pair, the second the newly formed St. Gregorios church pair. Left as is.",
       "waiting": "Manoj",
-      "asked": "2026-11-29"
+      "asked": "2026-11-29",
+      "done": "2026-11-29"
     },
     {
       "kind": "question",
       "label": "MEMORIAL PAGES",
-      "text": "Biju Mani: header and footer color differs - dark on p8, p9, p55, p56, p106, p151, p216; maroon on p140 and p183, also titled In Loving Memory. Asked Manoj 29 Nov whether to make p140 and p183 dark. (p106 tablecloth around the old photo cropped out 29 Nov.)",
+      "text": "Biju Mani: header and footer color differs - dark on p8, p9, p55, p56, p106, p151, p216; maroon on p140 and p183, also titled In Loving Memory. Asked Manoj 29 Nov whether to make p140 and p183 dark. (p106 tablecloth around the old photo cropped out 29 Nov.) Manoj 29 Nov 9:50 PM: agreed - p140 and p183 made dark.",
       "waiting": "Manoj",
-      "asked": "2026-11-29"
+      "asked": "2026-11-29",
+      "done": "2026-11-29"
     },
     {
       "kind": "question",
@@ -46,9 +55,10 @@
     {
       "kind": "question",
       "label": "MEMBER PAGE: Easo Thomas",
-      "text": "Title \"Easo & Susamma Thomas\": no title request found (the family sent both names, 10 Nov) - to be confirmed with Manoj when the family approves the page",
+      "text": "Title \"Easo & Susamma Thomas\": no title request found (the family sent both names, 10 Nov) - to be confirmed with Manoj when the family approves the page Manoj 9:46 PM: keep both names, as he gave them.",
       "waiting": "Manoj",
-      "asked": "2026-11-29"
+      "asked": "2026-11-29",
+      "done": "2026-11-29"
     },
     {
       "kind": "question",

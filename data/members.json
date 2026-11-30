@@ -1351,6 +1351,7 @@
       "title": "In Loving Memory",
       "pages": [
         {
+          "dark": true,
           "blocks": [
             {
               "type": "photos",
@@ -2179,6 +2180,7 @@
       "title": "In Loving Memory",
       "pages": [
         {
+          "dark": true,
           "blocks": [
             {
               "type": "photos",
