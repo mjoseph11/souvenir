@@ -2,6 +2,13 @@
   "_comment": "Open items the status page (status.html, built by scripts/status.js) cannot find by itself. Placeholder pages, 'Photo' circles and low-resolution pictures are found automatically from index.html; list here only what needs a person to answer or send. 'label' is the page's PAGE label in index.html (its number is looked up at build time). Set \"done\": \"<date>\" to move an item to Recently done instead of deleting it.",
   "items": [
     {
+      "kind": "question",
+      "label": "SPONSOR AD: E. O. John, CPA",
+      "text": "p237: larger copy of the ad asked for (1199x1312, about 140 dpi), and phone, fax, email and address to be checked by her",
+      "waiting": "Manoj",
+      "asked": "2026-11-30"
+    },
+    {
       "kind": "missing",
       "label": "OUR PARISH HISTORY",
       "text": "Manoj 29 Nov 9:54 PM: add Late Very Rev. Fr. K. V. Joseph Ramban as the person who helped get the relic from Parumala (Pilgrimage of Faith, Holy Relics paragraph) - line from Manoj to come. Line sent to Manoj, \"That works\" (29 Nov 10:46 PM) - added on p38",
@@ -866,10 +873,11 @@
     },
     {
       "kind": "missing",
-      "label": "SPONSOR AD: CPA (placeholder)",
-      "text": "CPA ad (p237) still not received - promised by Saji for 19 Nov; the page is a placeholder, now named just 'CPA' in the book and Index (Mathew 22 Nov)",
+      "label": "SPONSOR AD: E. O. John, CPA",
+      "text": "CPA ad on p237 (Manoj 30 Nov 8:54 AM: made for her, she was ok with it), listed as 'E. O. John, CPA'",
       "asked": "2026-11-19",
-      "waiting": "Saji"
+      "waiting": "Saji",
+      "done": "2026-11-30"
     },
     {
       "kind": "question",
@@ -1347,9 +1355,10 @@
     {
       "kind": "missing",
       "label": "SPONSOR AD: PRO Community — Manoj Chacko",
-      "text": "PRO Community ad on p239: Manoj's new copy (30 Nov 12:07 AM, WhatsApp, 1312x1425) is in - address spelled correctly and the QR code reads (it did not on the earlier copy). Full size file with the corrected address asked for; the 2625x2850 one on Drive still reads PROCOMMUNITYPLATFFORM.COM",
+      "text": "PRO Community ad on p239: Manoj's new copy (30 Nov 12:07 AM, WhatsApp, 1312x1425) is in - address spelled correctly and the QR code reads (it did not on the earlier copy). Full size file with the corrected address asked for; the 2625x2850 one on Drive still reads PROCOMMUNITYPLATFFORM.COM. 30 Nov 8:54 AM: full size corrected file (2625x2850) uploaded by Manoj and in the book",
       "waiting": "Manoj",
-      "asked": "2026-11-30"
+      "asked": "2026-11-30",
+      "done": "2026-11-30"
     },
     {
       "kind": "question",
