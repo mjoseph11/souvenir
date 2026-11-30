@@ -2,6 +2,13 @@
   "_comment": "Open items the status page (status.html, built by scripts/status.js) cannot find by itself. Placeholder pages, 'Photo' circles and low-resolution pictures are found automatically from index.html; list here only what needs a person to answer or send. 'label' is the page's PAGE label in index.html (its number is looked up at build time). Set \"done\": \"<date>\" to move an item to Recently done instead of deleting it.",
   "items": [
     {
+      "kind": "question",
+      "label": "SUNDAY SCHOOL p57",
+      "text": "Biju Mani (29 Nov 8:46 PM): Reny Biju's term split in two lines like Shainey Jacob's - 2016-2019 (Jessy Mathai, James Varughese) and 2019-2020 (Shainey Jacob, Jinu John); Babu Kappil changed to John Kappil (the only place left; the book was searched)",
+      "asked": "2026-11-29",
+      "done": "2026-11-29"
+    },
+    {
       "kind": "missing",
       "label": "MESSAGE: TRUSTEE",
       "text": "Reji (Thomas) Ninan's picture for the Trustee's message (p. 16) - Reji is looking for one (Manoj, 18 Nov 8:19 PM); Suchin will take his photo this Sunday (9:48 PM) - Mathew reminded Suchin (22 Nov). Suchin took the photo on 22 Nov (Manoj, group 11:36 PM); waiting for the file. — Suchin sent it 24 Nov 10:00 AM; now on p16",
@@ -414,7 +421,7 @@
     },
     {
       "kind": "missing",
-      "text": "Member proofs: 100 of 134 families approved in the book (29 Nov: 36 more synced from the proof tracker's Approved column, incl. Baboo George and P. V. Thomas, whose old Pending review flag is cleared), so 31 pages still carry the \"Proof copy\" tag and 4 say Pending review (Blossom Joy, Thomas Mammen, Kaleeckal Family). Tracker row Binu Philip (Approved) matches no page - asked Manoj 29 Nov (John M. Thondiyathu is Thankamoni John, approved). Manoj's spreadsheet tracks sending and approvals (19 Nov: 28 still to send; Molsey and another member helping) - send approvals as they come in so the tag can be removed",
+      "text": "Member proofs: 101 of 134 families approved in the book (29 Nov: Jiji Koshy marked approved by Mathew, plus 36 more synced from the proof tracker's Approved column, incl. Baboo George and P. V. Thomas, whose old Pending review flag is cleared), so 30 pages still carry the \"Proof copy\" tag and 4 say Pending review (Blossom Joy, Thomas Mammen, Kaleeckal Family). Tracker row Binu Philip (Approved) matches no page - asked Manoj 29 Nov (John M. Thondiyathu is Thankamoni John, approved). Manoj's spreadsheet tracks sending and approvals (19 Nov: 28 still to send; Molsey and another member helping) - send approvals as they come in so the tag can be removed",
       "waiting": "Editorial board",
       "asked": "2026-11-19"
     },
