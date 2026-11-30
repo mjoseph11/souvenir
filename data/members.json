@@ -129,7 +129,7 @@
               "type": "photos",
               "photos": [
                 {
-                  "src": "images/members/mani-p-abraham/photo.jpeg"
+                  "src": "images/members/mani-p-abraham/photo-crop.jpg"
                 }
               ]
             },
@@ -1617,7 +1617,7 @@
               "type": "photos",
               "photos": [
                 {
-                  "src": "images/members/dr-poovathoor-koshy/pic-2.jpg"
+                  "src": "images/members/dr-poovathoor-koshy/pic-2-crop.jpg"
                 }
               ]
             },
@@ -2065,7 +2065,7 @@
               "type": "photos",
               "photos": [
                 {
-                  "src": "images/members/varughese-p-issac/57081.jpg"
+                  "src": "images/members/varughese-p-issac/57081-crop.jpg"
                 }
               ]
             },
@@ -3146,7 +3146,7 @@
               "type": "photos",
               "photos": [
                 {
-                  "src": "images/members/saji-thomas/photo.jpg"
+                  "src": "images/members/saji-thomas/photo-crop.jpg"
                 }
               ]
             },
@@ -3205,11 +3205,11 @@
             {
               "type": "photos",
               "arrange": "row",
-              "grow": 0.27,
+              "grow": 0.22,
               "photos": [
                 {
-                  "src": "images/members/jiji-koshy/old-photo-1.jpg",
-                  "flex": 1.613
+                  "src": "images/members/jiji-koshy/old-photo-1-crop.jpg",
+                  "flex": 1.598
                 },
                 {
                   "src": "images/members/jiji-koshy/old-photo-2.jpg",
@@ -3245,7 +3245,7 @@
               "grow": 1,
               "photos": [
                 {
-                  "src": "images/members/paul-c-mathai/pic-1.jpg"
+                  "src": "images/members/paul-c-mathai/pic-1-crop.jpg"
                 }
               ]
             },

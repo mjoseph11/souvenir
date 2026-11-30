@@ -2,6 +2,48 @@
   "_comment": "Open items the status page (status.html, built by scripts/status.js) cannot find by itself. Placeholder pages, 'Photo' circles and low-resolution pictures are found automatically from index.html; list here only what needs a person to answer or send. 'label' is the page's PAGE label in index.html (its number is looked up at build time). Set \"done\": \"<date>\" to move an item to Recently done instead of deleting it.",
   "items": [
     {
+      "kind": "missing",
+      "label": "MEMBER PAGE: Saji Thomas",
+      "text": "p215: the picture is a phone screenshot (both Drive copies) - the arrow tab at the bottom left shows; original photo asked for in the Member Pages group 29 Nov. Black strips top and bottom trimmed.",
+      "waiting": "Saji Thomas family",
+      "asked": "2026-11-29"
+    },
+    {
+      "kind": "missing",
+      "label": "MGOCSM / YOUTH LEAGUE",
+      "text": "p80, top row, second picture: \"10 Years Ago\" phone label on it - original asked for in the Member Pages group 29 Nov",
+      "waiting": "Member Pages group",
+      "asked": "2026-11-29"
+    },
+    {
+      "kind": "question",
+      "label": "OUR PARISH: PAST TRUSTEES & SECRETARIES",
+      "text": "p44: Biju Mani sent a picture of the table without words (29 Nov 9:07 PM) - asked whether it is the names, the years or the spacing; initials are spaced differently (K.T.Ninan, V.S Mathew) and some names wrap",
+      "waiting": "Biju Mani",
+      "asked": "2026-11-29"
+    },
+    {
+      "kind": "question",
+      "label": "MEMBER PAGE: Mani P. Abraham",
+      "text": "p106: Biju Mani sent a picture of the page without words (29 Nov 9:03 PM) - tablecloth around the old photo cropped out; asked if that is what was meant",
+      "waiting": "Biju Mani",
+      "asked": "2026-11-29"
+    },
+    {
+      "kind": "question",
+      "label": "MEMBER PAGES",
+      "text": "Whole book looked at for photo edges like p106's (Mathew 29 Nov): p132 white frame and 'AI-generated content' mark, p154 white strips, p172 print edge and mark, p155 dark edge, all trimmed; p155 row made shorter so no white shows around the three pictures",
+      "asked": "2026-11-29",
+      "done": "2026-11-29"
+    },
+    {
+      "kind": "question",
+      "label": "OUR CHURCH FAMILY",
+      "text": "Alex (email): page 242 layout - Mathew replied by email 29 Nov",
+      "waiting": "Alex",
+      "asked": "2026-11-29"
+    },
+    {
       "kind": "question",
       "label": "MEMBER PAGE: Easo Thomas",
       "text": "Title \"Easo & Susamma Thomas\": no title request found (the family sent both names, 10 Nov) - to be confirmed with Manoj when the family approves the page",
