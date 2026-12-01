@@ -1441,6 +1441,33 @@
       "label": "MINISTRY: SUNDAY SCHOOL (11 of 11)",
       "text": "Sunday School teachers picture on the last Sunday School page (p69) (Manoj 30 Nov 7:27 PM)",
       "done": "2026-11-30"
+    },
+    {
+      "kind": "missing",
+      "label": "MISSION BOARD (1 of 9)",
+      "text": "2026 pictures (6 to 9) for a new picture page. Manoj asked the mission group (30 Nov 10:31 PM). New 16-page layout (book 250, approved by Manoj 10:15 PM) goes in when they come. Thanksgiving stage group picture received from Suchin 10:33 PM",
+      "waiting": "Manoj",
+      "asked": "2026-11-30"
+    },
+    {
+      "kind": "question",
+      "label": "MISSION BOARD (1 of 9)",
+      "text": "Thanksgiving group picture: from the November 18 meal at Snyder-Girotti or a gathering at the church? Needed for the caption",
+      "waiting": "Suchin",
+      "asked": "2026-11-30"
+    },
+    {
+      "kind": "question",
+      "label": "",
+      "text": "Thankamoni John page (p142): sample with the page name Thankamoni John & Family sent to the group 30 Nov; Molsey to ask Thankamoni. Page in the book unchanged until then",
+      "waiting": "Molsey",
+      "asked": "2026-11-30"
+    },
+    {
+      "kind": "fixed",
+      "label": "",
+      "text": "Picture pages no longer cover the gold line of the footer: p28-29, 74-75, 82 and 95-97 (Manoj 30 Nov 10:15 PM)",
+      "done": "2026-11-30"
     }
   ],
   "acceptedLowres": [
