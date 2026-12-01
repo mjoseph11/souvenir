@@ -11,9 +11,10 @@
     {
       "kind": "question",
       "label": "",
-      "text": "\"Milestone pictures\" folder (Manoj 1 Dec 12:16 PM): advice to leave out - five of eight are 276-363 px wide, and the book is even at 250",
+      "text": "\"Milestone pictures\" folder (Manoj 1 Dec 12:16 PM): advice to leave out - five of eight are 276-363 px wide, and the book is even at 250 - Mathew 1 Dec 3:30 PM: three clear ones (monument, two of the cemetery project) used in the p49 sample. Superseded by the p49 item",
       "waiting": "Manoj",
-      "asked": "2026-12-01"
+      "asked": "2026-12-01",
+      "done": "2026-12-01"
     },
     {
       "kind": "question",
@@ -82,7 +83,7 @@
     {
       "kind": "question",
       "label": "SPONSOR AD: E. O. John, CPA",
-      "text": "p239: larger copy of the ad asked for (1199x1312, about 140 dpi), and phone, fax, email and address to be checked by her",
+      "text": "p243: larger copy of the ad asked for (1199x1312, about 140 dpi), and phone, fax, email and address to be checked by her",
       "waiting": "Manoj",
       "asked": "2026-11-30"
     },
@@ -135,7 +136,7 @@
     {
       "kind": "question",
       "label": "OUR CHURCH FAMILY",
-      "text": "Alex (email): page 242 layout - Mathew replied by email 29 Nov",
+      "text": "Alex (email): page 242 layout (number as of 29 Nov) - Mathew replied by email 29 Nov",
       "waiting": "Alex",
       "asked": "2026-11-29"
     },
@@ -363,8 +364,8 @@
     },
     {
       "kind": "missing",
-      "label": "MISSION BOARD (6 of 12)",
-      "text": "Larger original of \"Winter Coat Drive, 2020\" (p91; prints below 150 dpi). The Sock Drive picture is no longer used in Manoj's version",
+      "label": "MISSION BOARD (8 of 12)",
+      "text": "Larger original of \"Winter Coat Drive, 2020\" (p93; prints below 150 dpi). The Sock Drive picture is no longer used in Manoj's version",
       "waiting": "Silvi Chacko",
       "asked": "2026-11-18"
     },
@@ -420,11 +421,11 @@
       "done": "2026-11-20"
     },
     {
-      "kind": "missing",
-      "text": "Picture pages: Our Parish in Pictures (p49) still to do in the full-space style (MMVS and Golden Jubilee in Pictures done) - asked Manoj whether he is sending new full-size collages - Shiju has the selected pictures (Manoj 9:37 PM)",
-      "asked": "2026-11-18",
-      "waiting": "Shiju",
-      "label": ""
+      "kind": "question",
+      "text": "p49 is still blank. Sample picture page (four groundbreaking pictures from May 27, 2007, the monument and two of the cemetery project) sent to the group 1 Dec 3:30 PM: okay to use, and what should the caption say for the two cemetery project pictures? Keeps the book at 250 pages",
+      "asked": "2026-12-01",
+      "waiting": "Manoj",
+      "label": "OUR PARISH IN PICTURES"
     },
     {
       "kind": "missing",
@@ -535,7 +536,7 @@
     },
     {
       "kind": "missing",
-      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 240 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF",
+      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 244 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF",
       "waiting": "Thomas Joseph",
       "asked": "2026-11-19",
       "label": "SPONSOR AD: Fluitron — Thomas Joseph"
@@ -1057,7 +1058,7 @@
     {
       "kind": "question",
       "label": "",
-      "text": "p182 memorial frame stretched taller than on the other memorial pages - Manoj 23 Nov 11:42 PM: that is what the family asked for; Suchin to confirm",
+      "text": "p186 (Shajan Mathew) memorial frame stretched taller than on the other memorial pages - Manoj 23 Nov 11:42 PM: that is what the family asked for; Suchin to confirm",
       "waiting": "Suchin",
       "asked": "2026-11-22"
     },
@@ -1498,11 +1499,10 @@
     },
     {
       "kind": "question",
-      "label": "",
-      "text": "Thankamoni John page (p142): sample with the page name Thankamoni John & Family sent to the group 30 Nov; Molsey to ask Thankamoni. Page in the book unchanged until then - Molsey 1 Dec 12:26 PM: keep the current page, add \"In Loving Memory of John M. Thondiyathu\". Done, same pictures larger",
+      "label": "MEMBER PAGE: Thankamoni John",
+      "text": "Thankamoni John page (now p146): sample with the page name Thankamoni John & Family sent to the group 30 Nov; Molsey to ask Thankamoni. Page in the book unchanged until then - Molsey 1 Dec 12:26 PM: keep the current page, add \"In Loving Memory of John M. Thondiyathu\". Done, same pictures larger. Page sent to the group 1 Dec 5:52 PM; Molsey 5:55 PM: may come back with some changes, checking with the family",
       "waiting": "Molsey",
-      "asked": "2026-11-30",
-      "done": "2026-12-01"
+      "asked": "2026-11-30"
     },
     {
       "kind": "fixed",
