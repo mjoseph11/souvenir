@@ -105,7 +105,7 @@
     },
     {
       "kind": "missing",
-      "label": "MGOCSM / YOUTH LEAGUE",
+      "label": "MINISTRY: MGOCSM — IN PICTURES",
       "text": "p82, top row, second picture: \"10 Years Ago\" phone label on it - original asked for in the Member Pages group 29 Nov",
       "waiting": "Member Pages group",
       "asked": "2026-11-29"
@@ -425,7 +425,7 @@
       "text": "p49 is still blank. Sample picture page (four groundbreaking pictures from May 27, 2007, the monument and two of the cemetery project) sent to the group 1 Dec 3:30 PM: okay to use, and what should the caption say for the two cemetery project pictures? Keeps the book at 250 pages",
       "asked": "2026-12-01",
       "waiting": "Manoj",
-      "label": "OUR PARISH IN PICTURES"
+      "label": "PLACEHOLDER: Our Parish"
     },
     {
       "kind": "missing",
@@ -1417,9 +1417,10 @@
     {
       "kind": "missing",
       "label": "MINISTRY: SUNDAY SCHOOL (11 of 11)",
-      "text": "A full-page Sunday School picture to fill the empty space - Manoj to find one and send",
+      "text": "A full-page Sunday School picture to fill the empty space - Manoj to find one and send - filled with the Sunday School teachers picture (Manoj 30 Nov 7:27 PM)",
       "waiting": "Manoj",
-      "asked": "2026-11-26"
+      "asked": "2026-11-26",
+      "done": "2026-11-30"
     },
     {
       "kind": "question",
@@ -1509,6 +1510,72 @@
       "label": "",
       "text": "Picture pages no longer cover the gold line of the footer: p28-29, 74-75, 82 and 95-97 (Manoj 30 Nov 10:15 PM)",
       "done": "2026-11-30"
+    },
+    {
+      "kind": "fixed",
+      "label": "MEMBER PAGE: Thankamoni John",
+      "text": "\"In Loving Memory of John M. Thondiyathu\" added at the top; same seven pictures, larger to fill the page (Molsey 1 Dec 12:26 PM)",
+      "done": "2026-12-01"
+    },
+    {
+      "kind": "fixed",
+      "label": "MISSION BOARD (1 of 12)",
+      "text": "Mission Board re-laid on 16 pages, pp 86-101, with larger pictures that are not cut off, and a 2026 picture page (p101); book now 250 pages (Manoj 30 Nov 10:15 PM, 1 Dec 12:14 PM)",
+      "done": "2026-12-01"
+    },
+    {
+      "kind": "fixed",
+      "label": "MEMBER PAGES",
+      "text": "Proof tracker approvals brought into the book: 36 families added on 29 Nov, plus Jiji Koshy (Mathew) - 101 of 134 approved, Proof copy tags off",
+      "done": "2026-11-29"
+    },
+    {
+      "kind": "fixed",
+      "label": "OUR PARISH: CHARTER FAMILIES",
+      "text": "p43 name corrections from Manoj: Saramma Joseph, Aleyamma (Alice) Raju, Susannamma Kurian, Eliamma Varghese (27-28 Nov)",
+      "done": "2026-11-28"
+    },
+    {
+      "kind": "fixed",
+      "label": "PICTURES: GOLDEN JUBILEE — PUBLIC MEETING",
+      "text": "\"Scan for more pictures\" QR code to the SGMOC Pictures folder added on the last Golden Jubilee picture page, now p56 (Manoj DM 28 Nov 6:04 PM)",
+      "done": "2026-11-28"
+    },
+    {
+      "kind": "fixed",
+      "label": "IN MEMORIAM: CHURCH MEMBERS",
+      "text": "In Memoriam members page built from the list received 24 Nov: clergy first, then names A-Z by surname. Corrections made 24-25 Nov; the page is still to be rechecked against the final list",
+      "done": "2026-11-24"
+    },
+    {
+      "kind": "fixed",
+      "label": "MEMBER PAGES",
+      "text": "Member article titles wrap in balanced lines, with no word left alone on the second line",
+      "done": "2026-11-24"
+    },
+    {
+      "kind": "fixed",
+      "label": "",
+      "text": "Three borderline pictures shown slightly smaller so they print at 150 dpi: Torresdale church, Bensalem 5k, Project Linus (low-quality list 12 to 9)",
+      "done": "2026-11-22"
+    },
+    {
+      "kind": "fixed",
+      "label": "",
+      "text": "Manoj (18 Nov): Makarios and Barnabas Thirumeni on full pages after Parumala Thirumeni; Our Sanctuary and the combined Diocesan Fathers page removed; State Rep. Tomlinson certificate removed and the dignitaries documents enlarged",
+      "done": "2026-11-18"
+    },
+    {
+      "kind": "fixed",
+      "label": "",
+      "text": "History articles: bylines added, pictures paired and enlarged to close the blank space (Manoj and Mathew 18 Nov)",
+      "done": "2026-11-18"
+    },
+    {
+      "kind": "fixed",
+      "label": "",
+      "text": "Print file: all fonts embedded; gold rules on the icon pages now show; long portrait titles clear of the safety margin (Manoj 17-18 Nov)",
+      "done": "2026-11-18"
     }
   ],
   "acceptedLowres": [
