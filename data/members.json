@@ -2177,7 +2177,7 @@
       "id": "thankamoni-john",
       "approved": true,
       "name": "Thankamoni John",
-      "title": "In Loving Memory",
+      "title": "In Loving Memory of John M. Thondiyathu",
       "pages": [
         {
           "dark": true,
@@ -2185,50 +2185,60 @@
             {
               "type": "photos",
               "arrange": "row",
-              "grow": 1,
+              "grow": 2.541,
               "photos": [
                 {
-                  "src": "images/members/thankamoni-john/pic-1.jpg"
+                  "src": "images/members/thankamoni-john/pic-1.jpg",
+                  "flex": 1.32
                 },
                 {
-                  "src": "images/members/thankamoni-john/pic-2.jpg"
+                  "src": "images/members/thankamoni-john/pic-2.jpg",
+                  "flex": 1.435
                 }
-              ]
+              ],
+              "fill": true
             },
             {
               "type": "photos",
               "arrange": "row",
-              "grow": 1.35,
+              "grow": 2.592,
               "photos": [
                 {
-                  "src": "images/members/thankamoni-john/pic-3.jpg"
+                  "src": "images/members/thankamoni-john/pic-3.jpg",
+                  "flex": 0.778
                 },
                 {
-                  "src": "images/members/thankamoni-john/center.jpg"
+                  "src": "images/members/thankamoni-john/center.jpg",
+                  "flex": 0.802
                 },
                 {
-                  "src": "images/members/thankamoni-john/pic-4.jpg"
+                  "src": "images/members/thankamoni-john/pic-4.jpg",
+                  "flex": 1.121
                 }
-              ]
+              ],
+              "fill": true
             },
             {
               "type": "photos",
               "arrange": "row",
-              "grow": 1,
+              "grow": 3.362,
               "photos": [
                 {
-                  "src": "images/members/thankamoni-john/pic-6.jpg"
+                  "src": "images/members/thankamoni-john/pic-6.jpg",
+                  "flex": 1.333
                 },
                 {
-                  "src": "images/members/thankamoni-john/pic-5.jpg"
+                  "src": "images/members/thankamoni-john/pic-5.jpg",
+                  "flex": 0.749
                 }
-              ]
+              ],
+              "fill": true
             }
           ]
         }
       ],
       "sort": "John Thankamoni ",
-      "layoutNote": "Photo grid, not the usual memorial format: Manoj — \"she requested it she wanted it in that format\". Order follows his Layout.png, which is the authority: the bottom row runs Pic 6 then Pic 5, not in number order.",
+      "layoutNote": "Photo grid, not the usual memorial format: Manoj — \"she requested it she wanted it in that format\". Order follows his Layout.png, which is the authority: the bottom row runs Pic 6 then Pic 5, not in number order. Header line and larger rows 1 Dec 2026 (Molsey 12:26 PM).",
       "band": "",
       "indexName": "In Loving Memory — by Thankamoni John"
     },

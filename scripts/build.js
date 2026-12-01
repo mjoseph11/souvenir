@@ -119,7 +119,7 @@ const BLOCKS = {
       // 20 Nov 9:28 PM: "crop, arrange ... maximize left and right spacing").
       // "frame": a gold border round the row with a title above it (same message).
       const row = b.fill
-        ? `<div class="m-photos fill${plain}"${b.frame ? '' : ` style="flex-grow:${g.toFixed(3)}"`}>${figs.join('')}</div>`
+        ? `<div class="m-photos fill${b.whole ? ' whole' : ''}${plain}"${b.frame ? '' : ` style="flex-grow:${g.toFixed(3)}"`}>${figs.join('')}</div>`
         : `<div class="m-photos fit${plain}${fill}" style="flex-grow:${g.toFixed(3)}">${figs.join('')}</div>`;
       if (b.frame) return `<div class="m-framed" style="flex-grow:${g.toFixed(3)}"><div class="m-framed-title">${esc(b.frame)}</div>${row}</div>`;
       return row;

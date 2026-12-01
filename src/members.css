@@ -47,7 +47,7 @@
   .m-page.m-gallery .m-fig img { border: 2px solid #fff; border-radius: 0; }
   /* no leaf artwork behind the photos (Manoj, 18 Nov 9:05 PM: "I don't think we need to see the background") */
   /* the header and footer bands are part of the page artwork, so the white goes on a panel behind the photos only */
-  .m-page.m-gallery .m-content { background: #fff; top: 0.86in; bottom: 0.66in; left: 0.12in; right: 0.12in; padding: 0.1in; }
+  .m-page.m-gallery .m-content { background: #fff; top: 0.86in; bottom: 0.72in; left: 0.12in; right: 0.12in; padding: 0.1in; }
   /* gallery rows with captions (Mission Board, 21 Nov): photo above, caption under it,
      every caption given two lines so the photos in a row stay one height */
   .m-page.m-gallery .m-photos.fill .m-fig:has(figcaption) { display: flex; flex-direction: column; }
@@ -468,3 +468,9 @@
 .page.framed-art .pic-qr.left { left: calc(0.12in + var(--bleed, 0in)); }
 .page.framed-art .pic-qr img { width: 0.85in; height: 0.85in; display: block; image-rendering: pixelated; }
 .page.framed-art .pic-qr span { font-size: 7pt; line-height: 1.1; color: var(--maroon); font-weight: 600; letter-spacing: 0.3px; white-space: nowrap; }
+  /* gallery photos shown whole (30 Nov, Mission Board): the caption stays right under its photo */
+  .m-page.m-gallery .m-photos.fill.whole .m-fig:has(figcaption) { justify-content: center; }
+  .m-page.m-gallery .m-photos.fill.whole .m-fig:has(figcaption) img { flex: 0 1 auto; max-height: none; }
+  .m-page.m-gallery .m-photos.fill.whole .m-fig figcaption { min-height: 1.2em; }
+  .m-page.m-gallery .m-photos.fill.whole { padding: 0 0.1in; gap: 0.13in; }
+  .m-page.m-gallery .m-content:has(.m-photos.fill.whole) { gap: 0.1in; }

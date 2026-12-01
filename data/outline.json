@@ -1374,44 +1374,56 @@
         },
         {
           "file": "src/pages/mission-board-01.html",
-          "label": "MISSION BOARD (1 of 9)",
+          "label": "MISSION BOARD (1 of 12)",
           "toc": "Mission Board"
         },
         {
           "file": "src/pages/mission-board-02.html",
-          "label": "MISSION BOARD (2 of 9)"
+          "label": "MISSION BOARD (2 of 12)"
         },
         {
           "file": "src/pages/mission-board-03.html",
-          "label": "MISSION BOARD (3 of 9)"
+          "label": "MISSION BOARD (3 of 12)"
         },
         {
           "file": "src/pages/mission-board-04.html",
-          "label": "MISSION BOARD (4 of 9)"
+          "label": "MISSION BOARD (4 of 12)"
         },
         {
           "file": "src/pages/mission-board-05.html",
-          "label": "MISSION BOARD (5 of 9)"
+          "label": "MISSION BOARD (5 of 12)"
         },
         {
           "file": "src/pages/mission-board-06.html",
-          "label": "MISSION BOARD (6 of 9)"
+          "label": "MISSION BOARD (6 of 12)"
         },
         {
           "file": "src/pages/mission-board-07.html",
-          "label": "MISSION BOARD (7 of 9)"
+          "label": "MISSION BOARD (7 of 12)"
         },
         {
           "file": "src/pages/mission-board-08.html",
-          "label": "MISSION BOARD (8 of 9)"
+          "label": "MISSION BOARD (8 of 12)"
         },
         {
           "file": "src/pages/mission-board-09.html",
-          "label": "MISSION BOARD (9 of 9)"
+          "label": "MISSION BOARD (9 of 12)"
         },
         {
-          "label": "MISSION BOARD: MISSION MOMENTS IN PICTURES (1 of 3)",
-          "note": "Manoj's 'Mission Moments in Pictures' (SGMOC_Mission_History_Story_and_Full_Width_Galleries.pdf, 21 Nov 10:02 AM) plus the photos moved from beside the text; on three pages so the photos are bigger (Manoj 21 Nov 3:57 PM; Mathew: Mission Board 12 pages).",
+          "file": "src/pages/mission-board-10.html",
+          "label": "MISSION BOARD (10 of 12)"
+        },
+        {
+          "file": "src/pages/mission-board-11.html",
+          "label": "MISSION BOARD (11 of 12)"
+        },
+        {
+          "file": "src/pages/mission-board-12.html",
+          "label": "MISSION BOARD (12 of 12)"
+        },
+        {
+          "label": "MISSION BOARD: MISSION MOMENTS IN PICTURES (1 of 4)",
+          "note": "Manoj's 'Mission Moments in Pictures' (21 Nov) plus the photos moved from beside the text; larger and shown whole on 3 pages (Molsey, Manoj 30 Nov).",
           "generated": {
             "title": "SGMOC Mission Board",
             "gallery": true,
@@ -1428,19 +1440,20 @@
                 "type": "photos",
                 "arrange": "row",
                 "fill": true,
-                "grow": 0.94,
+                "whole": true,
+                "grow": 2.592,
                 "photos": [
                   {
-                    "src": "images/ministries/mission-board/mb-02.jpg",
+                    "src": "images/ministries/mission-board/mb-02a.jpg",
                     "alt": "Backpacks prepared for delivery, 2018",
                     "caption": "Backpacks prepared for delivery, 2018",
-                    "flex": 2.745
+                    "flex": 1.476
                   },
                   {
-                    "src": "images/ministries/mission-board/mb-04.jpg",
-                    "alt": "Care packages prepared for children in Bucks County",
-                    "caption": "Care packages prepared for children in Bucks County",
-                    "flex": 1.655
+                    "src": "images/ministries/mission-board/mb-02b.jpg",
+                    "alt": "Backpacks prepared for delivery, 2018",
+                    "caption": "Backpacks prepared for delivery, 2018",
+                    "flex": 1.483
                   }
                 ]
               },
@@ -1448,14 +1461,9 @@
                 "type": "photos",
                 "arrange": "row",
                 "fill": true,
-                "grow": 0.978,
+                "whole": true,
+                "grow": 2.883,
                 "photos": [
-                  {
-                    "src": "images/ministries/mission-board/mb-06.jpg",
-                    "alt": "Sunday School youth volunteers, 2019",
-                    "caption": "Sunday School youth volunteers, 2019",
-                    "flex": 1.365
-                  },
                   {
                     "src": "images/ministries/mission-board/mb-07.jpg",
                     "alt": "Creating Project Linus blankets",
@@ -1463,42 +1471,10 @@
                     "flex": 1.327
                   },
                   {
-                    "src": "images/ministries/mission-board/mb-08.jpg",
-                    "alt": "A thank-you visit to Bensalem Police",
-                    "caption": "A thank-you visit to Bensalem Police",
-                    "flex": 1.379
-                  }
-                ]
-              },
-              {
-                "type": "photos",
-                "arrange": "row",
-                "fill": true,
-                "grow": 1.029,
-                "photos": [
-                  {
                     "src": "images/ministries/mission-board/mb-12.jpg",
                     "alt": "Cards shared through Ivins Outreach, 2021",
                     "caption": "Cards shared through Ivins Outreach, 2021",
                     "flex": 1.333
-                  },
-                  {
-                    "src": "images/ministries/mission-board/mb-15.jpg",
-                    "alt": "Clothing drive, 2023",
-                    "caption": "Clothing drive, 2023",
-                    "flex": 0.812
-                  },
-                  {
-                    "src": "images/ministries/mission-board/mb-16.jpg",
-                    "alt": "Rise Against Hunger fundraising and meal-packing event, 2023",
-                    "caption": "Rise Against Hunger fundraising and meal-packing event, 2023",
-                    "flex": 0.78
-                  },
-                  {
-                    "src": "images/ministries/mission-board/mb-20.jpg",
-                    "alt": "Parish volunteers packing meals",
-                    "caption": "Parish volunteers packing meals",
-                    "flex": 1.333
                   }
                 ]
               },
@@ -1506,24 +1482,25 @@
                 "type": "photos",
                 "arrange": "row",
                 "fill": true,
-                "grow": 1.067,
+                "whole": true,
+                "grow": 1.993,
                 "photos": [
                   {
-                    "src": "images/ministries/mission-board/mb-21.jpg",
-                    "alt": "Rise Against Hunger volunteers in action",
-                    "caption": "Rise Against Hunger volunteers in action",
-                    "flex": 1.333
+                    "src": "images/ministries/mission-board/mb-04.jpg",
+                    "alt": "Care packages prepared for children in Bucks County",
+                    "caption": "Care packages prepared for children in Bucks County",
+                    "flex": 1.655
                   },
                   {
-                    "src": "images/ministries/mission-board/mb-22.jpg",
-                    "alt": "Rise Against Hunger meal-packing, 2023",
-                    "caption": "Rise Against Hunger meal-packing, 2023",
-                    "flex": 1.333
+                    "src": "images/ministries/mission-board/mb-08.jpg",
+                    "alt": "A thank-you visit to Bensalem Police",
+                    "caption": "A thank-you visit to Bensalem Police",
+                    "flex": 1.379
                   },
                   {
-                    "src": "images/ministries/mission-board/mb-24.jpg",
-                    "alt": "Preparing and distributing packed meals, 2023",
-                    "caption": "Preparing and distributing packed meals, 2023",
+                    "src": "images/ministries/mission-board/mb-30.jpg",
+                    "alt": "Children with clergy during the Back-to-School drive",
+                    "caption": "Children with clergy during the Back-to-School drive",
                     "flex": 0.75
                   }
                 ]
@@ -1532,8 +1509,8 @@
           }
         },
         {
-          "label": "MISSION BOARD: MISSION MOMENTS IN PICTURES (2 of 3)",
-          "note": "Manoj's 'Mission Moments in Pictures' (SGMOC_Mission_History_Story_and_Full_Width_Galleries.pdf, 21 Nov 10:02 AM) plus the photos moved from beside the text; on three pages so the photos are bigger (Manoj 21 Nov 3:57 PM; Mathew: Mission Board 12 pages).",
+          "label": "MISSION BOARD: MISSION MOMENTS IN PICTURES (2 of 4)",
+          "note": "Manoj's 'Mission Moments in Pictures' (21 Nov) plus the photos moved from beside the text; larger and shown whole on 3 pages (Molsey, Manoj 30 Nov).",
           "generated": {
             "title": "SGMOC Mission Board",
             "gallery": true,
@@ -1550,50 +1527,31 @@
                 "type": "photos",
                 "arrange": "row",
                 "fill": true,
+                "whole": true,
+                "grow": 2.016,
                 "photos": [
                   {
-                    "src": "images/ministries/mission-board/mb-28.jpg",
-                    "alt": "Supplies loaded for delivery, 2025",
-                    "caption": "Supplies loaded for delivery, 2025",
-                    "flex": 1.335
+                    "src": "images/ministries/mission-board/mb-15.jpg",
+                    "alt": "Clothing drive, 2023",
+                    "caption": "Clothing drive, 2023",
+                    "flex": 0.812
                   },
                   {
-                    "src": "images/ministries/mission-board/mb-29.jpg",
-                    "alt": "Delivering supplies to Robert K. Shafer Middle School",
-                    "caption": "Delivering supplies to Robert K. Shafer Middle School",
-                    "flex": 1.335
+                    "src": "images/ministries/mission-board/mb-16.jpg",
+                    "alt": "Rise Against Hunger fundraising and meal-packing event, 2023",
+                    "caption": "Rise Against Hunger fundraising and meal-packing event, 2023",
+                    "flex": 0.78
                   },
                   {
-                    "src": "images/ministries/mission-board/mb-30.jpg",
-                    "alt": "Children with clergy during the Back-to-School drive",
-                    "caption": "Children with clergy during the Back-to-School drive",
-                    "flex": 0.75,
-                    "pos": "50% 0%"
+                    "src": "images/ministries/mission-board/mb-24.jpg",
+                    "alt": "Preparing and distributing packed meals, 2023",
+                    "caption": "Preparing and distributing packed meals, 2023",
+                    "flex": 0.75
                   },
                   {
-                    "src": "images/ministries/mission-board/mb-37.jpg",
-                    "alt": "Making Project Linus blankets, 2024",
-                    "caption": "Making Project Linus blankets, 2024",
-                    "flex": 0.82
-                  }
-                ]
-              },
-              {
-                "type": "photos",
-                "arrange": "row",
-                "fill": true,
-                "photos": [
-                  {
-                    "src": "images/ministries/mission-board/mb-26.jpg",
-                    "alt": "School supplies ready for delivery, 2023",
-                    "caption": "School supplies ready for delivery, 2023",
-                    "flex": 0.75,
-                    "pos": "50% 0%"
-                  },
-                  {
-                    "src": "images/ministries/mission-board/mb-25.jpg",
-                    "alt": "Back-to-School supplies, 2022",
-                    "caption": "Back-to-School supplies, 2022",
+                    "src": "images/ministries/mission-board/mb-20.jpg",
+                    "alt": "Parish volunteers packing meals",
+                    "caption": "Parish volunteers packing meals",
                     "flex": 1.333
                   }
                 ]
@@ -1602,7 +1560,15 @@
                 "type": "photos",
                 "arrange": "row",
                 "fill": true,
+                "whole": true,
+                "grow": 1.864,
                 "photos": [
+                  {
+                    "src": "images/ministries/mission-board/mb-40.jpg",
+                    "alt": "Bibs-n-Bottles gifts, December 2024",
+                    "caption": "Bibs-n-Bottles gifts, December 2024",
+                    "flex": 0.982
+                  },
                   {
                     "src": "images/ministries/mission-board/mb-23.jpg",
                     "alt": "Volunteers with clergy, September 2023",
@@ -1610,10 +1576,31 @@
                     "flex": 1.333
                   },
                   {
-                    "src": "images/ministries/mission-board/mb-31.jpg",
-                    "alt": "With Bensalem Police, 2024",
-                    "caption": "With Bensalem Police, 2024",
-                    "flex": 1.333
+                    "src": "images/ministries/mission-board/mb-37.jpg",
+                    "alt": "Making Project Linus blankets, 2024",
+                    "caption": "Making Project Linus blankets, 2024",
+                    "flex": 0.91
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb-26.jpg",
+                    "alt": "School supplies ready for delivery, 2023",
+                    "caption": "School supplies ready for delivery, 2023",
+                    "flex": 0.75
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 1.884,
+                "photos": [
+                  {
+                    "src": "images/ministries/mission-board/mb-43.jpg",
+                    "alt": "Care packages for the shelter, 2025",
+                    "caption": "Care packages for the shelter, 2025",
+                    "flex": 1.335
                   },
                   {
                     "src": "images/ministries/mission-board/mb-34.jpg",
@@ -1622,10 +1609,37 @@
                     "flex": 1.333
                   },
                   {
+                    "src": "images/ministries/mission-board/mb-42.jpg",
+                    "alt": "Children helping with the 2025 diaper drive",
+                    "caption": "Children helping with the 2025 diaper drive",
+                    "flex": 1.333
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 1.444,
+                "photos": [
+                  {
                     "src": "images/ministries/mission-board/mb-39.jpg",
                     "alt": "At the Audrey J. Tucker Resource Center",
                     "caption": "At the Audrey J. Tucker Resource Center",
                     "flex": 1.162
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb-45a.jpg",
+                    "alt": "Carols and crafts at Woodbourne, 2024",
+                    "caption": "Carols and crafts at Woodbourne, 2024",
+                    "flex": 2.031
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb-45b.jpg",
+                    "alt": "Carols and crafts at Woodbourne, 2024",
+                    "caption": "Carols and crafts at Woodbourne, 2024",
+                    "flex": 2.031
                   }
                 ]
               }
@@ -1633,8 +1647,8 @@
           }
         },
         {
-          "label": "MISSION BOARD: MISSION MOMENTS IN PICTURES (3 of 3)",
-          "note": "Manoj's 'Mission Moments in Pictures' (SGMOC_Mission_History_Story_and_Full_Width_Galleries.pdf, 21 Nov 10:02 AM) plus the photos moved from beside the text; on three pages so the photos are bigger (Manoj 21 Nov 3:57 PM; Mathew: Mission Board 12 pages).",
+          "label": "MISSION BOARD: MISSION MOMENTS IN PICTURES (3 of 4)",
+          "note": "Manoj's 'Mission Moments in Pictures' (21 Nov) plus the photos moved from beside the text; larger and shown whole on 3 pages (Molsey, Manoj 30 Nov).",
           "generated": {
             "title": "SGMOC Mission Board",
             "gallery": true,
@@ -1651,71 +1665,14 @@
                 "type": "photos",
                 "arrange": "row",
                 "fill": true,
-                "grow": 1.056,
+                "whole": true,
+                "grow": 2.16,
                 "photos": [
-                  {
-                    "src": "images/ministries/mission-board/mb-40.jpg",
-                    "alt": "Bibs-n-Bottles gifts, December 2024",
-                    "caption": "Bibs-n-Bottles gifts, December 2024",
-                    "flex": 0.982
-                  },
-                  {
-                    "src": "images/ministries/mission-board/mb-42.jpg",
-                    "alt": "Children helping with the 2025 diaper drive",
-                    "caption": "Children helping with the 2025 diaper drive",
-                    "flex": 1.333
-                  },
-                  {
-                    "src": "images/ministries/mission-board/mb-43.jpg",
-                    "alt": "Care packages for the shelter, 2025",
-                    "caption": "Care packages for the shelter, 2025",
-                    "flex": 1.335
-                  }
-                ]
-              },
-              {
-                "type": "photos",
-                "arrange": "row",
-                "fill": true,
-                "grow": 0.995,
-                "photos": [
-                  {
-                    "src": "images/ministries/mission-board/mb-44.jpg",
-                    "alt": "Volunteers preparing care packages, 2025",
-                    "caption": "Volunteers preparing care packages, 2025",
-                    "flex": 1.333
-                  },
-                  {
-                    "src": "images/ministries/mission-board/mb-45.jpg",
-                    "alt": "Carols and crafts at Woodbourne, 2024",
-                    "caption": "Carols and crafts at Woodbourne, 2024",
-                    "flex": 1
-                  },
                   {
                     "src": "images/ministries/mission-board/mb-46.jpg",
                     "alt": "Groceries packed at Arm In Arm",
                     "caption": "Groceries packed at Arm In Arm",
                     "flex": 1.776
-                  }
-                ]
-              },
-              {
-                "type": "photos",
-                "arrange": "row",
-                "fill": true,
-                "grow": 0.957,
-                "photos": [
-                  {
-                    "src": "images/ministries/mission-board/mb-48.jpg",
-                    "alt": "Sunday School children with Christmas shoeboxes",
-                    "caption": "Sunday School children with Christmas shoeboxes",
-                    "flex": 1.333
-                  },
-                  {
-                    "src": "images/ministries/mission-board/mb-49.jpg",
-                    "alt": "Shoeboxes ready for delivery, 2025",
-                    "caption": "Shoeboxes ready for delivery, 2025",
-                    "flex": 1.335
                   },
                   {
                     "src": "images/ministries/mission-board/mb-47.jpg",
@@ -1729,14 +1686,155 @@
                 "type": "photos",
                 "arrange": "row",
                 "fill": true,
-                "grow": 1,
+                "whole": true,
+                "grow": 2.875,
+                "photos": [
+                  {
+                    "src": "images/ministries/mission-board/mb-48.jpg",
+                    "alt": "Sunday School children with Christmas shoeboxes",
+                    "caption": "Sunday School children with Christmas shoeboxes",
+                    "flex": 1.333
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb-49.jpg",
+                    "alt": "Shoeboxes ready for delivery, 2025",
+                    "caption": "Shoeboxes ready for delivery, 2025",
+                    "flex": 1.335
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 2.509,
                 "photos": [
                   {
                     "src": "images/ministries/mission-board/mb-55.jpg",
                     "alt": "Our SGMOC parish family",
                     "caption": "Our SGMOC parish family",
-                    "pos": "50% 100%",
                     "flex": 3.109
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "label": "MISSION BOARD: MISSION MOMENTS IN PICTURES (4 of 4)",
+          "note": "2026 pictures: Drive Design/Non-Member Pages/'2026 Mission Pictures' (Manoj 1 Dec 12:14 PM) and Suchin's Snyder-Girotti picture (30 Nov).",
+          "generated": {
+            "title": "SGMOC Mission Board",
+            "gallery": true,
+            "blocks": [
+              {
+                "type": "heading",
+                "text": "Mission Moments in Pictures"
+              },
+              {
+                "type": "subheading",
+                "text": "Photographs from the Mission Board and Sunday School Mission Team · 2026"
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 1.734,
+                "photos": [
+                  {
+                    "src": "images/ministries/mission-board/mb26-01.jpg",
+                    "alt": "Crafts for the gift baskets, 2026",
+                    "caption": "Crafts for the gift baskets, 2026",
+                    "flex": 1.898
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb26-02.jpg",
+                    "alt": "Packing gift baskets, 2026",
+                    "caption": "Packing gift baskets, 2026",
+                    "flex": 2.41
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 1.903,
+                "photos": [
+                  {
+                    "src": "images/ministries/mission-board/mb26-03.jpg",
+                    "alt": "Packing gift baskets, 2026",
+                    "caption": "Packing gift baskets, 2026",
+                    "flex": 0.852
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb26-04.jpg",
+                    "alt": "Packing gift baskets, 2026",
+                    "caption": "Packing gift baskets, 2026",
+                    "flex": 0.815
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb26-05.jpg",
+                    "alt": "Gift baskets ready, 2026",
+                    "caption": "Gift baskets ready, 2026",
+                    "flex": 0.789
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb26-06.jpg",
+                    "alt": "Back-to-School drive, 2026",
+                    "caption": "Back-to-School drive, 2026",
+                    "flex": 1.333
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 1.617,
+                "photos": [
+                  {
+                    "src": "images/ministries/mission-board/mb26-07.jpg",
+                    "alt": "Thanksgiving at Snyder-Girotti, 2026",
+                    "caption": "Thanksgiving at Snyder-Girotti, 2026",
+                    "flex": 1.974
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb26-08.jpg",
+                    "alt": "Thanksgiving at Snyder-Girotti, 2026",
+                    "caption": "Thanksgiving at Snyder-Girotti, 2026",
+                    "flex": 2.645
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 1.711,
+                "photos": [
+                  {
+                    "src": "images/ministries/mission-board/mb26-09.jpg",
+                    "alt": "Thanksgiving at Snyder-Girotti, 2026",
+                    "caption": "Thanksgiving at Snyder-Girotti, 2026",
+                    "flex": 1.481
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb26-10.jpg",
+                    "alt": "Operation Christmas Child shoeboxes, 2026",
+                    "caption": "Operation Christmas Child shoeboxes, 2026",
+                    "flex": 1.449
+                  },
+                  {
+                    "src": "images/ministries/mission-board/mb26-11.jpg",
+                    "alt": "Operation Christmas Child shoeboxes, 2026",
+                    "caption": "Operation Christmas Child shoeboxes, 2026",
+                    "flex": 1.361
                   }
                 ]
               }

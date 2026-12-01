@@ -60,5 +60,5 @@
      bands, which grow on the print file (header +0.14in, footer +0.12in inside the
      trim), so the panel shrinks to match. Without this it ran 0.2in into the footer
      (Manoj 20 Nov 9:28 PM: "pictures are overlapping with footer"). */
-  .m-page.m-gallery .m-content { top: calc(0.86in + var(--bleed) + 0.14in); bottom: calc(0.66in + var(--bleed) + 0.04in);
+  .m-page.m-gallery .m-content { top: calc(0.86in + var(--bleed) + 0.14in); bottom: calc(0.72in + var(--bleed) + 0.04in);
                                  left: calc(0.12in + var(--bleed)); right: calc(0.12in + var(--bleed)); }
