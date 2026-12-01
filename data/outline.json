@@ -538,20 +538,21 @@
           "toc": "Past Trustees & Secretaries"
         },
         {
-          "placeholder": {
-            "title": "Building Our Church",
-            "heading": "The Construction of Our Church",
-            "pages": "about 2 pages",
-            "note": "Article on the building of our church by Thomas Joseph, who will try to send it this week (Manoj, Member Pages 19 Nov 8:21 PM). Two pages held so the page count stays even."
-          },
+          "file": "src/pages/history-construction-01.html",
+          "label": "HISTORY: BUILDING OUR CHURCH (1 of 4)",
           "toc": "Building Our Church"
         },
         {
-          "placeholder": {
-            "title": "Building Our Church (continued)",
-            "heading": "The Construction of Our Church",
-            "note": "Second page of Thomas Joseph's article."
-          }
+          "file": "src/pages/history-construction-02.html",
+          "label": "HISTORY: BUILDING OUR CHURCH (2 of 4)"
+        },
+        {
+          "file": "src/pages/history-construction-03.html",
+          "label": "HISTORY: BUILDING OUR CHURCH (3 of 4)"
+        },
+        {
+          "file": "src/pages/history-construction-04.html",
+          "label": "HISTORY: BUILDING OUR CHURCH (4 of 4)"
         },
         {
           "placeholder": {

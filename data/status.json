@@ -3,8 +3,29 @@
   "items": [
     {
       "kind": "question",
+      "label": "HISTORY: BUILDING OUR CHURCH (3 of 4)",
+      "text": "p47: Board of Directors lists 'Varghese P. Issac'; his family page says Varughese",
+      "waiting": "Manoj",
+      "asked": "2026-11-30"
+    },
+    {
+      "kind": "question",
+      "label": "HISTORY: BUILDING OUR CHURCH (2 of 4)",
+      "text": "p46: okay to print the project cost and the sponsorship levels?",
+      "waiting": "Editorial board",
+      "asked": "2026-11-30"
+    },
+    {
+      "kind": "photo",
+      "label": "HISTORY: BUILDING OUR CHURCH (4 of 4)",
+      "text": "Originals of the construction pictures asked for (three on p48 are 289x190, small for print)",
+      "waiting": "Manoj",
+      "asked": "2026-11-30"
+    },
+    {
+      "kind": "question",
       "label": "SPONSOR AD: E. O. John, CPA",
-      "text": "p237: larger copy of the ad asked for (1199x1312, about 140 dpi), and phone, fax, email and address to be checked by her",
+      "text": "p239: larger copy of the ad asked for (1199x1312, about 140 dpi), and phone, fax, email and address to be checked by her",
       "waiting": "Manoj",
       "asked": "2026-11-30"
     },
@@ -27,7 +48,7 @@
     {
       "kind": "missing",
       "label": "MGOCSM / YOUTH LEAGUE",
-      "text": "p80, top row, second picture: \"10 Years Ago\" phone label on it - original asked for in the Member Pages group 29 Nov",
+      "text": "p82, top row, second picture: \"10 Years Ago\" phone label on it - original asked for in the Member Pages group 29 Nov",
       "waiting": "Member Pages group",
       "asked": "2026-11-29"
     },
@@ -179,7 +200,8 @@
     {
       "kind": "question",
       "text": "Spine width and page count for the order: the book is 244 pages as of 29 Nov - 240 inner pages plus 4 cover pages (front, back and the two inside covers) - check Vistaprint's template; print file uses a 0.5in spine — Manoj 23 Nov 11:42 PM: will confirm once the sample comes",
-      "waiting": "Manoj"
+      "waiting": "Manoj",
+      "label": ""
     },
     {
       "kind": "missing",
@@ -285,7 +307,7 @@
     {
       "kind": "missing",
       "label": "MISSION BOARD (6 of 9)",
-      "text": "Larger original of \"Winter Coat Drive, 2020\" (p89; prints below 150 dpi). The Sock Drive picture is no longer used in Manoj's version",
+      "text": "Larger original of \"Winter Coat Drive, 2020\" (p91; prints below 150 dpi). The Sock Drive picture is no longer used in Manoj's version",
       "waiting": "Silvi Chacko",
       "asked": "2026-11-18"
     },
@@ -342,9 +364,10 @@
     },
     {
       "kind": "missing",
-      "text": "Picture pages: Our Parish in Pictures (p47) still to do in the full-space style (MMVS and Golden Jubilee in Pictures done) - asked Manoj whether he is sending new full-size collages - Shiju has the selected pictures (Manoj 9:37 PM)",
+      "text": "Picture pages: Our Parish in Pictures (p49) still to do in the full-space style (MMVS and Golden Jubilee in Pictures done) - asked Manoj whether he is sending new full-size collages - Shiju has the selected pictures (Manoj 9:37 PM)",
       "asked": "2026-11-18",
-      "waiting": "Shiju"
+      "waiting": "Shiju",
+      "label": ""
     },
     {
       "kind": "missing",
@@ -455,7 +478,7 @@
     },
     {
       "kind": "missing",
-      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 238 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF",
+      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 240 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF",
       "waiting": "Thomas Joseph",
       "asked": "2026-11-19",
       "label": "SPONSOR AD: Fluitron — Thomas Joseph"
@@ -498,20 +521,23 @@
       "kind": "missing",
       "text": "Member proofs: 101 of 134 families approved in the book (29 Nov: Jiji Koshy marked approved by Mathew, plus 36 more synced from the proof tracker's Approved column, incl. Baboo George and P. V. Thomas, whose old Pending review flag is cleared), so 30 pages still carry the \"Proof copy\" tag and 4 say Pending review (Blossom Joy, Thomas Mammen, Kaleeckal Family). Tracker row Binu Philip (Approved) matches no page - asked Manoj 29 Nov (John M. Thondiyathu is Thankamoni John, approved). Manoj's spreadsheet tracks sending and approvals (19 Nov: 28 still to send; Molsey and another member helping) - send approvals as they come in so the tag can be removed",
       "waiting": "Editorial board",
-      "asked": "2026-11-19"
+      "asked": "2026-11-19",
+      "label": ""
     },
     {
       "kind": "missing",
       "text": "Golden Jubilee cultural programs: no pictures yet (the photographer's set has none; Sumod does not have them) - Gigi's video, the GJ social media team, or maybe Jiji Koshy",
       "waiting": "Manoj",
-      "asked": "2026-11-19"
+      "asked": "2026-11-19",
+      "label": ""
     },
     {
-      "kind": "missing",
-      "label": "PLACEHOLDER: Building Our Church",
-      "text": "Church construction article by Thomas Joseph - two placeholder pages held after Past Trustees & Secretaries; he will try to send it this week (Manoj, 19 Nov 8:21 PM)",
+      "kind": "fixed",
+      "label": "HISTORY: BUILDING OUR CHURCH (1 of 4)",
+      "text": "Construction article by Thomas Joseph (Manoj, Member Pages 30 Nov 6:29 PM) on 4 pages, p45-48, in place of the two placeholder pages; book now 246 pages. Cor Episcopos and Mar Meletius as in the rest of the book",
       "waiting": "Thomas Joseph",
-      "asked": "2026-11-19"
+      "asked": "2026-11-19",
+      "done": "2026-11-30"
     },
     {
       "kind": "question",
@@ -974,7 +1000,7 @@
     {
       "kind": "question",
       "label": "",
-      "text": "p180 memorial frame stretched taller than on the other memorial pages - Manoj 23 Nov 11:42 PM: that is what the family asked for; Suchin to confirm",
+      "text": "p182 memorial frame stretched taller than on the other memorial pages - Manoj 23 Nov 11:42 PM: that is what the family asked for; Suchin to confirm",
       "waiting": "Suchin",
       "asked": "2026-11-22"
     },
@@ -1214,14 +1240,14 @@
     {
       "kind": "question",
       "label": "IN MEMORIAM: CHURCH MEMBERS",
-      "text": "p56, still to decide: (1) add the departed named on other memorial and member pages (P. K. Abraham & Annamma, Kunjuvarughese & Annamma Kappil, Kuruvila Mani, C. K. Johny, Gracyamma Johny, Saramma Varkey, T. O. Thomas & Annamma Thomas, Very Rev. Christophorus Ramban)? Manoj 25 Nov 11:37 AM: possible, but the list gets longer; no decision yet. (2) Aleyamma Oommen: Manoj's list says \"Mother of Aleyamma Paul or mother of Ipe Maret\" - one person or two? Listed once.",
+      "text": "p58, still to decide: (1) add the departed named on other memorial and member pages (P. K. Abraham & Annamma, Kunjuvarughese & Annamma Kappil, Kuruvila Mani, C. K. Johny, Gracyamma Johny, Saramma Varkey, T. O. Thomas & Annamma Thomas, Very Rev. Christophorus Ramban)? Manoj 25 Nov 11:37 AM: possible, but the list gets longer; no decision yet. (2) Aleyamma Oommen: Manoj's list says \"Mother of Aleyamma Paul or mother of Ipe Maret\" - one person or two? Listed once.",
       "waiting": "Member Pages group",
       "asked": "2026-11-25"
     },
     {
       "kind": "missing",
       "label": "IN MEMORIAM: CHURCH MEMBERS",
-      "text": "p56 to be redone from a double-checked list: four living relatives of a member were on Santosh's list by mistake (given as a prayer list for Qurbana, not a memorial list) - removed 24 Nov evening (Shiju, Manoj 8:01 PM, Molsey 9:00 PM). Shiju 9:34 PM: remove them and redo the whole page from Santosh's new list so it is double checked; Mathew 9:38 PM: will do. Manoj reviewing all names with Santosh tonight",
+      "text": "p58 to be redone from a double-checked list: four living relatives of a member were on Santosh's list by mistake (given as a prayer list for Qurbana, not a memorial list) - removed 24 Nov evening (Shiju, Manoj 8:01 PM, Molsey 9:00 PM). Shiju 9:34 PM: remove them and redo the whole page from Santosh's new list so it is double checked; Mathew 9:38 PM: will do. Manoj reviewing all names with Santosh tonight",
       "waiting": "Manoj / Santosh",
       "asked": "2026-11-24"
     },
@@ -1363,7 +1389,7 @@
     {
       "kind": "question",
       "label": "PICTURES: GOLDEN JUBILEE — PUBLIC MEETING",
-      "text": "QR code to the SGMOC Pictures Drive folder (anyone with the link can view) with \"Scan for more pictures\" on some picture pages (Manoj DM 28 Nov 6:04 PM) - added on p54, the last Golden Jubilee picture page, as a small white badge in the bottom corner (no faces covered; scans from the page). Which other picture pages?",
+      "text": "QR code to the SGMOC Pictures Drive folder (anyone with the link can view) with \"Scan for more pictures\" on some picture pages (Manoj DM 28 Nov 6:04 PM) - added on p56, the last Golden Jubilee picture page, as a small white badge in the bottom corner (no faces covered; scans from the page). Which other picture pages?",
       "waiting": "Mathew / Manoj",
       "asked": "2026-11-28"
     },
@@ -1389,6 +1415,12 @@
       "kind": "fixed",
       "label": "HISTORY: A PILGRIMAGE OF FAITH (7 of 10)",
       "text": "p38: caption under Rev. Fr. Shibu Venad Mathai on one line, clear of the footer on phones (Suchin 30 Nov screenshot). Molsey 12:59 PM: middle picture did not load on one computer - checked, it is on the site and in the print file",
+      "done": "2026-11-30"
+    },
+    {
+      "kind": "fixed",
+      "label": "MINISTRY: SUNDAY SCHOOL (11 of 11)",
+      "text": "Sunday School teachers picture on the last Sunday School page (p69) (Manoj 30 Nov 7:27 PM)",
       "done": "2026-11-30"
     }
   ],
