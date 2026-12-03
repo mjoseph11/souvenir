@@ -1581,16 +1581,23 @@
     {
       "kind": "question",
       "label": "MEMBER PAGE: John Chacko",
-      "text": "Manoj DM 3 Dec 12:20 PM: new design for John Chacko's page (p119), same two photos with added text (Golden Jubilee Family Sponsor, With Best Compliments, John Chacko & Annie John, Vaniapurackal, Thiruvalla, Generations of Faith, Thankful for every Sunday together, Psalm 126:3). The design is only 1102x1427, so the page would be rebuilt with the full-size photos - asked 3 Dec whether the family wrote the text",
+      "text": "Manoj DM 3 Dec 12:20 PM: John Chacko's page (p119) with a header added under the sponsor line - With Best Compliments, John Chacko & Annie John, Vaniapurackal, Thiruvalla. Done; page sent to Manoj 3 Dec",
+      "waiting": "Manoj",
+      "asked": "2026-12-03",
+      "done": "2026-12-03"
+    },
+    {
+      "kind": "question",
+      "label": "MEMBER PAGE: Manoj Chacko",
+      "text": "Manoj DM 2 Dec 11:34 AM: a closer photo of his own family (same fall shoot as p120). Sample of p120 with it sent to Manoj 3 Dec (photo taller, text slightly smaller to fit everyone) - okay to use?",
       "waiting": "Manoj",
       "asked": "2026-12-03"
     },
     {
-      "kind": "question",
+      "kind": "fixed",
       "label": "",
-      "text": "Manoj DM 2 Dec 11:34 AM: a family photo (couple with two boys, outdoors in the fall) with no message, not in the book - asked 3 Dec whose family it is",
-      "waiting": "Manoj",
-      "asked": "2026-12-03"
+      "text": "Script phrases beside a tall photo moved halfway down the photo, off the corner leaves (pp109, 111, 131, 175, 180, 183, 208, 210, 223); phrases beside a single picture (pp107, 119, 125, 142) moved in from the leaves on the right",
+      "done": "2026-12-03"
     }
   ],
   "acceptedLowres": [

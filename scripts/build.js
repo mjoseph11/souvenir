@@ -333,7 +333,11 @@ function styledBody(m, pg) {
   // verse + closing at the bottom, plus room for each line of names
   // "verseRoom": extra inches at the foot for a long verse
   const foot = 1.3 + (Number(m.verseRoom) || 0) + (names ? Math.max(0.5, 0.22 + 0.26 * lines(names.text).length) : 0);
-  const avail = H - foot;
+  // "head": a "With Best Compliments" header with the names and home place under
+  // the sponsor band (John Chacko, Manoj DM 3 Dec 12:20 PM); the photos move down.
+  const hd = m.head;
+  const headH = hd ? 0.92 + (hd.place ? 0.26 : 0) : 0;
+  const avail = H - foot - headH;
   const a = photoAspect(main.src);
   const out = [];
   let wm, hm, beside;
@@ -357,7 +361,7 @@ function styledBody(m, pg) {
   // side prints: one row, all the same height, never wider than the room given
   let rowW = W - 0.2, sideTop = 0, sideH = 0, rows = [];
   const phrasesFlankRow = !beside && sides.length === 1;
-  if (phrasesFlankRow) rowW = 3.8; // 4.1 let a tilted print clip the words (12 Nov)
+  if (phrasesFlankRow) rowW = 3.2; // 4.1 let a tilted print clip the words (12 Nov); 3.2, shifted 0.25in left with the words, keeps "Thankful" off the leaves (3 Dec)
   const rowGap = 0.25;
   if (sides.length) {
     const gap = 0.35;
@@ -371,7 +375,7 @@ function styledBody(m, pg) {
       const h = Math.min(maxH / smax, (Number(m.printMax) || 3.4) / smax, (rowW - gap * (as.length - 1)) / as.reduce((s, x, i) => s + x * sc[i], 0));
       const widths = as.map((x, i) => h * sc[i] * x);
       const total = widths.reduce((s, x) => s + x, 0) + gap * (as.length - 1);
-      let x = (W - total) / 2;
+      let x = (W - total) / 2 - (phrasesFlankRow ? 0.25 : 0); // the leaves lean in at the lower right
       const items = widths.map((w, i) => { const r = { p: rs[i], x, w, h: h * sc[i], dy: (h * (smax - sc[i])) / 2 }; x += w + gap; return r; });
       return { items, H: h * smax };
     });
@@ -384,8 +388,9 @@ function styledBody(m, pg) {
   out.push(img(main, 's-main', (W - wm) / 2, top, wm, hm));
   const side = (W - wm) / 2 - 0.12;
   if (beside && !noWords) {
-    out.push(words(p1, 0, top + hm * 0.22, side, side < 1.5 ? 26 : 32));
-    out.push(words(p2, W - side, top + hm * 0.22, side, side < 1.5 ? 26 : 32));
+    // halfway down the photo, below the corner leaves (0.22 put the left word on them: pp109-223, 3 Dec)
+    out.push(words(p1, 0, top + hm * 0.5, side, side < 1.5 ? 26 : 32));
+    out.push(words(p2, W - side, top + hm * 0.5, side, side < 1.5 ? 26 : 32));
   }
   if (sides.length) {
     sideTop = top + hm - 0.3;
@@ -396,8 +401,8 @@ function styledBody(m, pg) {
       y += r.H + rowGap;
     });
     if (phrasesFlankRow && !noWords) {
-      out.push(words(p1, 0, sideTop + sideH * 0.2, 1.6, 26));
-      out.push(words(p2, W - 1.6, sideTop + sideH * 0.2, 1.6, 26));
+      out.push(words(p1, 0.05, sideTop + sideH * 0.2, 1.6, 26));
+      out.push(words(p2, W - 2.15, sideTop + sideH * 0.2, 1.6, 26));
     }
   } else if (!beside && !noWords) {
     out.push(words(p1, 0.35, top + hm + 0.25, 3.2));
@@ -406,6 +411,10 @@ function styledBody(m, pg) {
   if (names) out.push(`<p class="m-names s-names">${lines(names.text).map(esc).join('<br>')}</p>`);
   out.push(`<p class="m-verse big s-verse">&ldquo;${esc(vText)}&rdquo;<br><span>&mdash; ${esc(vRef)}</span></p>`);
   out.push(`<p class="m-closing s-close">Celebrating SGMOC&rsquo;s Golden Jubilee &bull; 1976&ndash;2026</p>`);
+  if (hd) {
+    const head = `<div class="s-head"><p class="s-with">${esc(hd.with || 'With Best Compliments')}</p><p class="s-hnames">${lines(hd.names).map(esc).join('<br>')}</p>${hd.place ? `<p class="s-place">${esc(hd.place)}</p>` : ''}<i class="s-hrule"></i></div>`;
+    return `    <div class="s-stage">\n      ${head}\n      <div class="s-sub" style="top:${inch(headH)}">\n      ${out.join('\n      ')}\n      </div>\n    </div>`;
+  }
   return `    <div class="s-stage">\n      ${out.join('\n      ')}\n    </div>`;
 }
 

@@ -3000,7 +3000,11 @@
         }
       ],
       "sort": "Chacko John 1",
-      "indexName": "John Chacko & Family"
+      "indexName": "John Chacko & Family",
+      "head": {
+        "names": "John Chacko & Annie John",
+        "place": "Vaniapurackal, Thiruvalla"
+      }
     },
     {
       "id": "ipe-maret",

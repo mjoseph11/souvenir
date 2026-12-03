@@ -51,6 +51,15 @@
   .s-script + .s-caps { margin-top: 0.06in; }
   .s-rule { display: block; width: 1in; height: 1px; margin: 0.12in auto 0; background: linear-gradient(to right, transparent, #C9A227, transparent); }
 
+  /* "head" on a family: With Best Compliments, names, place (John Chacko, 3 Dec) */
+  .s-head { position: absolute; top: 0; left: 0.5in; right: 0.5in; text-align: center; color: var(--maroon); }
+  .s-head p { margin: 0; }
+  .s-with { font-style: italic; font-size: 16pt; display: flex; align-items: center; justify-content: center; gap: 0.18in; }
+  .s-with::before, .s-with::after { content: ''; width: 0.9in; height: 1px; background: #C9A227; }
+  .s-hnames { font-weight: bold; font-size: 22pt; line-height: 1.15; margin-top: 0.04in !important; }
+  .s-place { font-style: italic; font-size: 14pt; color: #333; }
+  .s-hrule { display: block; width: 4.6in; height: 1px; margin: 0.07in auto 0; background: linear-gradient(to right, transparent, #C9A227, transparent); }
+  .s-sub { position: absolute; left: 0; right: 0; bottom: 0; }
   .s-names { position: absolute; left: 0.5in; right: 0.5in; bottom: 1.3in; }
   .s-verse { position: absolute; left: 0.6in; right: 0.6in; bottom: 0.42in; margin: 0; }
   .s-close { position: absolute; left: 1in; right: 1in; bottom: 0; margin: 0; }
