@@ -422,7 +422,7 @@
     },
     {
       "kind": "question",
-      "text": "p49 is still blank. Sample picture page (four groundbreaking pictures from May 27, 2007, the monument and two of the cemetery project) sent to the group 1 Dec 3:30 PM: okay to use, and what should the caption say for the two cemetery project pictures? Keeps the book at 250 pages",
+      "text": "p49 is still blank. Sample picture page (four groundbreaking pictures from May 27, 2007, the monument and two of the cemetery project) sent to the group 1 Dec 3:30 PM: okay to use, and what should the caption say for the two cemetery project pictures? Keeps the book at 250 pages. Manoj DM 2 Dec 11:34 AM: use the new Parish pictures folder (nine pictures) for this page instead; new sample with all nine sent to the group 3 Dec - captions or a different order?",
       "asked": "2026-12-01",
       "waiting": "Manoj",
       "label": "PLACEHOLDER: Our Parish"
@@ -536,7 +536,7 @@
     },
     {
       "kind": "missing",
-      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 244 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF",
+      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 244 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF. Manoj 2 Dec 7:26 PM: new copy 3308x4679, but it has black boxes behind the Make in India lion (covering the start of three lines) and behind the two Fluitron logos - asked 3 Dec for one without them; current ad kept until then",
       "waiting": "Thomas Joseph",
       "asked": "2026-11-19",
       "label": "SPONSOR AD: Fluitron — Thomas Joseph"
@@ -1577,6 +1577,20 @@
       "label": "",
       "text": "Print file: all fonts embedded; gold rules on the icon pages now show; long portrait titles clear of the safety margin (Manoj 17-18 Nov)",
       "done": "2026-11-18"
+    },
+    {
+      "kind": "question",
+      "label": "MEMBER PAGE: John Chacko",
+      "text": "Manoj DM 3 Dec 12:20 PM: new design for John Chacko's page (p119), same two photos with added text (Golden Jubilee Family Sponsor, With Best Compliments, John Chacko & Annie John, Vaniapurackal, Thiruvalla, Generations of Faith, Thankful for every Sunday together, Psalm 126:3). The design is only 1102x1427, so the page would be rebuilt with the full-size photos - asked 3 Dec whether the family wrote the text",
+      "waiting": "Manoj",
+      "asked": "2026-12-03"
+    },
+    {
+      "kind": "question",
+      "label": "",
+      "text": "Manoj DM 2 Dec 11:34 AM: a family photo (couple with two boys, outdoors in the fall) with no message, not in the book - asked 3 Dec whose family it is",
+      "waiting": "Manoj",
+      "asked": "2026-12-03"
     }
   ],
   "acceptedLowres": [
