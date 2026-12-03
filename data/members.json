@@ -2177,11 +2177,24 @@
       "id": "thankamoni-john",
       "approved": true,
       "name": "Thankamoni John",
-      "title": "In Loving Memory of John M. Thondiyathu",
+      "title": "Thankamoni John & Family",
       "pages": [
         {
-          "dark": true,
           "blocks": [
+            {
+              "type": "memorial",
+              "name": "John M. Thondiyathu",
+              "eyebrow": "In Loving Memory of"
+            },
+            {
+              "type": "photos",
+              "photos": [
+                {
+                  "src": "images/members/thankamoni-john/center.jpg"
+                }
+              ],
+              "grow": 3
+            },
             {
               "type": "photos",
               "arrange": "row",
@@ -2195,34 +2208,21 @@
                   "src": "images/members/thankamoni-john/pic-2.jpg",
                   "flex": 1.435
                 }
-              ],
-              "fill": true
+              ]
             },
             {
               "type": "photos",
               "arrange": "row",
-              "grow": 2.592,
+              "grow": 1.758,
               "photos": [
                 {
                   "src": "images/members/thankamoni-john/pic-3.jpg",
                   "flex": 0.778
                 },
                 {
-                  "src": "images/members/thankamoni-john/center.jpg",
-                  "flex": 0.802
-                },
-                {
                   "src": "images/members/thankamoni-john/pic-4.jpg",
                   "flex": 1.121
-                }
-              ],
-              "fill": true
-            },
-            {
-              "type": "photos",
-              "arrange": "row",
-              "grow": 3.362,
-              "photos": [
+                },
                 {
                   "src": "images/members/thankamoni-john/pic-6.jpg",
                   "flex": 1.333
@@ -2231,8 +2231,11 @@
                   "src": "images/members/thankamoni-john/pic-5.jpg",
                   "flex": 0.749
                 }
-              ],
-              "fill": true
+              ]
+            },
+            {
+              "type": "eternal",
+              "text": "May His Memory Be Eternal"
             }
           ]
         }
