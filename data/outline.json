@@ -124,7 +124,7 @@
         },
         {
           "label": "MANAGEMENT COMMITTEE & BOARD — GROUP PHOTOS",
-          "note": "Drive Non-Member Pages ('Managing Commitee And Board Members.jpeg', 'Board Members.jpg', 18 Nov). 18 Nov (Manoj 8:16 PM): the Executive Committee page with individual photos removed - everyone is in these group photos; photos cropped top and bottom (curtain and floor) so they print larger. 5 Dec: names under both photos - Manoj sent the 2026 roster (3:56 PM, no auditors) and Mathew matched the standing row (Paul J. Maret #8, Manoj #11); spellings as elsewhere in the book (Nithin Maret, Lee K. George, Raju Varghese).",
+          "note": "Drive Non-Member Pages ('Managing Commitee And Board Members.jpeg', 'Board Members.jpg', 18 Nov). 18 Nov (Manoj 8:16 PM): the Executive Committee page with individual photos removed - everyone is in these group photos; photos cropped top and bottom (curtain and floor) so they print larger. 5 Dec: names at the bottom by office - Executive Committee, Board of Directors, Managing Committee (Manoj 3:58 PM, from the 2026 roster he sent at 3:56 PM, no auditors); spellings as elsewhere in the book (Nithin Maret, Lee K. George, Raju Varghese).",
           "generated": {
             "title": "Managing Committee and Board",
             "band": "2026",
@@ -137,15 +137,6 @@
                     "caption": "Managing Committee and Board Members"
                   }
                 ]
-              },
-              {
-                "type": "text",
-                "center": true,
-                "bare": true,
-                "balance": true,
-                "pull": true,
-                "size": "md",
-                "text": "Standing (left to right): Arun Philip, Sumod Abraham, Santosh Ninan, Suchin Thompson, Nithin Maret, Ajo Maret, Shainey Jacob, Paul J. Maret, Biju Mani, Alex Thankachan, Manoj Chacko\n\nSeated (left to right): Thomas Paul, Jessy Mathai, Joseph Abraham, Raju Varghese, Thomas Ninan, Rev. Fr. Shibu V. Mathai, Mathew Kurian, Thomas Joseph, Yohannan Mathai, Lee K. George"
               },
               {
                 "type": "photos",
@@ -161,9 +152,8 @@
                 "center": true,
                 "bare": true,
                 "balance": true,
-                "pull": true,
                 "size": "md",
-                "text": "Seated (left to right): Jessy Mathai, Joseph Abraham, Raju Varghese, Thomas Ninan, Rev. Fr. Shibu V. Mathai, Mathew Kurian, Thomas Joseph, Yohannan Mathai, Lee K. George"
+                "text": "Executive Committee: Rev. Fr. Shibu V. Mathai (Vicar), Mathew Kurian (Secretary), Santosh Ninan (Joint Secretary), Thomas Ninan (Treasurer), Manoj Chacko (Joint Treasurer)\n\nBoard of Directors: Jessy Mathai, Joseph Abraham, Lee K. George, Raju Varghese, Thomas Joseph, Yohannan Mathai\n\nManaging Committee: Ajo Maret, Alex Thankachan, Arun Philip, Biju Mani, Nithin Maret, Paul J. Maret, Shainey Jacob, Suchin Thompson, Sumod Abraham, Thomas Paul"
               }
             ]
           },
