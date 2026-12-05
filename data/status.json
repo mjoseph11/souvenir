@@ -536,10 +536,11 @@
     },
     {
       "kind": "missing",
-      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 244 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF. Manoj 2 Dec 7:26 PM: new copy 3308x4679, but it has black boxes behind the Make in India lion (covering the start of three lines) and behind the two Fluitron logos - asked 3 Dec for one without them; current ad kept until then",
+      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 244 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF. Manoj 2 Dec 7:26 PM: new copy 3308x4679, but it has black boxes behind the Make in India lion (covering the start of three lines) and behind the two Fluitron logos - asked 3 Dec for one without them. Manoj 5 Dec 9:04 AM: TJ's SVG uploaded (the boxes came from his conversion) - rendered from the SVG at 3335x4717 (about 390 dpi), clean, now on p244",
       "waiting": "Thomas Joseph",
       "asked": "2026-11-19",
-      "label": "SPONSOR AD: Fluitron — Thomas Joseph"
+      "label": "SPONSOR AD: Fluitron — Thomas Joseph",
+      "done": "2026-12-05"
     },
     {
       "kind": "missing",
