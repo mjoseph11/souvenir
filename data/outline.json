@@ -143,6 +143,7 @@
                 "center": true,
                 "bare": true,
                 "balance": true,
+                "pull": true,
                 "size": "md",
                 "text": "Standing (left to right): Arun Philip, Sumod Abraham, Santosh Ninan, Suchin Thompson, Nithin Maret, Ajo Maret, Shainey Jacob, Paul J. Maret, Biju Mani, Alex Thankachan, Manoj Chacko\n\nSeated (left to right): Thomas Paul, Jessy Mathai, Joseph Abraham, Raju Varghese, Thomas Ninan, Rev. Fr. Shibu V. Mathai, Mathew Kurian, Thomas Joseph, Yohannan Mathai, Lee K. George"
               },
@@ -160,6 +161,7 @@
                 "center": true,
                 "bare": true,
                 "balance": true,
+                "pull": true,
                 "size": "md",
                 "text": "Seated (left to right): Jessy Mathai, Joseph Abraham, Raju Varghese, Thomas Ninan, Rev. Fr. Shibu V. Mathai, Mathew Kurian, Thomas Joseph, Yohannan Mathai, Lee K. George"
               }
