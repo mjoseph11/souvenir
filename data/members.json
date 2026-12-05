@@ -741,7 +741,8 @@
         }
       ],
       "sort": "George Jacob ",
-      "indexName": "Jacob George & Family"
+      "indexName": "Jacob George & Family",
+      "approved": true
     },
     {
       "id": "john-varghese",
@@ -1679,7 +1680,8 @@
         }
       ],
       "sort": "John Ejo ",
-      "indexName": "Ejo John & Family"
+      "indexName": "Ejo John & Family",
+      "approved": true
     },
     {
       "id": "jacob-chacko",
@@ -1908,7 +1910,8 @@
         }
       ],
       "sort": "Varghese Mathew ",
-      "indexName": "Mathew Varghese & Family"
+      "indexName": "Mathew Varghese & Family",
+      "approved": true
     },
     {
       "id": "matt-jacob",
@@ -1986,7 +1989,8 @@
         }
       ],
       "sort": "Parel Ninan ",
-      "indexName": "Ninan Parel & Family"
+      "indexName": "Ninan Parel & Family",
+      "approved": true
     },
     {
       "id": "saji-george",
@@ -2346,7 +2350,8 @@
       "placement": "outline",
       "indexName": "Late Rev. Fr. Dr. Paul Varki",
       "sort": "Varki Rev. Fr. Dr. Paul 0",
-      "layoutNote": "Manoj, 11 Nov: church memorials are their own section before the organizations; this page split off the Paul Varki pages, which stay in Past Clergy. 21 Nov (Manoj 3:51 PM): title 'Late Rev. Fr. Paul Varki' instead of 'In Memoriam'."
+      "layoutNote": "Manoj, 11 Nov: church memorials are their own section before the organizations; this page split off the Paul Varki pages, which stay in Past Clergy. 21 Nov (Manoj 3:51 PM): title 'Late Rev. Fr. Paul Varki' instead of 'In Memoriam'.",
+      "approved": true
     },
     {
       "id": "paul-varki-memorial",
@@ -3079,7 +3084,8 @@
       "partial": "src/pages/members/manoj-chacko.html",
       "sort": "Chacko John 2",
       "sortNote": "Manoj asked for the Chacko pages to run John, Manoj, James — not alphabetical — so these three carry explicit ordinals.",
-      "indexName": "Manoj Chacko & Family"
+      "indexName": "Manoj Chacko & Family",
+      "approved": true
     },
     {
       "id": "ashanth-thomas",
@@ -3552,7 +3558,8 @@
           ]
         }
       ],
-      "indexName": "Thomas Ninan & Family"
+      "indexName": "Thomas Ninan & Family",
+      "approved": true
     },
     {
       "id": "john-parackal",
@@ -3674,7 +3681,8 @@
       "layoutNote": " 11 Nov: Mikhaila's staggered 2x2 layout (sent via Manoj), verse under the bottom-left photo.",
       "layout": "stagger",
       "staggerScale": 1.08,
-      "indexName": "Shalom, Mikhaila & Eden Mammen"
+      "indexName": "Shalom, Mikhaila & Eden Mammen",
+      "approved": true
     },
     {
       "id": "shajan-mathew",
@@ -4281,7 +4289,8 @@
           ]
         }
       ],
-      "indexName": "Richi Oommen & Family"
+      "indexName": "Richi Oommen & Family",
+      "approved": true
     },
     {
       "id": "jiji-philip",
@@ -4474,7 +4483,8 @@
         }
       ],
       "layoutNote": "Design folder \"Grace Kuriakose\" (Mable's mom), 9 Nov: Message.txt gives the title, main picture and memorial text. Manoj, 10 Nov: Dad memorial on top; header \"The Kuriakose Family\".",
-      "indexName": "The Kuriakose Family"
+      "indexName": "The Kuriakose Family",
+      "approved": true
     },
     {
       "id": "gregory-varghese",
@@ -4500,7 +4510,8 @@
         }
       ],
       "indexName": "Dr. Gregory Varghese & Family",
-      "sortNote": "26 Nov (Manoj DM 1:59 PM): right after Raju M. Varghese."
+      "sortNote": "26 Nov (Manoj DM 1:59 PM): right after Raju M. Varghese.",
+      "approved": true
     },
     {
       "id": "mathew-abraham",
