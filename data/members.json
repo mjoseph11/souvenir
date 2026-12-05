@@ -2598,7 +2598,8 @@
                   "src": "images/members/pv-thomas-sophie-aunty/d4b3776e-9882-4a45-aebe-0a9baa5448d2.jpg"
                 }
               ],
-              "arrange": "stack"
+              "arrange": "stack",
+              "snug": true
             },
             {
               "type": "list",
@@ -2609,7 +2610,8 @@
                 "Christen Philip & Julia Philip",
                 "Jordan Philip • Nicholas Philip • Grayson Thomas • Violet Thomas"
               ],
-              "bare": true
+              "bare": true,
+              "size": "lg"
             },
             {
               "type": "text",
@@ -2617,14 +2619,15 @@
               "center": true,
               "italic": true,
               "bare": true,
-              "size": "sm"
+              "size": "md",
+              "balance": true
             }
           ]
         }
       ],
       "sort": "Thomas P. V. ",
       "indexName": "P. V. Thomas & Family",
-      "layoutNote": "20 Nov (Molsey 4:28 PM): daughter and son-in-law Tom Philip & Susan Philip added as the 3rd row; commas added to the last sentence."
+      "layoutNote": "20 Nov (Molsey 4:28 PM): daughter and son-in-law Tom Philip & Susan Philip added as the 3rd row; commas added to the last sentence. 4 Dec (Manoj, meeting 6:58 PM): names moved up under the photo and made bigger (snug photo; names size lg, sentence size md)."
     },
     {
       "id": "thomas-mammen",

@@ -106,6 +106,10 @@ const BLOCKS = {
       return `<div class="m-photos hero${plain}${fill}"${grow}><div class="m-hero">${figs[0]}</div><div class="m-row">${figs.slice(1).join('')}</div></div>`;
     }
     const stack = b.arrange === 'stack' ? ' stack' : '';
+    // "snug": the photo takes only the height it needs and the page's blocks sit
+    // together in the middle, so the names come up under it (P. V. Thomas, Manoj, meeting 4 Dec 6:58 PM:
+    // "move text closer to the photo and make it bigger").
+    const snug = b.snug ? ' snug' : '';
     // A row whose photos all carry "flex" (their width/height): the row takes the
     // shape of its photos side by side, so they sit together at one height with no
     // gaps between them; rows share the height by their natural sizes (user, 20 Nov:
@@ -124,7 +128,7 @@ const BLOCKS = {
       if (b.frame) return `<div class="m-framed" style="flex-grow:${g.toFixed(3)}"><div class="m-framed-title">${esc(b.frame)}</div>${row}</div>`;
       return row;
     }
-    return `<div class="m-photos${stack}${plain}${fill}"${grow}>${figs.join('')}</div>`;
+    return `<div class="m-photos${stack}${snug}${plain}${fill}"${grow}>${figs.join('')}</div>`;
   },
   // Photo at the top left with the writing flowing below it and down the
   // right column. Manoj: "picture on the top left, writing maybe starts
@@ -162,7 +166,7 @@ const BLOCKS = {
   list(b) {
     const title = b.title ? `<p class="m-text-title">${heading(b.title)}</p>` : '';
     // "bare": no white panel or gold rule round it, same switch the text block has.
-    const cls = ['m-text', 'center', b.bare && 'bare'].filter(Boolean).join(' ');
+    const cls = ['m-text', 'center', b.bare && 'bare', b.size && `size-${b.size}`].filter(Boolean).join(' ');
     return `<div class="${cls}">${title}<ul class="m-list">${lines(b.items).map((i) => `<li>${esc(i)}</li>`).join('')}</ul></div>`;
   },
   side(b, ctx) {
@@ -490,7 +494,8 @@ function memberPages(m) {
           ? `\n    <p class="m-seealso">See also ${esc(m.seeAlsoLabel || 'family')} &middot; page @@SEEALSO:${m.seeAlso}@@</p>`
           : ''),
       // "pending": text still being reviewed by Writing/Editing — flagged louder than a proof copy.
-      badge: m.pending ? 'Pending review' : m.approved ? null : 'Proof copy',
+      // The print file carries no tags (Suchin, meeting 4 Dec 9:26 PM); the website keeps them for proofreading.
+      badge: BLEED ? null : m.pending ? 'Pending review' : m.approved ? null : 'Proof copy',
       // Corner ornament on member pages; set "ornate": false on a family to skip it.
       // "fade": "narrow" | false — for photos with someone right at the edge,
       // where the usual blend would eat them.

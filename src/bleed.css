@@ -62,3 +62,6 @@
      (Manoj 20 Nov 9:28 PM: "pictures are overlapping with footer"). */
   .m-page.m-gallery .m-content { top: calc(0.86in + var(--bleed) + 0.14in); bottom: calc(0.72in + var(--bleed) + 0.04in);
                                  left: calc(0.12in + var(--bleed)); right: calc(0.12in + var(--bleed)); }
+
+/* No "Proof copy" / "Pending review" tags in the print file (Suchin, meeting 4 Dec 9:26 PM); hand-built pages carry their own */
+.m-badge { display: none !important; }
