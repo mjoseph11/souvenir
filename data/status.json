@@ -84,7 +84,7 @@
     {
       "kind": "question",
       "label": "SPONSOR AD: E. O. John, CPA",
-      "text": "p243: larger copy of the ad asked for (1199x1312, about 140 dpi), and phone, fax, email and address to be checked by her",
+      "text": "p243: larger copy of the ad asked for (1199x1312, about 140 dpi), and phone, fax, email and address to be checked by her — 5 Dec: the ad is accepted at its size (141 dpi, Mathew); only the phone, fax, email and address check is still open",
       "waiting": "Manoj",
       "asked": "2026-11-30"
     },
@@ -856,9 +856,10 @@
     {
       "kind": "photo",
       "label": "OUR CHURCH FAMILY",
-      "text": "The 'A Journey of Faith' page came as a WhatsApp picture (1569x1002, about 130 dpi printed, so the lettering will print soft). Need the original file from ChatGPT, sent as a Document or on Drive.",
+      "text": "The 'A Journey of Faith' page came as a WhatsApp picture (1569x1002, about 130 dpi printed, so the lettering will print soft). Need the original file from ChatGPT, sent as a Document or on Drive. — 5 Dec: accepted as is (143 dpi, close to the line; Mathew)",
       "asked": "2026-11-22",
-      "waiting": "Manoj"
+      "waiting": "Manoj",
+      "done": "2026-12-05"
     },
     {
       "kind": "question",
@@ -1648,6 +1649,30 @@
     {
       "src": "images/ministries/mission-board/mb-55.jpg",
       "why": "p95 Our SGMOC parish family: 149 dpi, 1 short of the 150 line - prints fine; kept as is (Mathew 24 Nov)"
+    },
+    {
+      "src": "images/ministries/mission-board/mb-31.jpg",
+      "why": "p95 With Bensalem Police, 2024: 141 dpi (Mathew 5 Dec: close to the 150 line, prints fine; kept as is)"
+    },
+    {
+      "src": "images/ministries/mission-board/mb-02a.jpg",
+      "why": "p98 Backpacks prepared for delivery, 2018: 144 dpi (Mathew 5 Dec: close to the 150 line, prints fine; kept as is)"
+    },
+    {
+      "src": "images/ministries/mission-board/mb-02b.jpg",
+      "why": "p98 Backpacks prepared for delivery, 2018: 144 dpi (Mathew 5 Dec: close to the 150 line, prints fine; kept as is)"
+    },
+    {
+      "src": "images/members/alex-john/photo.jpg",
+      "why": "p143 Alex John & Family: 136 dpi (Mathew 5 Dec: close to the 150 line, prints fine; kept as is)"
+    },
+    {
+      "src": "images/members/sponsorship/cpa-e-o-john.png",
+      "why": "p243 E. O. John, CPA ad: 141 dpi (Mathew 5 Dec: close to the 150 line, prints fine; kept as is)"
+    },
+    {
+      "src": "images/church-family/journey-of-faith.jpg",
+      "why": "p249 A Journey of Faith: 143 dpi (Mathew 5 Dec: close to the 150 line, prints fine; kept as is)"
     }
   ]
 }
