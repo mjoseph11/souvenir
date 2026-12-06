@@ -1380,6 +1380,12 @@
         {
           "blocks": [
             {
+              "type": "verse",
+              "text": "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a future.",
+              "ref": "Jeremiah 29:11 (NIV)",
+              "big": true
+            },
+            {
               "type": "photos",
               "photos": [
                 {
@@ -1408,7 +1414,8 @@
         }
       ],
       "sort": "Ittyachen Biju ",
-      "indexName": "The Ittyachen Family"
+      "indexName": "The Ittyachen Family",
+      "layoutNote": "Jeremiah 29:11 above the picture (Manoj, group 6 Dec 10:22 AM: he had a verse on top of his picture as well)."
     },
     {
       "id": "cherian-t-george",
