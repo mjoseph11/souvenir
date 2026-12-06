@@ -156,7 +156,9 @@ const BLOCKS = {
     const title = b.title ? `<p class="m-text-title">${heading(b.title)}</p>` : '';
     // "lines": keep the line breaks inside each paragraph (poems, hymns).
     // "poem": also keeps each stanza whole and each line unwrapped.
-    const fmt = (p) => (b.lines ? lines(p).map(esc).join('<br>') : esc(p));
+    // "lead": the words before the first colon of each paragraph in bold (p18 section names, Manoj 5 Dec 9:49 PM).
+    const bold = (p) => { const i = p.indexOf(': '); return b.lead && i > 0 ? '<strong>' + esc(p.slice(0, i + 1)) + '</strong>' + esc(p.slice(i + 1)) : esc(p); };
+    const fmt = (p) => (b.lines ? lines(p).map(esc).join('<br>') : bold(p));
     const body = paragraphs(b.text).map((p) => `<p>${fmt(p)}</p>`).join('');
     const sign = b.sign ? `<p class="m-sign">&mdash; ${esc(b.sign)}</p>` : '';
     // "lang": e.g. "ml" for Malayalam, which sets wider than English at the same size.
