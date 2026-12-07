@@ -268,9 +268,10 @@
     },
     {
       "kind": "question",
-      "text": "Spine width and page count for the order: the book is 250 pages as of 1 Dec - 246 inner pages plus 4 cover pages (front, back and the two inside covers) - check Vistaprint's template; print file uses a 0.5in spine — Manoj 23 Nov 11:42 PM: will confirm once the sample comes",
+      "text": "Spine width and page count for the order: the book is 250 pages as of 1 Dec - 246 inner pages plus 4 cover pages (front, back and the two inside covers) - check Vistaprint's template; print file uses a 0.5in spine — Manoj 23 Nov 11:42 PM: will confirm once the sample comes — 6 Dec (Mathew): 130 lb cover, 80 lb matte inside pages (the sample used 100 lb inside); spine 0.5 in, as the print file already uses",
       "waiting": "Manoj",
-      "label": ""
+      "label": "",
+      "done": "2026-12-06"
     },
     {
       "kind": "missing",
