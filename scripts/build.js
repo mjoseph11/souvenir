@@ -569,7 +569,10 @@ function adPage(ad) {
     </div>`;
     return { html: shell({ title: 'Golden Jubilee Sponsor', body, cls: 'm-ad' }), label: `SPONSOR AD: ${ad.name} (placeholder)` };
   }
-  const body = renderBlocks([{ type: 'photos', plain: true, photos: [{ src: ad.src, alt: ad.name }] }], { id: ad.id, alt: ad.name });
+  // An optional line under the artwork, e.g. who the ad is from (Thomas Joseph, email 7 Dec)
+  const body = renderBlocks([{ type: 'photos', plain: true, photos: [{ src: ad.src, alt: ad.name }] }], { id: ad.id, alt: ad.name })
+    + (ad.footer ? `
+    <p class="ad-footer">${esc(ad.footer)}</p>` : '');
   return { html: shell({ title: 'Golden Jubilee Sponsor', body, cls: 'm-ad' }), label: `SPONSOR AD: ${ad.name}` };
 }
 

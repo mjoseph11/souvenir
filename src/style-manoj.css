@@ -20,8 +20,9 @@
      footer, on a plain page in the same tone — no leaves behind it. */
   .m-page.m-ad::before { background: var(--cream); }
   .m-ad .m-content { top: 0.95in; bottom: 0.5in; left: 0; right: 0; padding: 0; gap: 0; }
-  .m-ad .m-photos { flex: 1 1 auto; }
+  .m-ad .m-photos { flex: 1 1 0; min-height: 0; }
   .m-ad .m-fig { height: 100%; }
+  .m-ad .ad-footer { flex: none; margin: 0.08in 0 0.06in; text-align: center; font-style: italic; font-size: 13pt; color: var(--maroon); letter-spacing: 0.5px; }
   .m-ad .m-fig img { height: 100%; width: auto; max-width: 100%; object-fit: contain; box-shadow: none; }
 
   .s-stage { position: absolute; inset: 0; }
