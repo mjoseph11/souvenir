@@ -571,23 +571,43 @@
             "gallery": true,
             "blocks": [
               {
-                "type": "heading",
-                "text": "Our Parish in Pictures"
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 2.241,
+                "photos": [
+                  {
+                    "src": "images/history/oph-01.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.667
+                  },
+                  {
+                    "src": "images/history/oph-02.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.667
+                  }
+                ]
               },
               {
                 "type": "photos",
                 "arrange": "row",
                 "fill": true,
                 "whole": true,
-                "grow": 1.986,
+                "grow": 1.596,
                 "photos": [
                   {
-                    "src": "images/history/oph-01.jpg",
+                    "src": "images/history/oph-03.jpg",
                     "alt": "Parish picture",
-                    "flex": 1.807
+                    "flex": 1.5
                   },
                   {
-                    "src": "images/history/oph-02.jpg",
+                    "src": "images/history/oph-04.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.333
+                  },
+                  {
+                    "src": "images/history/oph-05.jpg",
                     "alt": "Parish picture",
                     "flex": 1.765
                   }
@@ -598,41 +618,17 @@
                 "arrange": "row",
                 "fill": true,
                 "whole": true,
-                "grow": 1.553,
-                "photos": [
-                  {
-                    "src": "images/history/oph-03.jpg",
-                    "alt": "Parish picture",
-                    "flex": 1.667
-                  },
-                  {
-                    "src": "images/history/oph-04.jpg",
-                    "alt": "Parish picture",
-                    "flex": 1.483
-                  },
-                  {
-                    "src": "images/history/oph-05.jpg",
-                    "alt": "Parish picture",
-                    "flex": 2.143
-                  }
-                ]
-              },
-              {
-                "type": "photos",
-                "arrange": "row",
-                "fill": true,
-                "whole": true,
-                "grow": 2.358,
+                "grow": 2.424,
                 "photos": [
                   {
                     "src": "images/history/oph-06.jpg",
                     "alt": "Parish picture",
-                    "flex": 1.754
+                    "flex": 1.449
                   },
                   {
                     "src": "images/history/oph-07.jpg",
                     "alt": "Parish picture",
-                    "flex": 1.668
+                    "flex": 1.633
                   }
                 ]
               },
@@ -641,7 +637,7 @@
                 "arrange": "row",
                 "fill": true,
                 "whole": true,
-                "grow": 2.003,
+                "grow": 2.241,
                 "photos": [
                   {
                     "src": "images/history/oph-08.jpg",
@@ -651,7 +647,7 @@
                   {
                     "src": "images/history/oph-09.jpg",
                     "alt": "Parish picture",
-                    "flex": 1.877
+                    "flex": 1.666
                   }
                 ]
               }
