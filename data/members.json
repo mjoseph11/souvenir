@@ -403,9 +403,10 @@
           ]
         }
       ],
-      "sort": "Philip Arun ",
+      "sort": "Philip Joseph Jiji 2",
       "layoutNote": "Tracker (Susan Philip / Suja row) + Suchin 17 Nov: family picture on top (Suchin's copy with the ladder removed), Arun's father on the bottom \"in loving memory\"; title \"Lt. Aniyan & Suja Philip & Family\" as the family asked (Suchin confirmed 17 Nov). 20 Nov (Arun via Suchin 5:08 PM): \"Lt\" written out as \"Late\" (it read like Lieutenant); page approved (\"This is good\").",
-      "indexName": "Late Aniyan & Suja Philip & Family"
+      "indexName": "Late Aniyan & Suja Philip & Family",
+      "sortNote": "8 Dec (Manoj, Member Pages 1:34 PM): moved so families stay together on facing pages - Late Aniyan & Suja Philip after Jiji Philip."
     },
     {
       "id": "arun-raju",
@@ -915,10 +916,11 @@
           ]
         }
       ],
-      "sort": "Ninan Mathew ",
+      "sort": "Ninan K S",
       "layoutNote": "Manoj: \"Manoj Ninans memorial same as joys one family top memorial section on bottom\". Name and dates are from the note.txt in the Drive folder. 3 Nov: Manoj asked for the memorial photo on top.",
       "approved": true,
-      "indexName": "Mathew Ninan & Family"
+      "indexName": "Mathew Ninan & Family",
+      "sortNote": "8 Dec (Manoj, Member Pages 1:34 PM): moved so families stay together on facing pages - Mathew Ninan before K. T. Ninan, so K. T. Ninan and Thomas Ninan face each other."
     },
     {
       "id": "mathew-thomas",
@@ -1201,7 +1203,7 @@
             },
             {
               "type": "names",
-              "text": "Tisa Suchin & Michelle Marianne Suchin"
+              "text": "Suchin Thompson, Tisa Suchin & Michelle Marianne Suchin"
             },
             {
               "type": "closing"
@@ -1616,9 +1618,10 @@
           ]
         }
       ],
-      "sort": "Kuruvila Allen ",
+      "sort": "Madathil Kurian 3",
       "approved": true,
-      "indexName": "Allen Kuruvila & Family"
+      "indexName": "Allen Kuruvila & Family",
+      "sortNote": "8 Dec (Manoj, Member Pages 1:34 PM): moved so families stay together on facing pages - after Mathew Madathil Kurian, so Kurian Madathil and Mathew Madathil Kurian face each other."
     },
     {
       "id": "poovathoor-koshy",
@@ -1934,9 +1937,10 @@
           ]
         }
       ],
-      "sort": "Varghese Mathew ",
+      "sort": "Varghese Raju M 3",
       "indexName": "Mathew Varghese & Family",
-      "approved": true
+      "approved": true,
+      "sortNote": "8 Dec (Manoj, Member Pages 1:34 PM): moved so families stay together on facing pages - Mathew Varghese (Wilson) after Dr. Gregory Varghese, so Raju M. Varghese and Gregory Varghese face each other."
     },
     {
       "id": "matt-jacob",
@@ -1978,9 +1982,10 @@
           ]
         }
       ],
-      "sort": "Jacob Mathew ",
+      "sort": "Jacob Abex",
       "indexName": "Mathew Jacob & Family",
-      "approved": true
+      "approved": true,
+      "sortNote": "8 Dec (Manoj, Member Pages 1:34 PM): moved so families stay together on facing pages - Mathew Jacob (two pages) before Abey Jacob."
     },
     {
       "id": "ninan-parel",
@@ -2013,9 +2018,10 @@
           ]
         }
       ],
-      "sort": "Parel Ninan ",
+      "sort": "Paul 3 Parel",
       "indexName": "Ninan Parel & Family",
-      "approved": true
+      "approved": true,
+      "sortNote": "8 Dec (Manoj, Member Pages 1:34 PM): moved so families stay together on facing pages - after Dr. Dustin Paul, so Thomas Paul and Dustin Paul face each other."
     },
     {
       "id": "saji-george",
@@ -3300,7 +3306,7 @@
       "name": "Paul C Mathai",
       "approved": true,
       "title": "Paul C Mathai & Family",
-      "sort": "Mathai Paul C ",
+      "sort": "Mathai Punnoose 1",
       "pages": [
         {
           "blocks": [
@@ -3317,7 +3323,8 @@
               "type": "text",
               "text": "Paul C Mathai, founding member of St. Gregorios Malankara Orthodox Church in Philadelphia, has been a member of the church since its inception, serving in numerous leadership roles including Treasurer, Secretary, Board of Trustees and Committee Member.\n\nHe, along with his wife Joan and their children Stephen and Kristine, has been an active supporter of the church’s mission and congregation. By the grace of God and the support of friends and family, the Paul C. Mathai Scholarship Fund was established fifteen years ago, to encourage the youth of our church to pursue higher education and to serve the greater Orthodox community.\n\nThe Paul C. Mathai family extends our congratulations to our church on this 50th Jubilee Anniversary year. May God continue to bless our church and all its members forever.",
               "bare": true,
-              "center": true
+              "center": true,
+              "size": "lg"
             }
           ]
         },
@@ -3338,7 +3345,8 @@
         }
       ],
       "layoutNote": "Manoj: ignore the two screenshots, that is how the family sent it; Molsey rewrote the text. One picture and the text on the first page, the other picture on the second.",
-      "indexName": "Paul C Mathai & Family"
+      "indexName": "Paul C Mathai & Family",
+      "sortNote": "8 Dec (Manoj, Member Pages 1:34 PM): moved so families stay together on facing pages - Punnoose Mathai before Paul C Mathai (two pages)."
     },
     {
       "id": "ajo-maret",
