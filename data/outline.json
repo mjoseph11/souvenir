@@ -564,13 +564,99 @@
           "label": "HISTORY: BUILDING OUR CHURCH (4 of 4)"
         },
         {
-          "placeholder": {
+          "label": "OUR PARISH IN PICTURES",
+          "toc": "Our Parish in Pictures",
+          "generated": {
             "title": "Our Parish",
-            "heading": "Our Parish in Pictures",
-            "pages": "3–6 pages, ending with the Perunnal",
-            "note": "Milestone photographs and significant events (cemetery purchase, monument, ministry center, consecration 2009, and more)."
-          },
-          "toc": "Our Parish in Pictures"
+            "gallery": true,
+            "blocks": [
+              {
+                "type": "heading",
+                "text": "Our Parish in Pictures"
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 1.986,
+                "photos": [
+                  {
+                    "src": "images/history/oph-01.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.807
+                  },
+                  {
+                    "src": "images/history/oph-02.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.765
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 1.553,
+                "photos": [
+                  {
+                    "src": "images/history/oph-03.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.667
+                  },
+                  {
+                    "src": "images/history/oph-04.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.483
+                  },
+                  {
+                    "src": "images/history/oph-05.jpg",
+                    "alt": "Parish picture",
+                    "flex": 2.143
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 2.358,
+                "photos": [
+                  {
+                    "src": "images/history/oph-06.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.754
+                  },
+                  {
+                    "src": "images/history/oph-07.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.668
+                  }
+                ]
+              },
+              {
+                "type": "photos",
+                "arrange": "row",
+                "fill": true,
+                "whole": true,
+                "grow": 2.003,
+                "photos": [
+                  {
+                    "src": "images/history/oph-08.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.667
+                  },
+                  {
+                    "src": "images/history/oph-09.jpg",
+                    "alt": "Parish picture",
+                    "flex": 1.877
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "label": "PICTURES: GOLDEN JUBILEE (1 of 4)",
