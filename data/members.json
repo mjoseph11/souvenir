@@ -459,7 +459,8 @@
       "sort": "Joseph Thomas 1",
       "approved": true,
       "indexName": "Patrick Mountney & Family",
-      "sortNote": "7 Dec (Thomas Joseph email 10:55 AM): between Thomas Joseph and Ashanth Thomas."
+      "sortNote": "7 Dec (Thomas Joseph email 10:55 AM): between Thomas Joseph and Ashanth Thomas.",
+      "verseSize": 15.5
     },
     {
       "id": "babu-varghese",
@@ -548,7 +549,8 @@
         }
       ],
       "sort": "Chacko Biju ",
-      "indexName": "Biju Chacko & Family"
+      "indexName": "Biju Chacko & Family",
+      "verseSize": 15.5
     },
     {
       "id": "biju-mani",
@@ -647,7 +649,9 @@
       ],
       "indexName": "V. S. John & Family",
       "sort": "John V. S. ",
-      "approved": true
+      "approved": true,
+      "verseSize": 15.5,
+      "verseLift": 0.18
     },
     {
       "id": "george-mathew-biju",
@@ -678,7 +682,9 @@
       ],
       "sort": "Mathew George ",
       "approved": true,
-      "indexName": "George Mathew & Family"
+      "indexName": "George Mathew & Family",
+      "verseSize": 15.5,
+      "verseLift": 0.31
     },
     {
       "id": "george-varghese",
@@ -709,7 +715,9 @@
       ],
       "sort": "Varghese George ",
       "approved": true,
-      "indexName": "George Varghese & Family"
+      "indexName": "George Varghese & Family",
+      "verseSize": 20,
+      "verseLift": 0.5
     },
     {
       "id": "jacob-george",
@@ -774,7 +782,9 @@
       ],
       "sort": "Varghese John ",
       "approved": true,
-      "indexName": "John Varghese & Family"
+      "indexName": "John Varghese & Family",
+      "verseSize": 15.5,
+      "verseLift": 0.31
     },
     {
       "id": "joseph-abraham",
@@ -853,7 +863,9 @@
       ],
       "sort": "Samuel Manoj ",
       "approved": true,
-      "indexName": "Manoj Samuel & Family"
+      "indexName": "Manoj Samuel & Family",
+      "verseSize": 17,
+      "verseLift": 0.41
     },
     {
       "id": "mathew-ninan",
@@ -962,7 +974,9 @@
       ],
       "sort": "Maret Paul J. ",
       "approved": true,
-      "indexName": "Paul J. Maret & Family"
+      "indexName": "Paul J. Maret & Family",
+      "verseSize": 17,
+      "verseLift": 0.37
     },
     {
       "id": "philipose-george",
@@ -1017,7 +1031,8 @@
       ],
       "sort": "Mathew Prince ",
       "approved": true,
-      "indexName": "Prince Mathew & Family"
+      "indexName": "Prince Mathew & Family",
+      "verseSize": 15.5
     },
     {
       "id": "rajan-eappen",
@@ -1259,7 +1274,9 @@
         }
       ],
       "sort": "Joseph Thomas ",
-      "indexName": "Thomas Joseph & Family"
+      "indexName": "Thomas Joseph & Family",
+      "verseSize": 17,
+      "verseLift": 0.44
     },
     {
       "id": "varughese-koithottu",
@@ -2420,7 +2437,9 @@
       ],
       "band": "",
       "sort": "Varki Rev. Fr. Dr. Paul ",
-      "layoutNote": "Manoj, 6 Nov: memorial page has only Achen's portrait; Mariamma Varki's page has Achen and Kochamma, the tribute, then the two standing photos; \"Mariamma Varki 2\" is her children's page. Photos are the upscaled copies in the Design folder (5 Oct). 10 Nov: memorial page redone from Manoj's \"In Memoriam_ Rev. Fr. Dr. Paul Varki.png\" design. 15 Nov: both Mariamma Varki pages moved from Past Clergy to the A–Z member pages (only messages stay in the front). 15 Nov: first page is headed as the tribute to Achen; Mariamma Varki & Family follows."
+      "layoutNote": "Manoj, 6 Nov: memorial page has only Achen's portrait; Mariamma Varki's page has Achen and Kochamma, the tribute, then the two standing photos; \"Mariamma Varki 2\" is her children's page. Photos are the upscaled copies in the Design folder (5 Oct). 10 Nov: memorial page redone from Manoj's \"In Memoriam_ Rev. Fr. Dr. Paul Varki.png\" design. 15 Nov: both Mariamma Varki pages moved from Past Clergy to the A–Z member pages (only messages stay in the front). 15 Nov: first page is headed as the tribute to Achen; Mariamma Varki & Family follows.",
+      "verseSize": 17,
+      "verseLift": 0.37
     },
     {
       "id": "markose-mani-memorial",
@@ -2705,7 +2724,9 @@
       ],
       "pending": true,
       "sort": "Mammen Thomas ",
-      "indexName": "Thomas Mammen & Family"
+      "indexName": "Thomas Mammen & Family",
+      "verseSize": 17,
+      "verseLift": 0.17
     },
     {
       "id": "v-s-mathew",
@@ -2867,7 +2888,9 @@
         }
       ],
       "sort": "George Thomas M. ",
-      "indexName": "Thomas M. George & Family"
+      "indexName": "Thomas M. George & Family",
+      "verseSize": 17,
+      "verseLift": 0.25
     },
     {
       "id": "mathew-kallelil",
@@ -3119,7 +3142,9 @@
       "sort": "Joseph Thomas 2",
       "approved": true,
       "indexName": "Ashanth Thomas & Family",
-      "sortNote": "26 Nov (Manoj DM 1:59 PM): right after Thomas Joseph."
+      "sortNote": "26 Nov (Manoj DM 1:59 PM): right after Thomas Joseph.",
+      "verseSize": 15.5,
+      "verseLift": 0.31
     },
     {
       "id": "raju-geevarghese",
@@ -3194,7 +3219,9 @@
         }
       ],
       "approved": true,
-      "indexName": "Saji Thomas & Family"
+      "indexName": "Saji Thomas & Family",
+      "verseSize": 17,
+      "verseLift": 0.37
     },
     {
       "id": "nibu-ipe-maret",
@@ -3593,7 +3620,9 @@
         }
       ],
       "layoutNote": "Design folder \"Rev. Fr. Eby Paulose\": Manoj, 7 Nov — the photo is for his in-laws, John Parackal and family. Achen will send his own photo.",
-      "indexName": "John Parackal & Family"
+      "indexName": "John Parackal & Family",
+      "verseSize": 20,
+      "verseLift": 0.5
     },
     {
       "id": "cherian-koshy",
@@ -3618,7 +3647,9 @@
         }
       ],
       "approved": true,
-      "indexName": "Cherian Koshy & Family"
+      "indexName": "Cherian Koshy & Family",
+      "verseSize": 15.5,
+      "verseLift": 0.28
     },
     {
       "id": "mathews-thomas",
@@ -3994,7 +4025,8 @@
           ]
         }
       ],
-      "indexName": "The Kaleeckal Family"
+      "indexName": "The Kaleeckal Family",
+      "verseSize": 15.5
     },
     {
       "id": "joe-george",
@@ -4333,7 +4365,8 @@
           ]
         }
       ],
-      "indexName": "Joseph (Jiji) Philip & Family"
+      "indexName": "Joseph (Jiji) Philip & Family",
+      "verseRoom": 0.75
     },
     {
       "id": "john-mathew",
@@ -4546,7 +4579,9 @@
           ]
         }
       ],
-      "indexName": "Mathew Abraham & Family"
+      "indexName": "Mathew Abraham & Family",
+      "verseSize": 17,
+      "verseLift": 0.19
     },
     {
       "id": "easo-thomas",
