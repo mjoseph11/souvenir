@@ -432,6 +432,7 @@
 /* "mockup" pages: the family's own layout, to the inch (Ceena Mathew, 12 Nov) */
 .mk-page { width: 6.5in; margin: 0 auto; height: 100%; display: flex; flex-direction: column; gap: 0.15in; }
 .mk-photo { display: block; width: 100%; height: auto; flex-shrink: 0; }
+.mk-caption { flex: none; margin-top: -0.11in; font-size: 9pt; line-height: 1.2; font-style: italic; color: #555; text-align: center; }
 .mk-row { display: flex; gap: 0.15in; min-height: 0; }
 .mk-col { display: flex; flex-direction: column; gap: 0.05in; }
 .mk-col img { display: block; width: 100%; height: auto; }

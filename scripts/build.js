@@ -457,7 +457,7 @@ function mockupBody(mk, m) {
   const col = Number(mk.colWidth) || 0.2375;
   const pics = (mk.column || []).map((src) => `<img src="${esc(src)}" alt="${esc(m.title)}">`).join('');
   return `    <div class="mk-page"${mk.width ? ` style="width:${esc(mk.width)}"` : ''}>
-      <img class="mk-photo" src="${esc(mk.photo)}" alt="${esc(m.title)}">
+      <img class="mk-photo" src="${esc(mk.photo)}" alt="${esc(m.title)}">${mk.caption ? `<div class="mk-caption">${lines(mk.caption).map(esc).join('<br>')}</div>` : ''}
       <div class="mk-row">
         <div class="mk-col" style="flex:0 0 ${(col * 100).toFixed(2)}%">${pics}</div>
         <div class="mk-text">${lines(mk.text).map((l) => `<p>${esc(l)}</p>`).join('')}${mk.closing ? `<p class="mk-close">${esc(mk.closing)}</p>` : ''}</div>
