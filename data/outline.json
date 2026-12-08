@@ -60,7 +60,7 @@
         },
         {
           "member": "mathai-memorial",
-          "toc": "Late Very Rev. Fr. K. Mathai Cor Episcopos",
+          "toc": "Late Very Rev. K. Mathai Cor Episcopos",
           "note": "Manoj 21 Nov 3:48 PM: Achen asked to move Mathai Achen's and Varki Achen's memorials to after Barnabas Thirumeni; 3:51 PM: titles 'Late Very Rev. Fr. K Mathai Cor-Episcopa' and 'Late Rev. Fr. Paul Varki' instead of 'In Memoriam'."
         },
         {
@@ -126,7 +126,8 @@
           "label": "MANAGEMENT COMMITTEE & BOARD — GROUP PHOTOS",
           "note": "Drive Non-Member Pages ('Managing Commitee And Board Members.jpeg', 'Board Members.jpg', 18 Nov). 18 Nov (Manoj 8:16 PM): the Executive Committee page with individual photos removed - everyone is in these group photos; photos cropped top and bottom (curtain and floor) so they print larger. 5 Dec: names at the bottom in two sections, each person once (Manoj 4:32 PM; 9:49 PM: the Achens, Trustee and Secretary in the first section, section names bold): Managing Committee with the Vicar, Trustee and Secretary in brackets, then Board of Directors; Fr. Eby Paulose added as Vicar, Fr. Shibu (in the photos) as Vicar until September 2026. Names from the 2026 roster Manoj sent at 3:56 PM, no auditors; spellings as elsewhere in the book (Nithin Maret, Lee K. George, Raju Varghese).",
           "generated": {
-            "title": "Managing Committee and Board",
+            "title": "Managing Committee and Board of Directors",
+            "longTitle": true,
             "band": "2026",
             "blocks": [
               {
@@ -158,7 +159,7 @@
               }
             ]
           },
-          "toc": "Managing Committee and Board"
+          "toc": "Managing Committee and Board of Directors"
         },
         {
           "label": "DIGNITARIES: PRESIDENT OF THE UNITED STATES",
