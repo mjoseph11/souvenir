@@ -3147,7 +3147,7 @@
               "center": true,
               "lines": true,
               "size": "xs",
-              "text": "Kizhavalloor, Konni, Pathanamthitta Dist.\nHome Parish: St. Peter’s Malankara Orthodox Church, Kizhavalloor (Thumpamon Diocese)\nMembers of SGMOC since 2002"
+              "text": "Kizhavalloor, Konni, Pathanamthitta Dist.\nHome Parish: St. Peter’s Orthodox Valiya Palli, Kizhavalloor (Thumpamon Diocese)\nMembers of SGMOC since 2002"
             },
             {
               "type": "rule"
@@ -3166,8 +3166,9 @@
           ]
         }
       ],
-      "layoutNote": "Manoj's layout \"Golden Jubilee Family Tribute Page.png\" (Drive folder Raju Geevarghese); poem from \"Raju Geevarghese Poem_Final.docx\" (Molsey, 10 Nov; Raju agreed to the edits). The other two photos were of the typed sheet. 26 Nov (Manoj DM): names cut to the first line (Raju Geevarghese & Sosamma Raju – Valliyaparampil Family); photo bigger in the space.",
-      "indexName": "Raju Geevarghese & Family"
+      "layoutNote": "Manoj's layout \"Golden Jubilee Family Tribute Page.png\" (Drive folder Raju Geevarghese); poem from \"Raju Geevarghese Poem_Final.docx\" (Molsey, 10 Nov; Raju agreed to the edits). The other two photos were of the typed sheet. 26 Nov (Manoj DM): names cut to the first line (Raju Geevarghese & Sosamma Raju – Valliyaparampil Family); photo bigger in the space. 7 Dec (Raju, forwarded by Manoj DM 7:12 PM): Home Parish is St. Peter’s Orthodox Valiya Palli; everything else is okay (approved).",
+      "indexName": "Raju Geevarghese & Family",
+      "approved": true
     },
     {
       "id": "saji-thomas",
