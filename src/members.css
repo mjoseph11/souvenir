@@ -45,16 +45,15 @@
   .m-page.m-gallery .m-content { top: 0.92in; bottom: 0.52in; left: 0.22in; right: 0.22in; gap: 0.07in; padding-top: 0.06in; }
   .m-page.m-gallery .m-photos, .m-page.m-gallery .m-row { gap: 0.07in; }
   .m-page.m-gallery .m-fig img { border: 2px solid #fff; border-radius: 0; }
-  /* no leaf artwork behind the photos (Manoj, 18 Nov 9:05 PM: "I don't think we need to see the background") */
-  /* the header and footer bands are part of the page artwork, so the white goes on a panel behind the photos only */
-  .m-page.m-gallery .m-content { background: #fff; top: 0.86in; bottom: 0.72in; left: 0.12in; right: 0.12in; padding: 0.1in; }
+  /* no leaf artwork behind the photos (Manoj, 18 Nov 9:05 PM) — reversed 8 Dec 12:20 PM: "the white backgrounds looks a little odd ... using the background we use on the text pages?" */
+  .m-page.m-gallery .m-content { top: 0.86in; bottom: 0.72in; left: 0.12in; right: 0.12in; padding: 0.1in; }
   /* gallery rows with captions (Mission Board, 21 Nov): photo above, caption under it,
      every caption given two lines so the photos in a row stay one height */
   .m-page.m-gallery .m-photos.fill .m-fig:has(figcaption) { display: flex; flex-direction: column; }
   .m-page.m-gallery .m-photos.fill .m-fig:has(figcaption) img { flex: 1 1 0; min-height: 0; height: auto; }
   .m-page.m-gallery .m-fig figcaption { flex: none; font-size: 7.5pt; line-height: 1.2; min-height: 2.4em; margin-top: 0.02in; text-align: center; font-style: italic; color: #555; }
   .m-page.m-gallery .m-heading { margin: 0; }
-  .m-page.m-gallery .m-subheading { margin: 0 0 0.04in; font-size: 9pt; }
+  .m-page.m-gallery .m-subheading { margin: 0 0 0.04in; font-size: 9pt; color: #8a6a12; } /* darker gold: it now sits on the leaves, not white (8 Dec) */
   /* cropped gallery photos keep the top (heads) in view (Manoj 21 Nov 3:57 PM: 'shifted up') */
   .m-page.m-gallery .m-photos.fill .m-fig img { object-position: 50% 20%; }
   /* "frame": a row of photos set apart in a gold border under its own title

@@ -557,7 +557,7 @@
     },
     {
       "kind": "missing",
-      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 244 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF. Manoj 2 Dec 7:26 PM: new copy 3308x4679, but it has black boxes behind the Make in India lion (covering the start of three lines) and behind the two Fluitron logos - asked 3 Dec for one without them. Manoj 5 Dec 9:04 AM: TJ's SVG uploaded (the boxes came from his conversion) - rendered from the SVG at 3335x4717 (about 390 dpi), clean, now on p244",
+      "text": "Fluitron ad is Thomas Joseph's (TJ) (Suchin 9:39 AM, Manoj 10:41 AM) - added on p. 244 in place of Manoj's placeholder ad; the file is only 707x1000 (107 dpi) - need the original, ideally a PDF. Manoj 2 Dec 7:26 PM: new copy 3308x4679, but it has black boxes behind the Make in India lion (covering the start of three lines) and behind the two Fluitron logos - asked 3 Dec for one without them. Manoj 5 Dec 9:04 AM: TJ's SVG uploaded (the boxes came from his conversion) - rendered from the SVG at 3335x4717 (about 390 dpi), clean, now on p244; Manoj 8 Dec 12:37 PM: \"&\" changed to \"and\" (\"With best compliments from Thomas Joseph and Family\").",
       "waiting": "Thomas Joseph",
       "asked": "2026-11-19",
       "label": "SPONSOR AD: Fluitron — Thomas Joseph",
@@ -1725,9 +1725,23 @@
     {
       "kind": "question",
       "label": "HISTORY: A PILGRIMAGE OF FAITH (5 of 10)",
-      "text": "Thomas Joseph (email 7 Dec): the Hulmeville church project is told twice - A Pilgrimage of Faith pp36-37 and Building Our Church pp45-48 (land 2005/2006, groundbreaking 2007, foundation stone 2008, Christmas 2008, consecration 2009). Sample with the Pilgrimage part shortened sent to the group to decide (Mathew 8 Dec).",
+      "text": "Thomas Joseph (email 7 Dec): the Hulmeville church project is told twice - A Pilgrimage of Faith pp36-37 and Building Our Church pp45-48 (land 2005/2006, groundbreaking 2007, foundation stone 2008, Christmas 2008, consecration 2009). Sample with the Pilgrimage part shortened sent to the group to decide (Mathew 8 Dec). Manoj 8 Dec 11:45 AM: keep both as they are - p37 is part of the whole history and the road map, pp45-48 the construction details; he will talk to TJ uncle.",
       "asked": "2026-12-08",
-      "waiting": "Editorial board"
+      "done": "2026-12-08"
+    },
+    {
+      "kind": "question",
+      "label": "MEMBER PAGE: Manoj Chacko",
+      "text": "Names added in small italics under the family photo: Manoj Chacko, Siji John, Jonathan Chacko and Jacob Chacko (Manoj DM 8 Dec 12:18 PM).",
+      "asked": "2026-12-08",
+      "done": "2026-12-08"
+    },
+    {
+      "kind": "question",
+      "label": "OUR PARISH IN PICTURES",
+      "text": "Picture pages (28-29, 49, 76-77, 84, 100-103) now on the page background instead of a white panel (Manoj 8 Dec 12:20 PM). Pages 50-58 have the white inside the picture files, so they are unchanged.",
+      "asked": "2026-12-08",
+      "done": "2026-12-08"
     }
   ],
   "acceptedLowres": [
