@@ -360,7 +360,8 @@ function styledBody(m, pg) {
     const maxH = sides.length ? (two ? 3.9 : 5.1) : avail - 0.2;
     wm = Math.min(4.5, maxH * a) * pscale; hm = wm / a; beside = true;
   } else {                                          // wide main: full width, phrases elsewhere
-    const maxH = sides.length ? (two ? 3.9 : 4.5) : avail - 1.9;
+    // "mainMax": a taller cap for a wide main photo when the page has room above it (Thomas Mammen p175, Mathew 8 Dec)
+    const maxH = Number(m.mainMax) > 0 ? Number(m.mainMax) : sides.length ? (two ? 3.9 : 4.5) : avail - 1.9;
     wm = Math.min(W, maxH * a); hm = wm / a; beside = false;
   }
 

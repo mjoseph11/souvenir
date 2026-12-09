@@ -2738,7 +2738,8 @@
       "sort": "Mammen Thomas ",
       "indexName": "Thomas Mammen & Family",
       "verseSize": 17,
-      "verseLift": 0.17
+      "mainMax": 4.9,
+      "verseRoom": 0.3
     },
     {
       "id": "v-s-mathew",
@@ -4187,7 +4188,8 @@
         }
       ],
       "approved": true,
-      "indexName": "Nithin Maret & Family"
+      "indexName": "Nithin Maret & Family",
+      "verseRoom": 0.35
     },
     {
       "id": "benson-panicker",

@@ -1082,9 +1082,10 @@
     {
       "kind": "question",
       "label": "MEMBER PAGE: Shijoy Kulathoor Mathew",
-      "text": "Shijoy Kulathoor Mathew's page (Daniel Kulathoor Mathew memorial box; p180 in the 22 Nov book, wrongly noted here as Shajan Mathew p186) memorial frame stretched taller than on the other memorial pages - Manoj 23 Nov 11:42 PM: that is what the family asked for; Suchin to confirm",
+      "text": "Shijoy Kulathoor Mathew's page (Daniel Kulathoor Mathew memorial box; p180 in the 22 Nov book, wrongly noted here as Shajan Mathew p186) memorial frame stretched taller than on the other memorial pages - Manoj 23 Nov 11:42 PM: that is what the family asked for; Suchin to confirm Resolved: Mathew 8 Dec, p192 is okay as it is.",
       "waiting": "Suchin",
-      "asked": "2026-11-22"
+      "asked": "2026-11-22",
+      "done": "2026-12-08"
     },
     {
       "kind": "question",
@@ -1900,6 +1901,12 @@
       "kind": "photo",
       "label": "",
       "text": "p244 Molly Mathew \"Conquer Your Future\" ad: replaced with Manoj's upscaled copy (Member Pages 8 Dec 11:06 PM, 1064x1600, twice the old 532x800), no longer low quality.",
+      "done": "2026-12-08"
+    },
+    {
+      "kind": "missing",
+      "label": "MEMBER PAGE: Thomas Mammen (2 of 2)",
+      "text": "p175: empty space at the top closed - main photo larger, the page evenly spread (new mainMax option); p180 Nithin Maret: verse moved clear of the second photo (Mathew 8 Dec).",
       "done": "2026-12-08"
     }
   ],
