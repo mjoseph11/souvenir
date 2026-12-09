@@ -1914,6 +1914,18 @@
     {
       "src": "images/church-family/journey-of-faith.jpg",
       "why": "p249 A Journey of Faith: 143 dpi (Mathew 5 Dec: close to the 150 line, prints fine; kept as is)"
+    },
+    {
+      "src": "images/history/pil-16.jpg",
+      "why": "p38 Sunthroneeso of H.G. Zachariah Mar Nicholovos: 101 dpi; kept as is (Mathew 8 Dec: picture is ok)"
+    },
+    {
+      "src": "images/ministries/mission-board/mb-32.jpg",
+      "why": "p99 With Bensalem EMS paramedics, 2024: 127 dpi; kept as is (Mathew 8 Dec: picture is ok)"
+    },
+    {
+      "src": "images/ministries/mission-board/mb-48.jpg",
+      "why": "p104 Sunday School children with Christmas shoeboxes: 126 dpi; kept as is (Mathew 8 Dec: picture is ok)"
     }
   ]
 }
