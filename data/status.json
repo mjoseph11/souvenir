@@ -1939,6 +1939,12 @@
       "label": "MESSAGE: GEEVARGHESE RAMBAN",
       "text": "p14: poem one line lower; a line of space after \"Very Rev. Geevarghese Ramban\"; \"Vicar of St. Gregorios Malankara Orthodox Church, 2011–2026\" shortened to \"Vicar 2011–2026\"; signature moved a little left (Mathew 9 Dec).",
       "done": "2026-12-09"
+    },
+    {
+      "kind": "missing",
+      "label": "MESSAGE: VICAR — REV. FR. EBY PAULOSE",
+      "text": "pp15-17 (Vicar, Trustee, Secretary messages): a line of space after the name under the photo, and \"St. Gregorios Malankara Orthodox Church, Bensalem\" removed from under the title, as on p14 (Mathew 9 Dec).",
+      "done": "2026-12-09"
     }
   ],
   "acceptedLowres": [
