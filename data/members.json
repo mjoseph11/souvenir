@@ -4700,11 +4700,17 @@
               "text": "Rev. Fr. Eby Paulose • Anita Ann Paulose\nElizabeth Sarah Paulose • Joshua Geevarghese Paulose • Rebekah Ann Paulose"
             },
             {
+              "type": "verse",
+              "text": "As each has received a gift, use it to serve one another, as good stewards of God’s varied grace.",
+              "ref": "1 Peter 4:10"
+            },
+            {
               "type": "closing"
             }
           ]
         }
-      ]
+      ],
+      "verseNote": "Verse from Eby Achen, WhatsApp 8 Dec 11:05 PM (was the default Psalm 127:3)."
     },
     {
       "id": "thomas-k-abraham",
