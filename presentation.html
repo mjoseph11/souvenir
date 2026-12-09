@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the SGMOC Golden Jubilee Souvenir Was Made</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Public+Sans:wght@400;600&display=swap">
+<style>
+html,body{margin:0;height:100%;background:#1E0404;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#stage>section{position:absolute;inset:0;box-sizing:border-box;display:none}
+#stage>section.on{display:flex}
+#bar{position:fixed;bottom:10px;right:16px;font:14px 'Public Sans',Arial,sans-serif;color:#D9B64A;display:flex;gap:10px;align-items:center}
+#bar button{background:none;border:1px solid #8A6D12;color:#D9B64A;border-radius:4px;font-size:16px;width:34px;height:30px;cursor:pointer}
+section { padding:128px; background:#FBF6EC; color:#2A1410; font-family:'Public Sans', Arial, sans-serif; display:flex; flex-direction:column; }
+section.dark { background:#4A0808; color:#FBF6EC; }
+h1 { font-family:'EB Garamond', Georgia, serif; font-size:96px; font-weight:600; line-height:1.05; margin:0; }
+h2 { font-family:'EB Garamond', Georgia, serif; font-size:64px; font-weight:600; line-height:1.1; color:#6B0000; margin:0 0 56px; }
+.dark h2 { color:#F3E3B5; }
+h3 { font-family:'EB Garamond', Georgia, serif; font-size:40px; font-weight:600; line-height:1.15; margin:0 0 12px; color:#2A1410; }
+p { font-size:30px; line-height:1.4; margin:0; }
+.eyebrow { font-size:24px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase; color:#8A6D12; margin:0 0 20px; }
+.dark .eyebrow { color:#D9B64A; }
+.body { color:#5A4A42; }
+.dark .body { color:#E9D9C8; }
+
+.cover { justify-content:center; }
+.cover-text { width:900px; }
+.cover .lede { font-family:'EB Garamond', Georgia, serif; font-style:italic; font-size:40px; color:#E9D9C8; margin-top:40px; }
+.page-img { position:absolute; right:128px; top:128px; width:637px; height:824px; object-fit:contain; border:3px solid #C9A227; background:#FBF6EC; }
+
+.stats { display:grid; grid-template-columns:repeat(4, 1fr); gap:40px; }
+.stat { border-top:6px solid #C9A227; padding-top:28px; }
+.stat .num { font-family:'EB Garamond', Georgia, serif; font-size:96px; font-weight:600; line-height:1; color:#6B0000; margin-bottom:16px; }
+.stat .label { font-size:24px; color:#5A4A42; }
+.spacer { flex:1; }
+.note { font-size:30px; color:#5A4A42; border-top:2px solid #E3D3B4; padding-top:28px; }
+
+.terms { display:grid; grid-template-columns:440px 1fr; column-gap:56px; row-gap:30px; align-items:baseline; }
+.terms h3 { color:#6B0000; }
+.terms .body { font-size:30px; }
+
+.cards { display:grid; grid-template-columns:repeat(3, 1fr); gap:32px; }
+.cards.two { grid-template-columns:repeat(2, 1fr); }
+.card { background:#F3E9D6; border-top:6px solid #C9A227; padding:36px 36px 40px; }
+.card .body { font-size:24px; line-height:1.45; }
+.card .num { font-family:'EB Garamond', Georgia, serif; font-size:64px; font-weight:600; line-height:1; color:#6B0000; margin-bottom:16px; }
+.card.key { background:#6B0000; border-top-color:#D9B64A; }
+.card.key h3 { color:#F3E3B5; }
+.card.key .body { color:#F3E3B5; }
+.card.key .num { color:#D9B64A; }
+
+.flow { display:flex; align-items:stretch; gap:16px; }
+.step { flex:1; background:#F3E9D6; border-top:6px solid #C9A227; padding:32px 24px 36px; }
+.step h3 { font-size:30px; }
+.step .body { font-size:24px; line-height:1.4; }
+.arr { width:48px; height:40px; flex:none; align-self:center; }
+.loopback { font-size:30px; color:#6B0000; margin-top:48px; font-weight:600; }
+
+.split { width:960px; }
+.story { display:flex; flex-direction:column; gap:22px; }
+.story p { font-size:30px; color:#5A4A42; padding-left:28px; border-left:4px solid #C9A227; }
+.story .quote { font-family:'EB Garamond', Georgia, serif; font-style:italic; font-size:40px; color:#6B0000; }
+
+.statement { font-size:96px; color:#FBF6EC; margin-bottom:64px; }
+.rules-list { margin:0; padding-left:40px; }
+.rules-list li { font-size:30px; line-height:1.4; color:#E9D9C8; margin-bottom:22px; }
+
+.spec { border-collapse:collapse; width:100%; }
+.spec th, .spec td { font-size:30px; text-align:left; padding:22px 24px; border-bottom:2px solid #E3D3B4; vertical-align:top; }
+.spec th { font-family:'EB Garamond', Georgia, serif; font-size:30px; color:#6B0000; width:380px; font-weight:600; }
+.spec td { color:#2A1410; }
+
+.cols { display:grid; grid-template-columns:1fr 1fr; gap:48px; }
+.col h3 { color:#6B0000; border-bottom:4px solid #C9A227; padding-bottom:14px; margin-bottom:24px; }
+.col ul { margin:0; padding-left:32px; }
+.col li { font-size:30px; line-height:1.4; color:#5A4A42; margin-bottom:18px; }
+
+</style></head><body>
+<div id="stage">
+<section id="cover" class="dark cover" data-transition="fade">
+<div class="cover-text">
+<p class="eyebrow">St. Gregorios Malankara Orthodox Church</p>
+<h1>How the Golden Jubilee Souvenir was made</h1>
+<p class="lede">A 254-page book, built with an AI assistant and checked by people at every step</p>
+</div>
+<img class="page-img" src="presentation/cover.jpg" alt="The souvenir’s front cover">
+</section>
+
+<section id="numbers">
+<p class="eyebrow">What we made</p>
+<h2>The book in numbers</h2>
+<div class="stats">
+<div class="stat"><p class="num">254</p><p class="label">pages, from messages and history to members, ministries and memories</p></div>
+<div class="stat"><p class="num">134</p><p class="label">family pages, every one proofread and approved by the family</p></div>
+<div class="stat"><p class="num">548</p><p class="label">saved versions of the book, each one can be looked at or undone</p></div>
+<div class="stat"><p class="num">289</p><p class="label">open questions, missing photos and fixes tracked, all closed</p></div>
+</div>
+<div class="spacer"></div>
+<p class="note">First draft: April 7, 2026 · Restarted with the new build: September 14 · Final print file: December 9</p>
+</section>
+
+<section id="tools">
+<p class="eyebrow">The tools, in plain words</p>
+<h2>Five tools, one team</h2>
+<div class="terms">
+<h3>Claude Code</h3>
+<p class="body">An AI assistant that works on a computer. You type a request in plain English; it edits the book, runs the checks and reports back.</p>
+<h3>WhatsApp connector</h3>
+<p class="body">Lets Claude read the souvenir group’s messages and pictures, and draft replies. It sends only when told to.</p>
+<h3>Google Drive connector</h3>
+<p class="body">Lets Claude fetch the writings and photos the team uploaded, and put the print file back. (“MCP” is the technical name for these connectors.)</p>
+<h3>GitHub</h3>
+<p class="body">An online home for the book’s files. It keeps every version and turns the latest one into the website.</p>
+<h3>The website</h3>
+<p class="body">The whole book as one web page, so anyone can proofread it on a phone.</p>
+</div>
+</section>
+
+<section id="flow">
+<p class="eyebrow">How it fits together</p>
+<h2>From a message to a finished page</h2>
+<div class="flow">
+<div class="step"><h3>WhatsApp &amp; Drive</h3><p class="body">Requests, writings, photos and corrections come in</p></div>
+<svg class="arr" viewBox="0 0 48 40" aria-hidden="true"><path d="M0 14h28V3l20 17-20 17V26H0z" fill="#C9A227"/></svg>
+<div class="step"><h3>Claude Code</h3><p class="body">Changes the pages that were asked for</p></div>
+<svg class="arr" viewBox="0 0 48 40" aria-hidden="true"><path d="M0 14h28V3l20 17-20 17V26H0z" fill="#C9A227"/></svg>
+<div class="step"><h3>Automatic checks</h3><p class="body">Every page is checked for layout, facts and picture quality</p></div>
+<svg class="arr" viewBox="0 0 48 40" aria-hidden="true"><path d="M0 14h28V3l20 17-20 17V26H0z" fill="#C9A227"/></svg>
+<div class="step"><h3>GitHub</h3><p class="body">Saves the version and updates the website in about a minute</p></div>
+<svg class="arr" viewBox="0 0 48 40" aria-hidden="true"><path d="M0 14h28V3l20 17-20 17V26H0z" fill="#C9A227"/></svg>
+<div class="step"><h3>The team</h3><p class="body">Looks at the page on a phone and replies</p></div>
+</div>
+<p class="loopback">↺ Feedback comes back on WhatsApp, and the loop starts again, often many times in one evening.</p>
+</section>
+
+<section id="loop">
+<p class="eyebrow">Every round of changes</p>
+<h2>The same six steps, every time</h2>
+<div class="cards">
+<div class="card"><p class="num">1</p><h3>Read</h3><p class="body">Check WhatsApp, the proof tracker and Drive for anything new.</p></div>
+<div class="card"><p class="num">2</p><h3>Change</h3><p class="body">Edit the pages that were asked for: words, photos or layout.</p></div>
+<div class="card"><p class="num">3</p><h3>Check</h3><p class="body">Rebuild the book; the automatic checks look at every page.</p></div>
+<div class="card"><p class="num">4</p><h3>Publish</h3><p class="body">Save the version to GitHub; the website updates by itself.</p></div>
+<div class="card"><p class="num">5</p><h3>Print files</h3><p class="body">When needed, rebuild the print file and review copy on Drive.</p></div>
+<div class="card key"><p class="num">6</p><h3>Ask, then send</h3><p class="body">Claude drafts the WhatsApp message. It goes out only after Mathew reads it and says “send”.</p></div>
+</div>
+</section>
+
+<section id="example">
+<div class="split">
+<p class="eyebrow">A real request, 8 December</p>
+<h2>From a phone message to page 14</h2>
+<div class="story">
+<p class="quote">“Page 14: make these four phrases bold and maroon.”</p>
+<p>Claude finds the phrases on the Vicar’s message page and styles them.</p>
+<p>The book is rebuilt and checked, and the website updates.</p>
+<p>Looking on the phone, Mathew asks for more: two even columns, matching line spacing, one line moved.</p>
+<p>A few rounds later, page 14 is approved.</p>
+</div>
+</div>
+<img class="page-img" src="presentation/p14.jpg" alt="Page 14, the Vicar’s message, with four phrases in bold maroon">
+</section>
+
+<section id="checks">
+<p class="eyebrow">Quality</p>
+<h2>Automatic checks on every page</h2>
+<div class="cards two">
+<div class="card"><h3>Layout check</h3><p class="body">Opens every page and flags text that spills over, runs under the footer, or photos squeezed out of shape.</p></div>
+<div class="card"><h3>Picture quality</h3><p class="body">Flags any photo under 150 dpi, so nothing prints blurry.</p></div>
+<div class="card"><h3>Facts guard</h3><p class="body">Names, dates and titles that were confirmed can’t be changed back by accident.</p></div>
+<div class="card"><h3>Consistency scan</h3><p class="body">Reads the whole book for names and titles. One pass changed “Mar” to “Mor” for bishops in 68 places.</p></div>
+</div>
+</section>
+
+<section id="rules" class="dark">
+<p class="eyebrow">Trust</p>
+<h1 class="statement">Claude drafts. People decide.</h1>
+<ul class="rules-list">
+<li>Nothing goes to WhatsApp or email until Mathew has read the exact message and said “send”.</li>
+<li>Every fact is checked against a source. No name goes on the In Memoriam page without confirmation.</li>
+<li>Family details stay private. The team’s spreadsheets and the proof tracker are read, never changed.</li>
+<li>Every version is saved, so any change can be undone.</li>
+</ul>
+</section>
+
+<section id="rulebook">
+<p class="eyebrow">Rules we built together · 1 of 2</p>
+<h2>How we work</h2>
+<div class="cols">
+<div class="col">
+<h3>Before anything is sent</h3>
+<ul>
+<li>Show the full draft first. A changed word or attachment means showing it again.</li>
+<li>Check for newer messages just before sending.</li>
+<li>Send to the Member Pages group unless told otherwise.</li>
+<li>Rebuilding the print file keeps the same Drive link; no group message needed.</li>
+</ul>
+</div>
+<div class="col">
+<h3>Every rebuild</h3>
+<ul>
+<li>Change the source files, never the website page by hand.</li>
+<li>Copy new approvals from the proof tracker, then update the status page.</li>
+<li>Phones show old copies: check the live site and send a fresh link.</li>
+<li>Don’t touch pictures while a print file is being built.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="style">
+<p class="eyebrow">Rules we built together · 2 of 2</p>
+<h2>How the book looks</h2>
+<div class="cols">
+<div class="col">
+<h3>Pages</h3>
+<ul>
+<li>No blank space on a page: enlarge or pair the pictures.</li>
+<li>No soft shadows: iPhones draw them as grey boxes.</li>
+<li>An even number of inner pages, for printing.</li>
+<li>QR codes only on the last page.</li>
+<li>Message pages 14–17 share one style.</li>
+</ul>
+</div>
+<div class="col">
+<h3>Names and titles</h3>
+<ul>
+<li>“Mor” for bishops; “Mar Thoma” stays as it is.</li>
+<li>Rev. Fr. Shibu Venad Mathai, Very Rev. Geevarghese Ramban, Rev. Fr. Dr. Paul Varki.</li>
+<li>“St.” always with a full stop.</li>
+<li>Curly quotation marks in verses.</li>
+<li>Names as people use them: Molsey, Shiju.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="proofs">
+<p class="eyebrow">Proofreading</p>
+<h2>Every family checked their own page</h2>
+<div class="cards two">
+<div class="card"><p class="num">134 of 134</p><h3>Family pages approved</h3><p class="body">Families checked their page on the website or in a PDF sent through the team. Approvals were recorded in the proof tracker, and each approved page lost its “Proof copy” tag.</p></div>
+<div class="card"><p class="num">289</p><h3>Items on the status page, all closed</h3><p class="body">One public page listed every open question, missing photo and blurry picture, so the editorial board always saw what was left.</p></div>
+</div>
+</section>
+
+<section id="print">
+<p class="eyebrow">The result</p>
+<h2>The final print file</h2>
+<table class="spec">
+<tr><th>Pages</th><td>254, including the front and back covers</td></tr>
+<tr><th>Page size</th><td>US Letter, 8.5 × 11 in, with extra edge for trimming</td></tr>
+<tr><th>Paper</th><td>80 lb text pages, 130 lb cover</td></tr>
+<tr><th>Spine</th><td>0.5 in</td></tr>
+<tr><th>Delivered</th><td>Print file and a review copy on Google Drive, December 9, 2026</td></tr>
+</table>
+</section>
+
+<section id="lessons">
+<p class="eyebrow">Looking back</p>
+<h2>What we learned</h2>
+<div class="cols">
+<div class="col">
+<h3>What worked</h3>
+<ul>
+<li>One source for both the website and the printed book.</li>
+<li>Small requests, seen on a phone within minutes.</li>
+<li>Checks that catch what tired eyes miss.</li>
+<li>Rules written down once and followed every time.</li>
+</ul>
+</div>
+<div class="col">
+<h3>What to watch</h3>
+<ul>
+<li>Phones keep old copies of pages; always use a fresh link.</li>
+<li>WhatsApp shrinks photos; ask for the originals.</li>
+<li>Decisions get lost in chat; keep one list of open items.</li>
+<li>The AI is fast, but a person still reads every page.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="thanks" class="dark cover">
+<div class="cover-text">
+<p class="eyebrow">Golden Jubilee · 1976–2026</p>
+<h1>Thank you</h1>
+<p class="lede">To the editorial board and every family who sent writings, photos and corrections.</p>
+<p class="body" style="margin-top:56px">Questions?</p>
+</div>
+<img class="page-img" src="presentation/p253.jpg" alt="The last page of the souvenir, Our Church Family, with two QR codes">
+</section>
+
+</div>
+<div id="bar"><button id="prev" aria-label="Previous slide">‹</button><span id="count"></span><button id="next" aria-label="Next slide">›</button><button id="fs" aria-label="Full screen">⛶</button></div>
+<script>
+const st=document.getElementById('stage'),ss=[...st.children],n=ss.length;
+let i=Math.max(0,Math.min(n-1,(parseInt(location.hash.slice(1))||1)-1));
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform='translate('+(-960*k)+'px,'+(-540*k)+'px) scale('+k+')';}
+function show(j){i=Math.max(0,Math.min(n-1,j));ss.forEach((s,x)=>s.classList.toggle('on',x===i));document.getElementById('count').textContent=(i+1)+' / '+n;history.replaceState(null,'','#'+(i+1));}
+addEventListener('resize',fit);
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();show(i+1)}else if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();show(i-1)}else if(e.key==='Home')show(0);else if(e.key==='End')show(n-1)});
+document.getElementById('prev').onclick=()=>show(i-1);
+document.getElementById('next').onclick=()=>show(i+1);
+document.getElementById('fs').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+st.addEventListener('click',e=>show(e.clientX<innerWidth/3?i-1:i+1));
+let x0=null;addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)show(d<0?i+1:i-1);x0=null});
+fit();show(i);
+</script>
+</body></html>
