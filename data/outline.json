@@ -662,9 +662,7 @@
                   }
                 ]
               }
-            ],
-            "qr": "right",
-            "qrSmall": true
+            ]
           }
         },
         {
@@ -734,8 +732,7 @@
             "src": "images/collage/jubilee-evening-3.jpg",
             "alt": "Golden Jubilee public meeting: the Thirumenis, dignitaries and the parish",
             "title": "Golden Jubilee in Pictures",
-            "fit": "cover",
-            "qr": "right"
+            "fit": "cover"
           },
           "note": "Composed from the photographer's set Manoj shared (Drive 167NQMHwkvM_OguSbH89MTcFrCoxOqqju, Member Pages 19 Nov 7:30 PM): each row's photos keep their own shape, at most 4% trimmed. Sized to the framed-art box, 8.75 x 9.44 in, white margins off the trim. Photos #82, 109, 149, 126, 108, 147, 94, 87, 104 - no individual honorees (Mathew: not a good idea to single some out)."
         },
@@ -775,8 +772,7 @@
             "src": "images/collage/jubilee-cultural-4.jpg",
             "alt": "Golden Jubilee cultural program: the chenda melam and the children",
             "title": "Golden Jubilee in Pictures",
-            "fit": "cover",
-            "qr": "right"
+            "fit": "cover"
           },
           "note": "Pictures Kiran sent on WhatsApp 8 Dec 9:40 PM at Jinu Peter's request (WhatsApp copies, 1600px); Mathew confirmed they are from the Jubilee cultural program. Sized to the framed-art box, 8.75 x 9.44 in. A fifth picture (a screenshot of a post by Biju Mani) was too small to print. Chenda melam, children."
         }
@@ -2004,7 +2000,8 @@
           "note": "Manoj's 'A Journey of Faith - 50 Years of God's Grace' design with the picnic photo (DM 22 Nov 2:09 AM, WhatsApp copy 1569x1002), turned sideways, top of the picture toward the right edge (turned 180° from the first try, Mathew 22 Nov); top and bottom extended with paper and leaves to the page shape. Last inner page, so it prints on the inside back cover.",
           "fullpage": {
             "src": "images/church-family/journey-of-faith.jpg",
-            "alt": "A Journey of Faith: the SGMOC church family at the parish picnic"
+            "alt": "A Journey of Faith: the SGMOC church family at the parish picnic",
+            "qr": true
           }
         },
         {

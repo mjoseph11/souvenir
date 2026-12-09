@@ -1915,6 +1915,12 @@
       "label": "OUR PARISH IN PICTURES",
       "text": "p51 title now \"Our Parish Memories\" (and in the contents); its QR code moved down to the bottom corner of the last picture so it covers no faces (Mathew 8 Dec).",
       "done": "2026-12-08"
+    },
+    {
+      "kind": "missing",
+      "label": "OUR CHURCH FAMILY",
+      "text": "QR code taken off the picture pages (p51, p58, p62) and put once on p253 Our Church Family, bottom right: \"Scan for more pictures\" with www.sgmoc.org under it (Mathew 8 Dec).",
+      "done": "2026-12-08"
     }
   ],
   "acceptedLowres": [
