@@ -1176,15 +1176,18 @@
 .ad-compliments .adc-contact { font-size: 20pt; color: #333; line-height: 1.6; }
 
 /* "Scan for more pictures" QR badge on picture pages (fullpage "qr", Manoj DM 28 Nov 6:04 PM) */
-.page.framed-art .pic-qr {
+.page.framed-art .pic-qr, .page.m-gallery .pic-qr {
   position: absolute; z-index: 2; bottom: calc(0.72in + var(--bleed, 0in) + 0.12in);
   display: flex; flex-direction: column; align-items: center; gap: 0.03in;
   background: #fff; padding: 0.07in 0.07in 0.05in; border: 1.5px solid var(--gold); border-radius: 4px;
 }
-.page.framed-art .pic-qr.right { right: calc(0.12in + var(--bleed, 0in)); }
-.page.framed-art .pic-qr.left { left: calc(0.12in + var(--bleed, 0in)); }
-.page.framed-art .pic-qr img { width: 0.85in; height: 0.85in; display: block; image-rendering: pixelated; }
-.page.framed-art .pic-qr span { font-size: 7pt; line-height: 1.1; color: var(--maroon); font-weight: 600; letter-spacing: 0.3px; white-space: nowrap; }
+.page.framed-art .pic-qr.right, .page.m-gallery .pic-qr.right { right: calc(0.12in + var(--bleed, 0in)); }
+.page.framed-art .pic-qr.left, .page.m-gallery .pic-qr.left { left: calc(0.12in + var(--bleed, 0in)); }
+.page.framed-art .pic-qr img, .page.m-gallery .pic-qr img { width: 0.85in; height: 0.85in; display: block; image-rendering: pixelated; }
+.page.m-gallery .pic-qr.small { padding: 0.05in 0.05in 0.04in; }
+.page.m-gallery .pic-qr.small img { width: 0.62in; height: 0.62in; }
+.page.m-gallery .pic-qr.small span { font-size: 6pt; }
+.page.framed-art .pic-qr span, .page.m-gallery .pic-qr span { font-size: 7pt; line-height: 1.1; color: var(--maroon); font-weight: 600; letter-spacing: 0.3px; white-space: nowrap; }
   /* gallery photos shown whole (30 Nov, Mission Board): the caption stays right under its photo */
   .m-page.m-gallery .m-photos.fill.whole .m-fig:has(figcaption) { justify-content: center; }
   .m-page.m-gallery .m-photos.fill.whole .m-fig:has(figcaption) img { flex: 0 1 auto; max-height: none; }
@@ -3611,6 +3614,7 @@
     <div class="m-photos fill whole" style="flex-grow:1.596"><figure class="m-fig" style="flex-grow:1.5"><img src="images/history/oph-03.jpg" alt="Parish picture"></figure><figure class="m-fig" style="flex-grow:1.333"><img src="images/history/oph-04.jpg" alt="Parish picture"></figure><figure class="m-fig" style="flex-grow:1.765"><img src="images/history/oph-05.jpg" alt="Parish picture"></figure></div>
     <div class="m-photos fill whole" style="flex-grow:2.424"><figure class="m-fig" style="flex-grow:1.449"><img src="images/history/oph-06.jpg" alt="Parish picture"></figure><figure class="m-fig" style="flex-grow:1.633"><img src="images/history/oph-07.jpg" alt="Parish picture"></figure></div>
     <div class="m-photos fill whole" style="flex-grow:2.241"><figure class="m-fig" style="flex-grow:1.667"><img src="images/history/oph-08.jpg" alt="Parish picture"></figure><figure class="m-fig" style="flex-grow:1.666"><img src="images/history/oph-09.jpg" alt="Parish picture"></figure></div>
+    <div class="pic-qr right small"><img src="images/qr/sgmoc-pictures.png" alt="QR code: SGMOC Pictures"><span>Scan for more pictures</span></div>
   </div>
   <div class="page-footer">
     <span>St. Gregorios Malankara Orthodox Church</span>
@@ -3810,6 +3814,7 @@
   </div>
   <div class="m-content">
     <img class="framed-img" src="images/collage/jubilee-cultural-4.jpg" alt="Golden Jubilee cultural program: the chenda melam and the children" style="object-fit:cover">
+    <div class="pic-qr right"><img src="images/qr/sgmoc-pictures.png" alt="QR code: SGMOC Pictures"><span>Scan for more pictures</span></div>
   </div>
   <div class="page-footer">
     <span>St. Gregorios Malankara Orthodox Church</span>

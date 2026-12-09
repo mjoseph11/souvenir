@@ -662,7 +662,9 @@
                   }
                 ]
               }
-            ]
+            ],
+            "qr": "right",
+            "qrSmall": true
           }
         },
         {
@@ -773,7 +775,8 @@
             "src": "images/collage/jubilee-cultural-4.jpg",
             "alt": "Golden Jubilee cultural program: the chenda melam and the children",
             "title": "Golden Jubilee in Pictures",
-            "fit": "cover"
+            "fit": "cover",
+            "qr": "right"
           },
           "note": "Pictures Kiran sent on WhatsApp 8 Dec 9:40 PM at Jinu Peter's request (WhatsApp copies, 1600px); Mathew confirmed they are from the Jubilee cultural program. Sized to the framed-art box, 8.75 x 9.44 in. A fifth picture (a screenshot of a post by Biju Mani) was too small to print. Chenda melam, children."
         }

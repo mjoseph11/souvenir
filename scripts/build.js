@@ -624,7 +624,9 @@ for (const section of outline.sections) {
     else if (item.placeholder) added = [{ html: placeholderPage(item), label: `PLACEHOLDER: ${item.placeholder.title}` }];
     else if (item.generated) {
       const g = item.generated;
-      const body = renderBlocks(g.blocks, { id: g.title, alt: g.title });
+      // "qr" on a picture page: the same "Scan for more pictures" badge as on the full-page pictures (p51, Mathew 8 Dec)
+      const body = renderBlocks(g.blocks, { id: g.title, alt: g.title }) + (g.qr ? `
+    <div class="pic-qr ${g.qr === 'left' ? 'left' : 'right'}${g.qrSmall ? ' small' : ''}"><img src="images/qr/sgmoc-pictures.png" alt="QR code: SGMOC Pictures"><span>Scan for more pictures</span></div>` : '');
       // "gallery": a picture page, photos edge to edge between header and footer (Manoj, 18 Nov).
       // "wide": narrower side margins, for a landscape document that should print as
       // large as the page allows (the Mayor's certificate, Manoj 18 Nov 8:16 PM).
