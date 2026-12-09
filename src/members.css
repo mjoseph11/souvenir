@@ -436,7 +436,7 @@
 .mk-row { display: flex; gap: 0.15in; min-height: 0; }
 .mk-col { display: flex; flex-direction: column; gap: 0.05in; }
 .mk-col img { display: block; width: 100%; height: auto; }
-.mk-text { flex: 1 1 0; padding-top: 0.08in; font-family: 'Open Sans', 'Segoe UI', Arial, sans-serif; font-size: 12.2pt; line-height: 1.16; color: #111; }
+.mk-text { flex: 1 1 0; padding-top: 0.08in; font-family: var(--serif, 'EB Garamond', Georgia, serif); font-size: 11.6pt; line-height: 1.2; color: #111; } /* the book's EB Garamond, like the other pages (Mathew 9 Dec; was Open Sans from Ceena's mock-up) */
 .mk-text p { margin: 0; }
 .mk-text p + p { margin-top: 1.16em; }
 .mk-text .mk-close { margin-top: 0.15in; text-align: center; font-weight: 700; color: #e0252b; }
