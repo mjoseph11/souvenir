@@ -462,7 +462,7 @@ function mockupBody(mk, m) {
       <img class="mk-photo" src="${esc(mk.photo)}" alt="${esc(m.title)}">${mk.caption ? `<div class="mk-caption">${lines(mk.caption).map(esc).join('<br>')}</div>` : ''}
       <div class="mk-row">
         <div class="mk-col" style="flex:0 0 ${(col * 100).toFixed(2)}%">${pics}</div>
-        <div class="mk-text">${lines(mk.text).map((l) => `<p>${esc(l)}</p>`).join('')}${mk.closing ? `<p class="mk-close">${esc(mk.closing)}</p>` : ''}</div>
+        <div class="mk-text">${lines(mk.text).map((l) => `<p>${esc(l)}</p>`).join('')}${mk.closing ? `<p class="mk-close">${lines(mk.closing).map(esc).join('<br>')}</p>` : ''}</div>
       </div>
     </div>`;
 }
