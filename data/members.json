@@ -1002,7 +1002,8 @@
         }
       ],
       "sort": "George Philipose ",
-      "indexName": "Philipose George & Family"
+      "indexName": "Philipose George & Family",
+      "approved": true
     },
     {
       "id": "prince-mathew",
@@ -2357,7 +2358,8 @@
             "nameSize": "24pt"
           }
         }
-      ]
+      ],
+      "approved": true
     },
     {
       "id": "paul-varki-in-memoriam",
@@ -2372,8 +2374,7 @@
             "name": "Rev. Fr. Dr. Paul Varki",
             "dates": "February 7, 1931 – March 26, 2014",
             "role": "Pioneer • Spiritual Leader • Faithful Servant",
-            "text": "Rev. Fr. Dr. Paul Varki was a pioneering spiritual leader whose dedication helped lay the foundation for Malankara Orthodox worship in the Philadelphia region. Beginning in 1965, he played an instrumental role in bringing Orthodox Christians together for worship, fostering an ecumenical fellowship that eventually contributed to the establishment of the parish in 1976.\n\nAfter obtaining his Master of Divinity degree from Princeton Theological Seminary, he pursued further studies in psychology, earning his doctorate. His academic accomplishments complemented his spiritual calling, reflecting his lifelong commitment to faith, education, and service.\n\nThrough his vision, leadership, and tireless efforts, Rev. Fr. Paul Varki helped nurture the early Orthodox community in Philadelphia. His contributions remain an important part of the history of St. Gregorios Malankara Orthodox Church and the spiritual heritage of generations who followed.",
-            "family": "Mariamma Varki and Family"
+            "text": "Rev. Fr. Dr. Paul Varki was a pioneering spiritual leader whose dedication helped lay the foundation for Malankara Orthodox worship in the Philadelphia region. Beginning in 1965, he played an instrumental role in bringing Orthodox Christians together for worship, fostering an ecumenical fellowship that eventually contributed to the establishment of the parish in 1976.\n\nAfter obtaining his Master of Divinity degree from Princeton Theological Seminary, he pursued further studies in psychology, earning his doctorate. His academic accomplishments complemented his spiritual calling, reflecting his lifelong commitment to faith, education, and service.\n\nThrough his vision, leadership, and tireless efforts, Rev. Fr. Paul Varki helped nurture the early Orthodox community in Philadelphia. His contributions remain an important part of the history of St. Gregorios Malankara Orthodox Church and the spiritual heritage of generations who followed."
           }
         }
       ],
@@ -2468,7 +2469,8 @@
       "placement": "outline",
       "indexName": "Late Dn. Markose Mani",
       "sort": "Mani Deacon Markose ",
-      "layoutNote": "Manoj, 10 Nov: \"In Memoriam_ Dn. Markose Mani.png\" design; portrait \"IMG_7915 - C. Mani.jpeg\" (2002), cropped to drop the date stamp. 21 Nov (Manoj 3:51 PM): title 'Late Dn. Markose Mani' instead of 'In Memoriam'."
+      "layoutNote": "Manoj, 10 Nov: \"In Memoriam_ Dn. Markose Mani.png\" design; portrait \"IMG_7915 - C. Mani.jpeg\" (2002), cropped to drop the date stamp. 21 Nov (Manoj 3:51 PM): title 'Late Dn. Markose Mani' instead of 'In Memoriam'.",
+      "approved": true
     },
     {
       "id": "cherian-mani",
@@ -3049,7 +3051,8 @@
       "head": {
         "names": "John Chacko & Annie John",
         "place": "Vaniapurackal, Thiruvalla"
-      }
+      },
+      "approved": true
     },
     {
       "id": "ipe-maret",
@@ -4014,7 +4017,6 @@
       "name": "Kaleeckal Family",
       "title": "The Kaleeckal Family",
       "sort": "Kaleeckal ",
-      "pending": true,
       "layoutNote": "Design folder \"Rev. Fr. Kaleeckal Mathai Cor Episcopos\" (26 Oct): one family photo, no text. The title is a guess; ask Manoj what the page should be called.",
       "pages": [
         {
@@ -4034,7 +4036,8 @@
         }
       ],
       "indexName": "The Kaleeckal Family",
-      "verseSize": 15.5
+      "verseSize": 15.5,
+      "approved": true
     },
     {
       "id": "joe-george",
