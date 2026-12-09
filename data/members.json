@@ -1279,7 +1279,8 @@
       "sort": "Joseph Thomas ",
       "indexName": "Thomas Joseph & Family",
       "verseSize": 17,
-      "verseLift": 0.44
+      "verseLift": 0.44,
+      "approved": true
     },
     {
       "id": "varughese-koithottu",
@@ -1436,7 +1437,8 @@
       ],
       "sort": "Ittyachen Biju ",
       "indexName": "The Ittyachen Family",
-      "layoutNote": "Jeremiah 29:11 above the picture (Manoj, group 6 Dec 10:22 AM: he had a verse on top of his picture as well)."
+      "layoutNote": "Jeremiah 29:11 above the picture (Manoj, group 6 Dec 10:22 AM: he had a verse on top of his picture as well).",
+      "approved": true
     },
     {
       "id": "cherian-t-george",
@@ -1818,7 +1820,8 @@
       ],
       "sort": "John Jinu ",
       "layoutNote": "10 Nov: rewritten text \"A Faith We Received.docx\" (older version moved to Old); verse dropped as in the new version. 26 Nov (Manoj DM): title on one line, across the page.",
-      "indexName": "Jinu John & Family"
+      "indexName": "Jinu John & Family",
+      "approved": true
     },
     {
       "id": "korah-mani",
@@ -2056,7 +2059,8 @@
         }
       ],
       "sort": "George Saji ",
-      "indexName": "Saji George & Family"
+      "indexName": "Saji George & Family",
+      "approved": true
     },
     {
       "id": "samuel-daniel",
@@ -2579,10 +2583,10 @@
           ]
         }
       ],
-      "pending": true,
       "sort": "Joy Blossom ",
       "indexName": "Blossom Joy & Family",
-      "layoutNote": "26 Nov (Manoj DM): writing narrower and larger to fill the space beside the photo. 29 Nov (Manoj DM 10:36 AM: \"move text more left\"): writing placed next to the photo, away from the floral border."
+      "layoutNote": "26 Nov (Manoj DM): writing narrower and larger to fill the space beside the photo. 29 Nov (Manoj DM 10:36 AM: \"move text more left\"): writing placed next to the photo, away from the floral border.",
+      "approved": true
     },
     {
       "id": "v-c-thomas",
