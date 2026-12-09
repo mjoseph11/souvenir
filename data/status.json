@@ -1957,6 +1957,12 @@
       "label": "ICON: ST. MARY",
       "text": "Icon page titles: p3 \"St. Mary, the Theotokos\", p4 \"St. Thomas, the Apostle of India\", p5 \"St. Gregorios of Parumala, Our Patron Saint\" (Mathew 9 Dec).",
       "done": "2026-12-09"
+    },
+    {
+      "kind": "missing",
+      "label": "PORTRAIT: H.G. MATHEWS MAR BARNABAS",
+      "text": "p7 title now \"Late Lamented H.G. Mathews Mor Barnabas\" (Mathew 9 Dec); \"Mar\" in body text unchanged.",
+      "done": "2026-12-09"
     }
   ],
   "acceptedLowres": [
