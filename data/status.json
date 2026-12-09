@@ -1322,16 +1322,18 @@
     {
       "kind": "question",
       "label": "IN MEMORIAM: CHURCH MEMBERS",
-      "text": "p58, still to decide: (1) add the departed named on other memorial and member pages (P. K. Abraham & Annamma, Kunjuvarughese & Annamma Kappil, Kuruvila Mani, C. K. Johny, Gracyamma Johny, Saramma Varkey, T. O. Thomas & Annamma Thomas, Very Rev. Christophorus Ramban)? Manoj 25 Nov 11:37 AM: possible, but the list gets longer; no decision yet. (2) Aleyamma Oommen: Manoj's list says \"Mother of Aleyamma Paul or mother of Ipe Maret\" - one person or two? Listed once.",
+      "text": "p58 (now p45), still to decide: (1) add the departed named on other memorial and member pages (P. K. Abraham & Annamma, Kunjuvarughese & Annamma Kappil, Kuruvila Mani, C. K. Johny, Gracyamma Johny, Saramma Varkey, T. O. Thomas & Annamma Thomas, Very Rev. Christophorus Ramban)? Manoj 25 Nov 11:37 AM: possible, but the list gets longer; no decision yet. (2) Aleyamma Oommen: Manoj's list says \"Mother of Aleyamma Paul or mother of Ipe Maret\" - one person or two? Listed once. Resolved: Mathew 8 Dec, the page as it is now (p45) is final.",
       "waiting": "Member Pages group",
-      "asked": "2026-11-25"
+      "asked": "2026-11-25",
+      "done": "2026-12-08"
     },
     {
       "kind": "missing",
       "label": "IN MEMORIAM: CHURCH MEMBERS",
-      "text": "p58 to be redone from a double-checked list: four living relatives of a member were on Santosh's list by mistake (given as a prayer list for Qurbana, not a memorial list) - removed 24 Nov evening (Shiju, Manoj 8:01 PM, Molsey 9:00 PM). Shiju 9:34 PM: remove them and redo the whole page from Santosh's new list so it is double checked; Mathew 9:38 PM: will do. Manoj reviewing all names with Santosh tonight",
+      "text": "p58 (now p45) to be redone from a double-checked list: four living relatives of a member were on Santosh's list by mistake (given as a prayer list for Qurbana, not a memorial list) - removed 24 Nov evening (Shiju, Manoj 8:01 PM, Molsey 9:00 PM). Shiju 9:34 PM: remove them and redo the whole page from Santosh's new list so it is double checked; Mathew 9:38 PM: will do. Manoj reviewing all names with Santosh tonight Resolved: Mathew 8 Dec, the page as it is now (p45) is final.",
       "waiting": "Manoj / Santosh",
-      "asked": "2026-11-24"
+      "asked": "2026-11-24",
+      "done": "2026-12-08"
     },
     {
       "kind": "question",
@@ -1834,6 +1836,12 @@
       "kind": "missing",
       "label": "MESSAGE: METROPOLITAN (PORTRAIT)",
       "text": "p13 title now \"H.G. Zachariah Mor Nicholovos\" (and the contents line); \"Mar\" elsewhere in the book unchanged (Mathew 8 Dec).",
+      "done": "2026-12-08"
+    },
+    {
+      "kind": "missing",
+      "label": "IN MEMORIAM: CHURCH MEMBERS",
+      "text": "p45: \"Peter Kunnell\" corrected to \"Peter Kunnel\" (Mathew 8 Dec).",
       "done": "2026-12-08"
     }
   ],
