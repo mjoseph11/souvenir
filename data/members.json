@@ -3086,7 +3086,8 @@
         }
       ],
       "sort": "Maret Ipe 1",
-      "indexName": "Ipe Maret & Family"
+      "indexName": "Ipe Maret & Family",
+      "approved": true
     },
     {
       "id": "mathew-mathew",
@@ -3573,6 +3574,7 @@
       "layoutNote": "Design folder \"Thomas Ninan\" (3 Nov): KTNinan.pdf, a finished page the family designed (\"Founding members, First elected trustee\"). Kept as sent, rendered at 300 dpi. 28 Nov: replaced with Reji Ninan's latest version (K.T. Ninan.pdf, via Manoj DM 27 Nov 7:52 PM: \"Please substitute My Parents page with this latest\"), rendered at 300 dpi.",
       "pages": [
         {
+          "dark": true,
           "blocks": [
             {
               "type": "photos",
@@ -3586,7 +3588,8 @@
           ]
         }
       ],
-      "indexName": "K. T. Ninan & Saramma Ninan"
+      "indexName": "K. T. Ninan & Saramma Ninan",
+      "band": ""
     },
     {
       "id": "thomas-ninan",
@@ -3637,7 +3640,8 @@
       "layoutNote": "Design folder \"Rev. Fr. Eby Paulose\": Manoj, 7 Nov — the photo is for his in-laws, John Parackal and family. Achen will send his own photo.",
       "indexName": "John Parackal & Family",
       "verseSize": 20,
-      "verseLift": 0.5
+      "verseLift": 0.5,
+      "approved": true
     },
     {
       "id": "cherian-koshy",
@@ -4105,7 +4109,8 @@
           ]
         }
       ],
-      "indexName": "Vinu Varghese & Family"
+      "indexName": "Vinu Varghese & Family",
+      "approved": true
     },
     {
       "id": "vivin-varghese",
@@ -4148,7 +4153,8 @@
           ]
         }
       ],
-      "indexName": "Vivin Varghese & Family"
+      "indexName": "Vivin Varghese & Family",
+      "approved": true
     },
     {
       "id": "nithin-maret",
@@ -4624,7 +4630,8 @@
           ]
         }
       ],
-      "indexName": "Easo & Susamma Thomas"
+      "indexName": "Easo & Susamma Thomas",
+      "approved": true
     },
     {
       "id": "kurian-p-varghese",
