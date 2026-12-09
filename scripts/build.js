@@ -223,6 +223,9 @@ const STYLE = process.env.STYLE !== 'off';
 // on every side, per Vistaprint's perfect-bound spec. Written to a separate
 // file so index.html, preview-style.html and the family proofs stay Letter.
 const BLEED = process.env.BLEED === '1';
+// PUBLIC=1 builds the online soft copy (soft-copy.html): no family pages, no sponsor
+// ads, and nothing an outline item marks "public": false (Mathew 9 Dec).
+const PUBLIC = process.env.PUBLIC === '1';
 const PHRASES = STYLE ? readJSON('data/phrases.json').phrases.filter((p) => p.use !== false) : [];
 const VERSES = [
   ['As for me and my house, we will serve the Lord.', 'Joshua 24:15'],
@@ -607,7 +610,10 @@ const memberSection = () => members.filter((m) => !m.placement).flatMap(memberPa
 const pages = []; // { html, label, toc?, section?, member?, index? }
 const contents = []; // lines for the index: { section } | { title, pageRef }
 
+const skipPublic = (item) => PUBLIC && (item.members || item.ads || item.public === false);
 for (const section of outline.sections) {
+  // the soft copy leaves out a section heading whose items are all print-only
+  if (section.items.every(skipPublic)) continue;
   contents.push({ section: section.name });
   // "startOn": "even" keeps a section's spreads together (left page first) by adding
   // a blank framed page before it when the page count would put it on a right page.
@@ -615,6 +621,7 @@ for (const section of outline.sections) {
     pages.push({ html: shell({ title: '', body: '', cls: 'blank-page' }), label: `BLANK (so ${section.name} starts on a left page)` });
   }
   for (const item of section.items) {
+    if (skipPublic(item)) continue;
     let added;
     if (item.file) {
       // STYLE=manoj uses src/pages/<name>-styled.html where one exists (e.g. the cover).
@@ -656,10 +663,11 @@ const memberRefs = pages.filter((p) => p.member).map((p, i) => [p, i])
 const indexLines = [
   { heading: 'Contents' },
   ...contents,
-  { heading: 'Families & Memorials' },
+  // the soft copy has no family pages; its memorials are already under Contents
+  ...(PUBLIC ? [] : [{ heading: 'Families & Memorials' }]),
   // "indexSkip": a family already listed under another entry (the Mathew family,
   // Manoj 20 Nov: one line, numbered at their first page)
-  ...memberRefs.filter((p) => !p.member.indexSkip).map((p) => ({ title: p.member.indexName || p.member.name, ref: p })),
+  ...memberRefs.filter((p) => !PUBLIC && !p.member.indexSkip).map((p) => ({ title: p.member.indexName || p.member.name, ref: p })),
 ];
 // Ad sponsors by name (Manoj, 20 Nov: "For Ad sponsors lets names individual sponsors")
 const adRefs = pages.filter((p) => p.ad);
@@ -879,9 +887,9 @@ ${bodyHtml}${layoutCheck}
 </html>
 `;
 
-const outFile = BLEED ? 'index-print.html' : 'index.html';
+const outFile = PUBLIC ? 'soft-copy.html' : BLEED ? 'index-print.html' : 'index.html';
 fs.writeFileSync(path.join(root, outFile), html);
 // preview-style.html is the link Manoj and the board already have; keep it working.
-if (STYLE && !BLEED) fs.writeFileSync(path.join(root, 'preview-style.html'), html);
+if (STYLE && !BLEED && !PUBLIC) fs.writeFileSync(path.join(root, 'preview-style.html'), html);
 const memberPageCount = pages.filter((p) => p.label.startsWith('MEMBER PAGE')).length;
 console.log(`✓ ${outFile}: ${pages.length} pages (${members.length} families on ${memberPageCount} pages, ${ads.length} ads, ${indexPageCount} index page(s))`);
