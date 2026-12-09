@@ -1951,6 +1951,12 @@
       "label": "MESSAGE: TRUSTEE",
       "text": "p16: heading \"From the Trustee’s Desk\" removed; text a little larger (10.1pt) so the page stays full (Mathew 9 Dec).",
       "done": "2026-12-09"
+    },
+    {
+      "kind": "missing",
+      "label": "ICON: ST. MARY",
+      "text": "Icon page titles: p3 \"St. Mary, the Theotokos\", p4 \"St. Thomas, the Apostle of India\", p5 \"St. Gregorios of Parumala, Our Patron Saint\" (Mathew 9 Dec).",
+      "done": "2026-12-09"
     }
   ],
   "acceptedLowres": [
