@@ -1945,6 +1945,12 @@
       "label": "MESSAGE: VICAR — REV. FR. EBY PAULOSE",
       "text": "pp15-17 (Vicar, Trustee, Secretary messages): a line of space after the name under the photo, and \"St. Gregorios Malankara Orthodox Church, Bensalem\" removed from under the title, as on p14 (Mathew 9 Dec).",
       "done": "2026-12-09"
+    },
+    {
+      "kind": "missing",
+      "label": "MESSAGE: TRUSTEE",
+      "text": "p16: heading \"From the Trustee’s Desk\" removed; text a little larger (10.1pt) so the page stays full (Mathew 9 Dec).",
+      "done": "2026-12-09"
     }
   ],
   "acceptedLowres": [
