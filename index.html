@@ -2057,12 +2057,14 @@
       .rb-poem { display: grid; grid-template-columns: 44% 1fr; margin: 0.06in 0 0; }
       .rb-col + .rb-col { border-left: 1px solid rgba(201,162,39,0.45); padding-left: 0.22in; }
       .rb-col:first-child { padding-right: 0.18in; }
-      .rb-col + .rb-col p { line-height: 2.2; } /* same gaps between verses as on the left; taller lines so the column still ends level (Mathew 8 Dec) */
+      .rb-col + .rb-col p { line-height: 2.13; } /* same gaps between verses as on the left; taller lines so the column still ends level (Mathew 8 Dec) */
       .rb-col p:last-child { margin-bottom: 0; } /* both columns start and end level (Mathew 8 Dec) */
       .rb-poem p { font-size: 10.5pt; line-height: 1.66; margin: 0 0 0.22in; break-inside: avoid; color: #2b1a10; }
       .rb-poem p span { display: block; padding-left: 0.22in; text-indent: -0.22in; }
       /* the closing blessing ends the second column (Mathew 8 Dec) */
       .rb-poem p.rb-close { font-style: italic; color: #6B0000; }
+      .rb-poem p.rb-close span { padding-left: 0; text-indent: 0; } /* the wrapped "your future ..." line starts flush, no indent (Mathew 8 Dec) */
+      .rb-poem p.rb-close span:first-child { margin-bottom: 0.18in; } /* a line of space after "Amen." */
       .rb-end p:last-child { margin-bottom: 0; } /* the blessing follows straight after "And the ages to come will glorify Him." (Mathew 8 Dec) */
     </style>
     <div class="section-heading">
