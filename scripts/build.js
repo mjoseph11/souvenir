@@ -535,11 +535,14 @@ function fullPage(f) {
     return shell({ title: f.title, cls: f.title.length > 38 ? 'framed-art long-title' : 'framed-art', body: `    <img class="framed-img" src="${esc(f.src)}" alt="${esc(f.alt || f.title)}" style="object-fit:${esc(f.fit || 'cover')}${pos}">${qr}` });
   }
   const pos = f.pos ? `;object-position:${esc(f.pos)}` : '';
-  return `<div class="page full-page"${f.bg ? ` style="background:${esc(f.bg)}"` : ''}>
+  // "onlineTurn": the soft copy shows a sideways picture page turned counter-clockwise,
+  // so it reads upright on screen (Our Church Family, Mathew 9 Dec)
+  const turn = PUBLIC && f.onlineTurn;
+  return `${turn ? '<div class="turned-page">' : ''}<div class="page full-page"${f.bg ? ` style="background:${esc(f.bg)}"` : ''}>
   <img src="${esc(f.src)}" alt="${esc(f.alt || '')}" style="object-fit:${esc(f.fit || 'cover')}${pos}">${f.qr ? `
   <div class="pic-qr left"><img src="images/qr/sgmoc-pictures-clear.png" alt="QR code: SGMOC Pictures"><span>Scan for more pictures</span></div>
   <div class="pic-qr right"><img src="images/qr/sgmoc-website-clear.png" alt="QR code: www.sgmoc.org"><span>www.sgmoc.org</span></div>` : ''}
-</div>
+</div>${turn ? '</div>' : ''}
 `;
 }
 

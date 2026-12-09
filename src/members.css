@@ -496,3 +496,7 @@
   .m-page.m-gallery .m-photos.fill.whole .m-fig figcaption { min-height: 1.2em; }
   .m-page.m-gallery .m-photos.fill.whole { padding: 0 0.1in; gap: 0.13in; }
   .m-page.m-gallery .m-content:has(.m-photos.fill.whole) { gap: 0.1in; }
+
+/* Soft copy only: a sideways picture page turned counter-clockwise to read upright on screen */
+.turned-page { width: var(--page-h); height: var(--page-w); margin: 0.5in auto; position: relative; }
+.turned-page > .page { position: absolute; margin: 0; left: calc((var(--page-h) - var(--page-w)) / 2); top: calc((var(--page-w) - var(--page-h)) / 2); transform: rotate(-90deg); }

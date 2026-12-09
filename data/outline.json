@@ -2001,7 +2001,8 @@
           "fullpage": {
             "src": "images/church-family/journey-of-faith.jpg",
             "alt": "A Journey of Faith: the SGMOC church family at the parish picnic",
-            "qr": true
+            "qr": true,
+            "onlineTurn": "ccw"
           }
         },
         {
