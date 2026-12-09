@@ -63,8 +63,24 @@ const pictures = history.items.filter((i) => i.fullpage && /^PICTURES:/.test(i.l
   .map((i) => `<figure class="pic"><img loading="lazy" src="${esc(i.fullpage.src)}" alt="${esc(i.fullpage.alt || i.label)}"></figure>`);
 if (pictures.length) chapters.push({ id: 'jubilee-pictures', nav: 'Jubilee Pictures', html: `<h2 class="org-title">Golden Jubilee in Pictures</h2>\n${pictures.join('\n')}` });
 
-const nav = chapters.map((c) => `<a href="#${c.id}">${esc(c.nav)}</a>`).join('');
-const body = chapters.map((c) => `<section class="chapter" id="${c.id}">\n${c.html}\n</section>`).join('\n');
+// Navigation (Mathew 9 Dec: "Difficult to navigate"): a contents list at the top and in a
+// Contents panel reachable from anywhere, the era headings inside long chapters as
+// sub-entries, the current chapter named in the top bar, and "Next" at each chapter's end.
+const strip = (h) => h.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+for (const c of chapters) {
+  c.subs = [];
+  c.html = c.html.replace(/<h2 class="org-era">([\s\S]*?)<\/h2>/g, (_, t) => {
+    const id = `${c.id}-${c.subs.length + 1}`;
+    c.subs.push({ id, title: strip(t) });
+    return `<h2 class="org-era" id="${id}">${t}</h2>`;
+  });
+}
+const tocList = `<ol class="toc-list">${chapters.map((c) => `<li><a href="#${c.id}">${esc(c.nav)}</a>${c.subs.length > 1 ? `<ul>${c.subs.map((x) => `<li><a href="#${x.id}">${esc(x.title)}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ol>`;
+const body = chapters.map((c, i) => {
+  const next = chapters[i + 1];
+  const foot = `<p class="chapter-foot">${next ? `<a class="next" href="#${next.id}">Next: ${esc(next.nav)} →</a>` : ''}<a href="#contents">↑ Contents</a></p>`;
+  return `<section class="chapter" id="${c.id}" data-nav="${esc(c.nav)}">\n${c.html}\n${foot}\n</section>`;
+}).join('\n');
 
 const html = `<!DOCTYPE html>
 <html lang="en">
@@ -78,7 +94,7 @@ const html = `<!DOCTYPE html>
 <style>
 :root { --maroon:#6B0000; --gold:#C9A227; --gold-dark:#8A6D12; --cream:#FBF6EC; --ink:#2A1410; --soft:#5A4A42; --line:#E3D3B4; }
 * { box-sizing:border-box; }
-html { scroll-behavior:smooth; scroll-padding-top:110px; }
+html { scroll-behavior:smooth; scroll-padding-top:64px; }
 body { margin:0; background:var(--cream); color:var(--ink); font:19px/1.6 'EB Garamond', Georgia, serif; -webkit-text-size-adjust:100%; }
 img { max-width:100%; height:auto; display:block; }
 a { color:var(--maroon); }
@@ -88,10 +104,26 @@ a { color:var(--maroon); }
 .hero h1 { font-size:clamp(40px, 9vw, 64px); line-height:1.05; margin:0; font-weight:600; }
 .hero p.sub { font-style:italic; font-size:21px; margin:12px 0 0; color:#F1E2C8; }
 
-.bar { position:sticky; top:0; z-index:5; background:rgba(251,246,236,.97); border-bottom:1px solid var(--line); }
-.bar nav { display:flex; gap:8px; overflow-x:auto; padding:10px 14px; scrollbar-width:none; max-width:1000px; margin:0 auto; }
-.bar nav::-webkit-scrollbar { display:none; }
-.bar a { flex:none; text-decoration:none; font:600 14px/1 Arial, sans-serif; color:var(--maroon); border:1px solid var(--gold); border-radius:999px; padding:9px 14px; background:#fff; }
+.bar { position:sticky; top:0; z-index:5; background:var(--maroon); color:#F1E2C8; display:flex; align-items:center; gap:10px; padding:8px 12px; font:600 14px/1.2 Arial, sans-serif; }
+.bar .home { color:#E5C66B; text-decoration:none; flex:none; }
+.bar .here { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:400; }
+.bar button { flex:none; font:600 14px/1 Arial, sans-serif; color:var(--maroon); background:#E5C66B; border:none; border-radius:999px; padding:10px 14px; cursor:pointer; }
+.menu { position:fixed; inset:0; z-index:10; background:rgba(30,4,4,.55); }
+.menu-in { position:absolute; top:0; right:0; bottom:0; width:min(88vw, 380px); background:var(--cream); overflow-y:auto; padding:18px 20px 40px; border-left:3px solid var(--gold); }
+.menu-title { font:600 13px/1 Arial, sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-dark); margin:4px 0 12px; }
+body.menu-open { overflow:hidden; }
+.toc { margin:24px 0 8px; padding:18px 20px; background:#F3E9D6; border-top:4px solid var(--gold); }
+.toc h2 { font-size:26px; color:var(--maroon); margin:0 0 8px; }
+.toc-list { margin:0; padding-left:24px; }
+.toc-list > li { padding:6px 0; border-bottom:1px solid var(--line); font-size:20px; }
+.toc-list > li:last-child { border-bottom:none; }
+.toc-list a { text-decoration:none; color:var(--maroon); font-weight:600; display:block; padding:4px 0; }
+.toc-list ul { list-style:none; padding:0 0 4px 12px; margin:0; }
+.toc-list ul li { padding:0; font-size:17px; }
+.toc-list ul a { font-weight:400; color:var(--soft); padding:5px 0; }
+.chapter-foot { display:flex; flex-wrap:wrap; gap:12px 20px; justify-content:space-between; align-items:center; margin-top:28px; font:600 15px/1.3 Arial, sans-serif; }
+.chapter-foot a { text-decoration:none; color:var(--maroon); }
+.chapter-foot a.next { background:var(--maroon); color:#F1E2C8; padding:12px 16px; border-radius:6px; }
 
 main { max-width:760px; margin:0 auto; padding:8px 20px 40px; }
 .chapter { padding-top:28px; border-bottom:1px solid var(--line); padding-bottom:28px; }
@@ -144,19 +176,30 @@ footer a { color:#E5C66B; }
 </style>
 </head>
 <body>
-<header class="hero">
+<header class="hero" id="top">
   <p class="eyebrow">St. Gregorios Malankara Orthodox Church · Bensalem, PA</p>
   <h1>Our History</h1>
   <p class="sub">Fifty years of faith, 1976–2026</p>
 </header>
-<div class="bar"><nav aria-label="Chapters">${nav}</nav></div>
+<div class="bar"><a class="home" href="#top">Our History</a><span class="here" id="here"></span><button type="button" id="menu-btn" aria-expanded="false" aria-controls="menu">☰ Contents</button></div>
+<div class="menu" id="menu" hidden><div class="menu-in"><p class="menu-title">Contents</p>${tocList}</div></div>
 <main>
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2>${tocList}</nav>
 ${body}
 </main>
 <footer>
   <p>From the Golden Jubilee Souvenir, 1976–2026.</p>
   <p><a href="soft-copy.html">Read the souvenir as a book</a> · <a href="https://www.sgmoc.org">www.sgmoc.org</a></p>
 </footer>
+<script>
+const btn = document.getElementById('menu-btn'), menu = document.getElementById('menu'), here = document.getElementById('here');
+function setMenu(open) { menu.hidden = !open; btn.setAttribute('aria-expanded', open); document.body.classList.toggle('menu-open', open); }
+btn.onclick = () => setMenu(menu.hidden);
+menu.addEventListener('click', (e) => { if (e.target.closest('a') || e.target === menu) setMenu(false); });
+const chs = [...document.querySelectorAll('.chapter')];
+function mark() { let cur = ''; for (const c of chs) if (c.getBoundingClientRect().top < 120) cur = c.dataset.nav; here.textContent = cur; }
+addEventListener('scroll', mark, { passive: true }); mark();
+</script>
 </body>
 </html>
 `;

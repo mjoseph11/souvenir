@@ -10,7 +10,7 @@
 <style>
 :root { --maroon:#6B0000; --gold:#C9A227; --gold-dark:#8A6D12; --cream:#FBF6EC; --ink:#2A1410; --soft:#5A4A42; --line:#E3D3B4; }
 * { box-sizing:border-box; }
-html { scroll-behavior:smooth; scroll-padding-top:110px; }
+html { scroll-behavior:smooth; scroll-padding-top:64px; }
 body { margin:0; background:var(--cream); color:var(--ink); font:19px/1.6 'EB Garamond', Georgia, serif; -webkit-text-size-adjust:100%; }
 img { max-width:100%; height:auto; display:block; }
 a { color:var(--maroon); }
@@ -20,10 +20,26 @@ a { color:var(--maroon); }
 .hero h1 { font-size:clamp(40px, 9vw, 64px); line-height:1.05; margin:0; font-weight:600; }
 .hero p.sub { font-style:italic; font-size:21px; margin:12px 0 0; color:#F1E2C8; }
 
-.bar { position:sticky; top:0; z-index:5; background:rgba(251,246,236,.97); border-bottom:1px solid var(--line); }
-.bar nav { display:flex; gap:8px; overflow-x:auto; padding:10px 14px; scrollbar-width:none; max-width:1000px; margin:0 auto; }
-.bar nav::-webkit-scrollbar { display:none; }
-.bar a { flex:none; text-decoration:none; font:600 14px/1 Arial, sans-serif; color:var(--maroon); border:1px solid var(--gold); border-radius:999px; padding:9px 14px; background:#fff; }
+.bar { position:sticky; top:0; z-index:5; background:var(--maroon); color:#F1E2C8; display:flex; align-items:center; gap:10px; padding:8px 12px; font:600 14px/1.2 Arial, sans-serif; }
+.bar .home { color:#E5C66B; text-decoration:none; flex:none; }
+.bar .here { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:400; }
+.bar button { flex:none; font:600 14px/1 Arial, sans-serif; color:var(--maroon); background:#E5C66B; border:none; border-radius:999px; padding:10px 14px; cursor:pointer; }
+.menu { position:fixed; inset:0; z-index:10; background:rgba(30,4,4,.55); }
+.menu-in { position:absolute; top:0; right:0; bottom:0; width:min(88vw, 380px); background:var(--cream); overflow-y:auto; padding:18px 20px 40px; border-left:3px solid var(--gold); }
+.menu-title { font:600 13px/1 Arial, sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-dark); margin:4px 0 12px; }
+body.menu-open { overflow:hidden; }
+.toc { margin:24px 0 8px; padding:18px 20px; background:#F3E9D6; border-top:4px solid var(--gold); }
+.toc h2 { font-size:26px; color:var(--maroon); margin:0 0 8px; }
+.toc-list { margin:0; padding-left:24px; }
+.toc-list > li { padding:6px 0; border-bottom:1px solid var(--line); font-size:20px; }
+.toc-list > li:last-child { border-bottom:none; }
+.toc-list a { text-decoration:none; color:var(--maroon); font-weight:600; display:block; padding:4px 0; }
+.toc-list ul { list-style:none; padding:0 0 4px 12px; margin:0; }
+.toc-list ul li { padding:0; font-size:17px; }
+.toc-list ul a { font-weight:400; color:var(--soft); padding:5px 0; }
+.chapter-foot { display:flex; flex-wrap:wrap; gap:12px 20px; justify-content:space-between; align-items:center; margin-top:28px; font:600 15px/1.3 Arial, sans-serif; }
+.chapter-foot a { text-decoration:none; color:var(--maroon); }
+.chapter-foot a.next { background:var(--maroon); color:#F1E2C8; padding:12px 16px; border-radius:6px; }
 
 main { max-width:760px; margin:0 auto; padding:8px 20px 40px; }
 .chapter { padding-top:28px; border-bottom:1px solid var(--line); padding-bottom:28px; }
@@ -76,14 +92,16 @@ footer a { color:#E5C66B; }
 </style>
 </head>
 <body>
-<header class="hero">
+<header class="hero" id="top">
   <p class="eyebrow">St. Gregorios Malankara Orthodox Church · Bensalem, PA</p>
   <h1>Our History</h1>
   <p class="sub">Fifty years of faith, 1976–2026</p>
 </header>
-<div class="bar"><nav aria-label="Chapters"><a href="#christianity-in-india">Christianity in India</a><a href="#pilgrimage">A Pilgrimage of Faith</a><a href="#timeline">Timeline</a><a href="#founding-members">Founding Members</a><a href="#in-memoriam">In Memoriam</a><a href="#building">Building Our Church</a><a href="#trustees">Trustees &amp; Secretaries</a><a href="#jubilee-pictures">Jubilee Pictures</a></nav></div>
+<div class="bar"><a class="home" href="#top">Our History</a><span class="here" id="here"></span><button type="button" id="menu-btn" aria-expanded="false" aria-controls="menu">☰ Contents</button></div>
+<div class="menu" id="menu" hidden><div class="menu-in"><p class="menu-title">Contents</p><ol class="toc-list"><li><a href="#christianity-in-india">Christianity in India</a></li><li><a href="#pilgrimage">A Pilgrimage of Faith</a><ul><li><a href="#pilgrimage-1">The Seeds of Faith</a></li><li><a href="#pilgrimage-2">From Fellowship to Parish</a></li><li><a href="#pilgrimage-3">Through Trial to Renewal</a></li><li><a href="#pilgrimage-4">In Search of a Home</a></li><li><a href="#pilgrimage-5">A Place to Call Our Own</a></li><li><a href="#pilgrimage-6">A Vision Takes Root</a></li><li><a href="#pilgrimage-7">A Sacred Milestone</a></li><li><a href="#pilgrimage-8">A New Chapter of Leadership</a></li><li><a href="#pilgrimage-9">Growing in Faith, Ministry, and Service</a></li><li><a href="#pilgrimage-10">The Pilgrimage Continues</a></li></ul></li><li><a href="#timeline">Timeline</a></li><li><a href="#founding-members">Founding Members</a></li><li><a href="#in-memoriam">In Memoriam</a></li><li><a href="#building">Building Our Church</a><ul><li><a href="#building-1">The Groundbreaking</a></li><li><a href="#building-2">Laying the Foundation Stone</a></li><li><a href="#building-3">Building Together</a></li><li><a href="#building-4">Construction-Phase Leadership (2005–2009)</a></li><li><a href="#building-5">Board of Directors</a></li><li><a href="#building-6">Managing Committee Members</a></li></ul></li><li><a href="#trustees">Trustees &amp; Secretaries</a></li><li><a href="#jubilee-pictures">Jubilee Pictures</a></li></ol></div></div>
 <main>
-<section class="chapter" id="christianity-in-india">
+<nav class="toc" id="contents" aria-label="Contents"><h2>Contents</h2><ol class="toc-list"><li><a href="#christianity-in-india">Christianity in India</a></li><li><a href="#pilgrimage">A Pilgrimage of Faith</a><ul><li><a href="#pilgrimage-1">The Seeds of Faith</a></li><li><a href="#pilgrimage-2">From Fellowship to Parish</a></li><li><a href="#pilgrimage-3">Through Trial to Renewal</a></li><li><a href="#pilgrimage-4">In Search of a Home</a></li><li><a href="#pilgrimage-5">A Place to Call Our Own</a></li><li><a href="#pilgrimage-6">A Vision Takes Root</a></li><li><a href="#pilgrimage-7">A Sacred Milestone</a></li><li><a href="#pilgrimage-8">A New Chapter of Leadership</a></li><li><a href="#pilgrimage-9">Growing in Faith, Ministry, and Service</a></li><li><a href="#pilgrimage-10">The Pilgrimage Continues</a></li></ul></li><li><a href="#timeline">Timeline</a></li><li><a href="#founding-members">Founding Members</a></li><li><a href="#in-memoriam">In Memoriam</a></li><li><a href="#building">Building Our Church</a><ul><li><a href="#building-1">The Groundbreaking</a></li><li><a href="#building-2">Laying the Foundation Stone</a></li><li><a href="#building-3">Building Together</a></li><li><a href="#building-4">Construction-Phase Leadership (2005–2009)</a></li><li><a href="#building-5">Board of Directors</a></li><li><a href="#building-6">Managing Committee Members</a></li></ul></li><li><a href="#trustees">Trustees &amp; Secretaries</a></li><li><a href="#jubilee-pictures">Jubilee Pictures</a></li></ol></nav>
+<section class="chapter" id="christianity-in-india" data-nav="Christianity in India">
 
     
     <div class="org-el">
@@ -135,8 +153,9 @@ footer a { color:#E5C66B; }
     <div class="org-el">
     <p class="m-sign">&mdash; Neil Mathew</p>
     </div>
+<p class="chapter-foot"><a class="next" href="#pilgrimage">Next: A Pilgrimage of Faith →</a><a href="#contents">↑ Contents</a></p>
 </section>
-<section class="chapter" id="pilgrimage">
+<section class="chapter" id="pilgrimage" data-nav="A Pilgrimage of Faith">
 
     
     <div class="org-el">
@@ -148,7 +167,7 @@ footer a { color:#E5C66B; }
     </div>
     
     <div class="org-el">
-    <h2 class="org-era">The Seeds of Faith</h2>
+    <h2 class="org-era" id="pilgrimage-1">The Seeds of Faith</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">Early Malayalee Christian Fellowship in Philadelphia</p>
@@ -167,7 +186,7 @@ footer a { color:#E5C66B; }
     <p class="org-body">This fellowship had no formal denominational affiliation and was not an incorporated parish. It was, rather, a community of Malayalee Christians brought together by a shared desire to worship and remain rooted in their faith while building new lives far from their homeland. These humble gatherings planted the seeds from which an organized Orthodox Christian community in Philadelphia would soon emerge.</p>
     </div>
     <div class="org-el">
-    <h2 class="org-era">From Fellowship to Parish</h2>
+    <h2 class="org-era" id="pilgrimage-2">From Fellowship to Parish</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">The Birth of the First Orthodox Parish in Philadelphia - 1976</p>
@@ -199,7 +218,7 @@ footer a { color:#E5C66B; }
 
     
     <div class="org-el">
-    <h2 class="org-era">Through Trial to Renewal</h2>
+    <h2 class="org-era" id="pilgrimage-3">Through Trial to Renewal</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">The Reorganization and Formation of St. Gregorios Malankara Orthodox Church (1984–1988)</p>
@@ -226,7 +245,7 @@ footer a { color:#E5C66B; }
 
     
     <div class="org-el">
-    <h2 class="org-era">In Search of a Home</h2>
+    <h2 class="org-era" id="pilgrimage-4">In Search of a Home</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">Faith and Perseverance on the Journey &ndash; 1984&ndash;1995</p>
@@ -251,7 +270,7 @@ footer a { color:#E5C66B; }
     <p class="org-body">Still, the setback at Verree Road did not end the parish's search. What seemed at the time to be a closed door would soon lead the faithful to another opportunity—one that would finally give St. Gregorios Malankara Orthodox Church a place it could call its own.</p>
     </div>
     <div class="org-el">
-    <h2 class="org-era">A Place to Call Our Own</h2>
+    <h2 class="org-era" id="pilgrimage-5">A Place to Call Our Own</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">The Torresdale Avenue Years &ndash; 1995&ndash;2008</p>
@@ -278,7 +297,7 @@ footer a { color:#E5C66B; }
     <p class="org-body">The Torresdale church had fulfilled an important dream: it gave SGMOC its first permanent home. But the very growth made possible during those years created a new challenge. The parish now needed not merely a place to worship, but a larger spiritual home capable of serving its children, families, ministries, and future generations. Once again, the faithful began to look ahead - and the next stage of the pilgrimage would eventually lead them beyond Philadelphia to Bensalem.</p>
     </div>
     <div class="org-el">
-    <h2 class="org-era">A Vision Takes Root</h2>
+    <h2 class="org-era" id="pilgrimage-6">A Vision Takes Root</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">The Journey to Bensalem – 2005–2008</p>
@@ -305,7 +324,7 @@ footer a { color:#E5C66B; }
     <p class="org-body">By the end of 2008, the long-cherished dream had become a reality. On Christmas Day, December 25, 2008, the parish began worshipping at its new home in Bensalem. The occasion marked the culmination of decades of searching and perseverance—from carrying worship supplies between temporary locations to finally gathering for Holy Qurbana in a church built through the faith and sacrifice of the community.</p>
     </div>
     <div class="org-el">
-    <h2 class="org-era">A Sacred Milestone</h2>
+    <h2 class="org-era" id="pilgrimage-7">A Sacred Milestone</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">Holy Relics and Consecration – 2009</p>
@@ -323,7 +342,7 @@ footer a { color:#E5C66B; }
     <p class="org-body">Just two months later, another historic milestone followed with the Holy Consecration of the new church on May 22–23, 2009. The consecration services were led by our Diocesan Metropolitan, Late Lamented H.G. Mathews Mor Barnabas, and H.G. Zachariah Mor Nicholovos, with the participation of H.G. Dr. Mathews Mor Severios, the current Catholicos of the East and Malankara Metropolitan, and H.G. Dr. Yuhanon Mor Meletius, along with clergy, dignitaries, and faithful. The consecration prayerfully completed the parish's long journey toward establishing a permanent house of worship and formally dedicated its new spiritual home to the glory of God.</p>
     </div>
     <div class="org-el">
-    <h2 class="org-era">A New Chapter of Leadership</h2>
+    <h2 class="org-era" id="pilgrimage-8">A New Chapter of Leadership</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">2011</p>
@@ -347,7 +366,7 @@ footer a { color:#E5C66B; }
     <p class="org-body">On June 1, 2011, Rev. Fr. Shibu Venad Mathai was appointed Vicar of SGMOC, beginning a new chapter of pastoral leadership for the parish.</p>
     </div>
     <div class="org-el">
-    <h2 class="org-era">Growing in Faith, Ministry, and Service</h2>
+    <h2 class="org-era" id="pilgrimage-9">Growing in Faith, Ministry, and Service</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">2011–2023</p>
@@ -377,7 +396,7 @@ footer a { color:#E5C66B; }
     <p class="org-body">In 2023, SGMOC mourned the passing of its founding Vicar, Late Very Rev. K. Mathai Cor Episcopos. From the establishment of the parish in 1976 through decades of challenge, growth, and transformation, Mathai Achen had played a defining role in the journey of SGMOC. His passing marked the loss of a beloved spiritual father whose ministry and legacy remain deeply woven into the history of the parish.</p>
     </div>
     <div class="org-el">
-    <h2 class="org-era">The Pilgrimage Continues</h2>
+    <h2 class="org-era" id="pilgrimage-10">The Pilgrimage Continues</h2>
     </div>
     <div class="org-el">
     <p class="org-sub">Golden Jubilee and a New Chapter – 2026</p>
@@ -409,8 +428,9 @@ footer a { color:#E5C66B; }
     <div class="org-el">
     <p class="org-motto">“O Lord, You became a refuge to us in generation and generation.” — Psalm 89:1</p>
     </div>
+<p class="chapter-foot"><a class="next" href="#timeline">Next: Timeline →</a><a href="#contents">↑ Contents</a></p>
 </section>
-<section class="chapter" id="timeline">
+<section class="chapter" id="timeline" data-nav="Timeline">
 
     
     
@@ -419,8 +439,9 @@ footer a { color:#E5C66B; }
     <div class="org-el"><p class="org-sub">From the first service in Philadelphia to the Golden Jubilee, 1962&ndash;2026</p>
 <div class="org-rule"></div></div>
     <div class="org-el"><div class="tlx-cols"><div class="tlx-col"><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1962</span><span class="tlx-date">July</span></div><div class="tlx-text">First recorded Malayalam liturgical service in Philadelphia, at Late Dr. T. V. Philip’s apartment, 4900 Pine Street; celebrant Rev. Fr. K. M. Simon</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Aug.</span></div><div class="tlx-text">Monthly services begin at the chapel of Asbury Methodist Church, Chestnut Street</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1976</span><span class="tlx-date">April</span></div><div class="tlx-text">Fr. K. Mathai leads the Holy Week services of the ecumenical congregation</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Sept.</span></div><div class="tlx-text">Mathai Achen and his family move to Philadelphia</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Oct. 10</span></div><div class="tlx-text">General meeting founds St. Thomas Orthodox Church of India at Philadelphia, with Mathai Achen as Vicar</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1979</span></div><div class="tlx-text">The American Diocese is established</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1980</span><span class="tlx-date">Jan.</span></div><div class="tlx-text">The parish is incorporated in the Commonwealth of Pennsylvania</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1984</span><span class="tlx-date">Nov. 1</span></div><div class="tlx-text">Kalpana No. 69/84 of H.G. Dr. Thomas Mor Makarios establishes St. Gregorios Malankara Orthodox Church, with Rev. Fr. K. Mathai as Vicar</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1987</span><span class="tlx-date">Feb.</span></div><div class="tlx-text">The Holy Episcopal Synod ratifies the formation of the two parishes</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1988</span><span class="tlx-date">Dec. 12</span></div><div class="tlx-text">Final court decree affirms the two congregations</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1994</span></div><div class="tlx-text">Land bought at 9897 Verree Road; zoning stops the planned church</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">1995</span></div><div class="tlx-text">Church bought at 7721–31 Torresdale Avenue, Philadelphia: our first permanent home</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2005</span><span class="tlx-date">June 30</span></div><div class="tlx-text">Land bought at 4136 Hulmeville Road, Bensalem</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2006</span><span class="tlx-date">Sept. 18</span></div><div class="tlx-text">Adjoining property at 4150 Hulmeville Road added</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2007</span><span class="tlx-date">May 27</span></div><div class="tlx-text">Groundbreaking for the new church</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Aug.</span></div><div class="tlx-text">First Community Awareness Day at the Bensalem property</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2008</span><span class="tlx-date">Mar. 30</span></div><div class="tlx-text">Foundation stone laid by H.G. Mathews Mor Barnabas</div></div></div><div class="tlx-col"><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2008</span><span class="tlx-date">Dec. 25</span></div><div class="tlx-text">First worship in the new church in Bensalem, on Christmas Day</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2009</span><span class="tlx-date">Mar. 21</span></div><div class="tlx-text">Holy Relics of St. Gregorios of Parumala received at Parumala</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">May 22–23</span></div><div class="tlx-text">Holy Consecration of the church</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2011</span><span class="tlx-date">May 21</span></div><div class="tlx-text">Enthronement of H.G. Zachariah Mor Nicholovos hosted at SGMOC</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">June 1</span></div><div class="tlx-text">Rev. Fr. Shibu Venad Mathai appointed Vicar on Mathai Achen’s retirement</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2014</span></div><div class="tlx-text">Burial plots acquired at Rosedale Memorial Park: the SGMOC Cemetery</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2016</span><span class="tlx-date">May 7</span></div><div class="tlx-text">First SGMOC 5K Run/1 Mile Walk, with 323 participants</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Aug. 27</span></div><div class="tlx-text">St. Gregorios Mission and Ministry Center dedicated by H.H. Baselios Marthoma Paulose II</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2017</span><span class="tlx-date">Aug. 18–20</span></div><div class="tlx-text">First Nuhro Retreat</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2018</span><span class="tlx-date">Sept. 23</span></div><div class="tlx-text">Monument of our Patron Saint dedicated at the SGMOC Cemetery</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2020</span></div><div class="tlx-text">Worship continues without interruption through the pandemic, by livestream</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2023</span></div><div class="tlx-text">Our founding Vicar, Very Rev. K. Mathai Cor Episcopos, falls asleep in the Lord</div></div><div class="tlx-item"><div class="tlx-when"><span class="tlx-year">2026</span></div><div class="tlx-text">Golden Jubilee: fifty years of the parish</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Aug. 27</span></div><div class="tlx-text">Rev. Fr. Shibu Venad Mathai elected to the episcopate</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Sept. 27</span></div><div class="tlx-text">Rev. Fr. Shibu Venad Mathai’s final service as Vicar</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Sept. 28</span></div><div class="tlx-text">Rev. Fr. Eby Paulose takes charge as Vicar</div></div><div class="tlx-item same"><div class="tlx-when"><span class="tlx-date">Oct. 27</span></div><div class="tlx-text">Rev. Fr. Shibu Venad Mathai elevated to Ramban</div></div></div></div></div>
+<p class="chapter-foot"><a class="next" href="#founding-members">Next: Founding Members →</a><a href="#contents">↑ Contents</a></p>
 </section>
-<section class="chapter" id="founding-members">
+<section class="chapter" id="founding-members" data-nav="Founding Members">
 
     <div class="section-heading">
       <h2>Our Founding Members</h2>
@@ -469,8 +490,9 @@ footer a { color:#E5C66B; }
       </p>
       <p>&mdash; 1 Corinthians 3:11</p>
     </div>
+<p class="chapter-foot"><a class="next" href="#in-memoriam">Next: In Memoriam →</a><a href="#contents">↑ Contents</a></p>
 </section>
-<section class="chapter" id="in-memoriam">
+<section class="chapter" id="in-memoriam" data-nav="In Memoriam">
 
     
     <div class="section-heading">
@@ -550,8 +572,9 @@ footer a { color:#E5C66B; }
     </ul>
 
     <p class="imm-close">May their memory be eternal.</p>
+<p class="chapter-foot"><a class="next" href="#building">Next: Building Our Church →</a><a href="#contents">↑ Contents</a></p>
 </section>
-<section class="chapter" id="building">
+<section class="chapter" id="building" data-nav="Building Our Church">
 
     
     <div class="org-el">
@@ -570,7 +593,7 @@ footer a { color:#E5C66B; }
     <p class="org-body">The first steps included removing the garage, closing the swimming pool and engaging a land development consulting firm. Once the plans were prepared, the core team, led by Thomas Joseph, worked to obtain the necessary zoning, highway, county and township approvals. A fundraising banquet in Bensalem and a Community Day at the property in 2007 helped build awareness and support in the local community.</p>
     </div>
     <div class="org-el">
-    <h2 class="org-era">The Groundbreaking</h2>
+    <h2 class="org-era" id="building-1">The Groundbreaking</h2>
     </div>
     <div class="org-el">
     <p class="org-body">After securing land development approval, the parish celebrated the groundbreaking ceremony on May 27, 2007. Following the Holy Service at the Torresdale church, the congregation traveled in procession to the Bensalem property, where Very Rev. K. Mathai Cor Episcopos led the ceremony. With the groundbreaking complete, attention turned to finalizing the plans and preparing for construction.</p>
@@ -590,7 +613,7 @@ footer a { color:#E5C66B; }
     <div class="mb-row"><figure><img loading="lazy" src="images/history/construction/con-05.jpg" alt="Signing the construction contract."><figcaption>Signing the construction contract.</figcaption></figure><figure><img loading="lazy" src="images/history/construction/con-06.jpg" alt="Gathering for the construction contract signing."><figcaption>Gathering for the construction contract signing.</figcaption></figure></div>
     </div>
     <div class="org-el">
-    <h2 class="org-era">Laying the Foundation Stone</h2>
+    <h2 class="org-era" id="building-2">Laying the Foundation Stone</h2>
     </div>
     <div class="org-el">
     <p class="org-body">Although a few last-minute difficulties delayed work at the site until March 2008, another important milestone was reached on March 30, 2008, when H.G. Mathews Mor Barnabas, Metropolitan of the American Diocese, laid the foundation stone. Bearing the name “JESUS CHRIST” and a cross, the cornerstone remains a reminder of the faith on which the church was built.</p>
@@ -599,7 +622,7 @@ footer a { color:#E5C66B; }
     <div class="mb-row"><figure><img loading="lazy" src="images/history/construction/con-07.jpg" alt="Foundation stone laying."><figcaption>Foundation stone laying.</figcaption></figure><figure><img loading="lazy" src="images/history/construction/con-08.jpg" alt="The foundation stone."><figcaption>The foundation stone.</figcaption></figure><figure><img loading="lazy" src="images/history/construction/con-09.jpg" alt="The cornerstone today."><figcaption>The cornerstone today.</figcaption></figure></div>
     </div>
     <div class="org-el">
-    <h2 class="org-era">Building Together</h2>
+    <h2 class="org-era" id="building-3">Building Together</h2>
     </div>
     <div class="org-el">
     <p class="org-body">The four-year project required careful financial planning. Funds were raised both within and outside the parish, existing church assets were put to use, and loans from financial institutions helped cover the remaining costs. The completed project cost $3.55 million. On August 24, 2008, the parish approved a component sponsorship program, allowing individuals, families and partners to sponsor parts of the new church and receive lasting recognition.</p>
@@ -622,7 +645,7 @@ footer a { color:#E5C66B; }
     <div class="org-float right"><div class="org-fig"><img loading="lazy" class="org-photo" src="images/history/construction/con-10.jpg" alt="The commemorative consecration plaque."><p class="org-caption">The commemorative consecration plaque.</p></div><p class="org-body">As preparations for consecration continued, items needed for the services were arranged from India. The new church was consecrated on May 22 and 23, 2009, by H.G. Mathews Mor Barnabas, Metropolitan of the American Diocese; H.G. Zachariah Mor Nicholovos, Assistant Metropolitan of the American Diocese; H.G. Dr. Yuhanon Mor Meletius, Metropolitan of Thrissur; and H.G. Dr. Mathews Mor Severios, Metropolitan of Kandanad West.</p></div>
     </div>
     <div class="org-el">
-    <h2 class="org-era">Construction-Phase Leadership (2005–2009)</h2>
+    <h2 class="org-era" id="building-4">Construction-Phase Leadership (2005–2009)</h2>
     </div>
     <div class="org-el">
     <p class="org-body">The parish gratefully remembers the leaders and members who helped bring this dream to life, and the entire congregation for its faith, generosity and sacrifices.</p>
@@ -631,10 +654,10 @@ footer a { color:#E5C66B; }
     <p class="org-body">Late Very Rev. K. Mathai Cor Episcopos — Vicar and President</p><div><div>Thomas Joseph — Treasurer<br>Ipe Oommen Maret — Joint Treasurer</div><div>Paul C. Mathai — Secretary<br>Rajan P. Mathai — Joint Secretary<br>Mathew Ninan — Joint Secretary</div></div>
     </div>
     <div class="org-el">
-    <h2 class="org-era">Board of Directors</h2><div><div>Raju M. Varghese<br>Joseph Abraham</div><div>Yohannan M. Sankarathil<br>Varughese P. Issac</div><div>George M. Mathew<br>Ittykunju Abraham</div><div>V. S. Mathew<br>Josey Paul Maret</div></div>
+    <h2 class="org-era" id="building-5">Board of Directors</h2><div><div>Raju M. Varghese<br>Joseph Abraham</div><div>Yohannan M. Sankarathil<br>Varughese P. Issac</div><div>George M. Mathew<br>Ittykunju Abraham</div><div>V. S. Mathew<br>Josey Paul Maret</div></div>
     </div>
     <div class="org-el">
-    <h2 class="org-era">Managing Committee Members</h2><div><div>Lee K. George<br>Thomas Paul<br>Samuel P. Daniel<br>Mathew Kurian<br>Shiju Poovathoor<br>Ciby Abraham</div><div>V. S. John<br>Paul J. Maret<br>Biju K. Mani<br>Kuriakose Abraham<br>David P. Samuel<br>Jiji M. Koshy</div><div>Justin Mathai<br>Babu Varghese<br>John Parackal<br>Mathew Varghese<br>Varghese Chacko<br>Easo Thomas</div></div>
+    <h2 class="org-era" id="building-6">Managing Committee Members</h2><div><div>Lee K. George<br>Thomas Paul<br>Samuel P. Daniel<br>Mathew Kurian<br>Shiju Poovathoor<br>Ciby Abraham</div><div>V. S. John<br>Paul J. Maret<br>Biju K. Mani<br>Kuriakose Abraham<br>David P. Samuel<br>Jiji M. Koshy</div><div>Justin Mathai<br>Babu Varghese<br>John Parackal<br>Mathew Varghese<br>Varghese Chacko<br>Easo Thomas</div></div>
     </div>
     <div class="org-el">
     <p class="m-sign">&mdash; Thomas Joseph</p>
@@ -656,16 +679,18 @@ footer a { color:#E5C66B; }
     <div class="org-el">
     <div class="mb-row"><figure><img loading="lazy" src="images/history/construction/con-19.jpg" alt="Building our church"></figure><figure><img loading="lazy" src="images/history/construction/con-20.jpg" alt="Building our church"></figure></div>
     </div>
+<p class="chapter-foot"><a class="next" href="#trustees">Next: Trustees &amp; Secretaries →</a><a href="#contents">↑ Contents</a></p>
 </section>
-<section class="chapter" id="trustees">
+<section class="chapter" id="trustees" data-nav="Trustees &amp; Secretaries">
 
     
     <div class="org-el"><h2 class="org-title">Past Trustees &amp; Secretaries</h2></div>
     <div class="org-el"><p class="org-sub">Serving the Parish, 1976&ndash;2026</p>
 <div class="org-rule"></div></div>
     <div class="org-el"><div class="trustee-cols"><table class="trustee-table"><thead><tr><th>Year</th><th>Trustee (Treasurer)</th><th>Secretary</th></tr></thead><tbody><tr><td class="yr">1976</td><td>K.T.Ninan</td><td>M.M.Koshy</td></tr><tr><td class="yr">1977</td><td>K.T.Ninan</td><td>M.M.Koshy</td></tr><tr><td class="yr">1979</td><td>Ninan Parel &amp; Chacko Mani</td><td>Paul C Mathai</td></tr><tr><td class="yr">1980</td><td>Thomas Kunnel</td><td>Raju M Varghese</td></tr><tr><td class="yr">1982</td><td>A.O. Abraham</td><td>Varghese M Varghese</td></tr><tr><td class="yr">1984</td><td>John P John</td><td>Varghese M Varghese</td></tr><tr><td class="yr">1984</td><td>V.S Mathew</td><td>K.M Mani</td></tr><tr><td class="yr">1985</td><td>V.S Mathew</td><td>K.M Mani</td></tr><tr><td class="yr">1986</td><td>Thomas Abraham</td><td>Thomas P Varghese</td></tr><tr><td class="yr">1987</td><td>K.T.Ninan</td><td>Chacko Mathai</td></tr><tr><td class="yr">1988</td><td>K.T.Ninan</td><td>C.P.Abraham</td></tr><tr><td class="yr">1989</td><td>Korah T Mani</td><td>Kuruvilla Kurian</td></tr><tr><td class="yr">1990</td><td>Korah T Mani</td><td>Kuruvilla Kurian</td></tr><tr><td class="yr">1991</td><td>Korah T Mani</td><td>Kuruvilla Kurian</td></tr><tr><td class="yr">1992</td><td>Thomas Joseph</td><td>Thomas Kunnel</td></tr><tr><td class="yr">1993</td><td>V.S.Mathew</td><td>George M Mathew</td></tr><tr><td class="yr">1994</td><td>V.S.Mathew</td><td>George M Mathew</td></tr><tr><td class="yr">1995</td><td>Issac George</td><td>Thomas Paul</td></tr><tr><td class="yr">1996</td><td>Lee George</td><td>Thomas O Abraham</td></tr><tr><td class="yr">1997</td><td>Lee George</td><td>Thomas O Abraham</td></tr><tr><td class="yr">1998</td><td>V.S Mathew</td><td>Ittykunju Abraham</td></tr><tr><td class="yr">1999</td><td>V.S Mathew</td><td>Ittykunju Abraham</td></tr><tr><td class="yr">2000</td><td>V.S Mathew</td><td>Ittykunju Abraham</td></tr><tr><td class="yr">2001</td><td>Mathew Varghese</td><td>Yohannan Mathai</td></tr><tr><td class="yr">2002</td><td>Mathew Varghese</td><td>Yohannan Mathai</td></tr></tbody></table><table class="trustee-table"><thead><tr><th>Year</th><th>Trustee (Treasurer)</th><th>Secretary</th></tr></thead><tbody><tr><td class="yr">2003</td><td>Mathew Varghese</td><td>Yohannan Mathai</td></tr><tr><td class="yr">2004</td><td>Varughese P. Issac</td><td>George M Mathew</td></tr><tr><td class="yr">2005</td><td>Thomas Joseph</td><td>Paul C Mathai</td></tr><tr><td class="yr">2006</td><td>Thomas Joseph</td><td>Paul C Mathai</td></tr><tr><td class="yr">2007</td><td>Thomas Joseph</td><td>Paul C Mathai</td></tr><tr><td class="yr">2008</td><td>Thomas Joseph</td><td>Paul C Mathai</td></tr><tr><td class="yr">2009</td><td>Thomas Joseph</td><td>Paul C Mathai</td></tr><tr><td class="yr">2010</td><td>Thomas Ninan</td><td>Lee George</td></tr><tr><td class="yr">2011</td><td>Thomas Ninan</td><td>Rajan Mathai</td></tr><tr><td class="yr">2012</td><td>Thomas Ninan</td><td>Ciby Abraham</td></tr><tr><td class="yr">2013</td><td>Biju Mani</td><td>Ciby Abraham</td></tr><tr><td class="yr">2014</td><td>Biju Mani</td><td>Shiju Poovathoor</td></tr><tr><td class="yr">2015</td><td>Biju Mani</td><td>Shiju Poovathoor</td></tr><tr><td class="yr">2016</td><td>Binu Philip</td><td>Mathew M Kurian</td></tr><tr><td class="yr">2017</td><td>Binu Philip</td><td>Mathew M Kurian</td></tr><tr><td class="yr">2018</td><td>Biju Ittyachen</td><td>Joe John</td></tr><tr><td class="yr">2019</td><td>Biju Ittyachen</td><td>Joe John</td></tr><tr><td class="yr">2020</td><td>Thomas Cheriyan</td><td>Santosh Ninan</td></tr><tr><td class="yr">2021</td><td>Thomas Cheriyan</td><td>Santosh Ninan</td></tr><tr><td class="yr">2022</td><td>Thomas Joseph</td><td>Biju Mani</td></tr><tr><td class="yr">2023</td><td>Beena Koshy</td><td>Mathew M Kurian</td></tr><tr><td class="yr">2024</td><td>Beena Koshy</td><td>Reny Biju</td></tr><tr><td class="yr">2025</td><td>Alexander Thankachan</td><td>George M Mathew</td></tr><tr><td class="yr">2026</td><td>Thomas Ninan</td><td>Mathew M Kurian</td></tr></tbody></table></div></div>
+<p class="chapter-foot"><a class="next" href="#jubilee-pictures">Next: Jubilee Pictures →</a><a href="#contents">↑ Contents</a></p>
 </section>
-<section class="chapter" id="jubilee-pictures">
+<section class="chapter" id="jubilee-pictures" data-nav="Jubilee Pictures">
 <h2 class="org-title">Golden Jubilee in Pictures</h2>
 <figure class="pic"><img loading="lazy" src="images/collage/jubilee-collage-1-full.jpg" alt="Golden Jubilee celebration photographs"></figure>
 <figure class="pic"><img loading="lazy" src="images/collage/jubilee-collage-2-full.jpg" alt="Golden Jubilee celebration photographs"></figure>
@@ -678,11 +703,21 @@ footer a { color:#E5C66B; }
 <figure class="pic"><img loading="lazy" src="images/collage/jubilee-cultural-2.jpg" alt="Golden Jubilee cultural program: the children's dances"></figure>
 <figure class="pic"><img loading="lazy" src="images/collage/jubilee-cultural-3.jpg" alt="Golden Jubilee cultural program: the women's dance and the youth dance"></figure>
 <figure class="pic"><img loading="lazy" src="images/collage/jubilee-cultural-4.jpg" alt="Golden Jubilee cultural program: the chenda melam and the children"></figure>
+<p class="chapter-foot"><a href="#contents">↑ Contents</a></p>
 </section>
 </main>
 <footer>
   <p>From the Golden Jubilee Souvenir, 1976–2026.</p>
   <p><a href="soft-copy.html">Read the souvenir as a book</a> · <a href="https://www.sgmoc.org">www.sgmoc.org</a></p>
 </footer>
+<script>
+const btn = document.getElementById('menu-btn'), menu = document.getElementById('menu'), here = document.getElementById('here');
+function setMenu(open) { menu.hidden = !open; btn.setAttribute('aria-expanded', open); document.body.classList.toggle('menu-open', open); }
+btn.onclick = () => setMenu(menu.hidden);
+menu.addEventListener('click', (e) => { if (e.target.closest('a') || e.target === menu) setMenu(false); });
+const chs = [...document.querySelectorAll('.chapter')];
+function mark() { let cur = ''; for (const c of chs) if (c.getBoundingClientRect().top < 120) cur = c.dataset.nav; here.textContent = cur; }
+addEventListener('scroll', mark, { passive: true }); mark();
+</script>
 </body>
 </html>
