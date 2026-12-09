@@ -2734,12 +2734,12 @@
           ]
         }
       ],
-      "pending": true,
       "sort": "Mammen Thomas ",
       "indexName": "Thomas Mammen & Family",
       "verseSize": 17,
       "mainMax": 4.9,
-      "verseRoom": 0.3
+      "verseRoom": 0.3,
+      "approved": true
     },
     {
       "id": "v-s-mathew",

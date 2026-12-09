@@ -2053,7 +2053,12 @@
     <style>
       /* the four key phrases in bold maroon (Mathew 8 Dec) */
       .poem-key { color: var(--maroon); font-weight: bold; }
-      .rb-poem { column-count: 2; column-gap: 0.3in; column-rule: 1px solid rgba(201,162,39,0.45); margin: 0.06in 0 0; }
+      /* two set columns (Mathew 8 Dec): the dividing line moved left so the long lines on the right fit on one line, and "From humble seeds" ends the first column */
+      .rb-poem { display: grid; grid-template-columns: 43% 1fr; margin: 0.06in 0 0; }
+      .rb-col + .rb-col { border-left: 1px solid rgba(201,162,39,0.45); padding-left: 0.22in; }
+      .rb-col:first-child { padding-right: 0.18in; }
+      .rb-col + .rb-col { display: flex; flex-direction: column; justify-content: center; }
+      .rb-col + .rb-col p { line-height: 1.62; margin-bottom: 0.3in; }
       .rb-poem p { font-size: 10.3pt; line-height: 1.5; margin: 0 0 0.16in; break-inside: avoid; color: #2b1a10; }
       .rb-poem p span { display: block; padding-left: 0.22in; text-indent: -0.22in; }
       .rb-close { text-align: center; font-style: italic; font-size: 10.6pt; line-height: 1.5; margin: 0.08in 0 0; color: #6B0000; }
@@ -2071,7 +2076,7 @@
           <p>(Rev. Fr. Shibu Venad Mathai) &bull; Metropolitan-designate<br>Vicar of St. Gregorios Malankara Orthodox Church, 2011&ndash;2026</p>
         </div>
       </div>
-      <div class="rb-poem">
+      <div class="rb-poem"><div class="rb-col">
         <p><span>Fifty golden years of grace and light,</span>
            <span>SGMOC stands, a beacon bright.</span>
            <span>In Bensalem&rsquo;s heart, your bells still chime,</span>
@@ -2095,6 +2100,7 @@
            <span>A parish blessed in word and deed&mdash;</span>
            <span>Across the Northeast Diocese, you shine,</span>
            <span>A thriving branch of Christ, the Vine.</span></p>
+        </div><div class="rb-col">
         <p><span>You <strong class="poem-key">enrich the present</strong> with hearts open wide,</span>
            <span>Where warm hospitality and love abide.</span>
            <span>In liturgy&rsquo;s beauty, you anchor your soul;</span>
@@ -2110,6 +2116,7 @@
            <span>And finally, Godliness to perseverance.</span></p>
         <p><span>So the light of the Gospel will never grow dim,</span>
            <span>And the ages to come will glorify Him.</span></p>
+        </div>
       </div>
       <p class="rb-close">Holy, Holy, Holy, the One True God forever and ever, Amen.<br>
         May God bless St. Gregorios, Bensalem, today, and crown your future with grace all the way.</p>
@@ -7419,7 +7426,6 @@
     </div>
   </div>
   <div class="m-band">Golden Jubilee Family Sponsor</div>
-  <div class="m-badge">Pending review</div>
   <div class="m-content">
     <div class="m-photos"><figure class="m-fig"><img src="images/members/thomas-mammen-2-pages/Thomas-and-Mariam-Mammen-Thomas-Mammen.jpg" alt="Thomas Mammen &amp; Family"></figure></div>
     <div class="m-text cols bare"><p class="m-text-title">A Statement of Faith</p><p>My wife Mariam and I have been members of SGMOC since its very inception. We came to Delaware in 1975 for our respective Residency trainings. We joined the Malayalam services soon after we arrived — at first interdenominational — followed by a fellowship lunch at someone's home for which everyone contributed a dollar. The first Orthodox services started after the arrival of Rev. Fr. K. Mathai at the Chapel of what now is the Philadelphia Episcopal Cathedral at 38th and Chestnut Streets.</p><p>We were both born into Orthodox families, she in Secunderabad, I in Malaysia, and have attended Orthodox services all our lives. I attended the M. D. Seminary Higher Secondary School in Kottayam, then the location of the Orthodox Seminary. I was an Acolyte while at the Union Christian College, Alwaye. Rev. Fr. K. K. Mathews, who went on to be Barnabas Thirumeni, was our vicar while I studied at the Christian Medical College in Vellore.</p><p>We both are very proud of SGMOC for its dynamism, spirituality, community outreach and care for the members under the leadership of Rev. Fr. Shibu V. Mathai.</p><p class="m-sign">&mdash; Thomas K. Mammen MD, FACS</p></div>
@@ -7440,7 +7446,6 @@
     </div>
   </div>
   <div class="m-band">Golden Jubilee Family Sponsor</div>
-  <div class="m-badge">Pending review</div>
   <div class="m-content">
     <div class="s-stage">
       <figure class="s-main" style="left:0.47in;top:0.73in;width:6.56in;height:4.90in"><img src="images/members/thomas-mammen-2-pages/Family-1-Thomas-Mammen.jpg" alt="Thomas Mammen &amp; Family"></figure>
