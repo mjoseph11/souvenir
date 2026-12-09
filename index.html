@@ -2053,19 +2053,15 @@
     <style>
       /* the four key phrases in bold maroon (Mathew 8 Dec) */
       .poem-key { color: var(--maroon); font-weight: bold; }
-      /* two set columns (Mathew 8 Dec): the dividing line moved left so the long lines on the right fit on one line, and "From humble seeds" ends the first column */
-      .rb-poem { display: grid; grid-template-columns: 44% 1fr; margin: 0.06in 0 0; }
+      /* two set columns (Mathew 8 Dec): the dividing line moved left so the long lines on the right fit on one line, "From humble seeds" ends the first column,
+         the closing blessing ends the second; both columns use exactly the same line and verse spacing */
+      .rb-poem { display: grid; grid-template-columns: 44% 1fr; margin: 0.06in 0 0; align-items: start; }
       .rb-col + .rb-col { border-left: 1px solid rgba(201,162,39,0.45); padding-left: 0.22in; }
       .rb-col:first-child { padding-right: 0.18in; }
-      .rb-col + .rb-col p { line-height: 2.13; } /* same gaps between verses as on the left; taller lines so the column still ends level (Mathew 8 Dec) */
-      .rb-col p:last-child { margin-bottom: 0; } /* both columns start and end level (Mathew 8 Dec) */
       .rb-poem p { font-size: 10.5pt; line-height: 1.66; margin: 0 0 0.22in; break-inside: avoid; color: #2b1a10; }
+      .rb-col p:last-child { margin-bottom: 0; }
       .rb-poem p span { display: block; padding-left: 0.22in; text-indent: -0.22in; }
-      /* the closing blessing ends the second column (Mathew 8 Dec) */
       .rb-poem p.rb-close { font-style: italic; color: #6B0000; }
-      .rb-poem p.rb-close span { padding-left: 0; text-indent: 0; } /* the wrapped "your future ..." line starts flush, no indent (Mathew 8 Dec) */
-      .rb-poem p.rb-close span:first-child { margin-bottom: 0.18in; } /* a line of space after "Amen." */
-      .rb-end p:last-child { margin-bottom: 0; } /* the blessing follows straight after "And the ages to come will glorify Him." (Mathew 8 Dec) */
     </style>
     <div class="section-heading">
       <h2>Psalm of a Golden Pilgrimage</h2>
@@ -2118,12 +2114,11 @@
            <span>add to your faith, virtue, and knowledge to virtue,</span>
            <span>self-control to knowledge, steadfastness to self&#8209;control,</span>
            <span>And finally, Godliness to perseverance.</span></p>
-        <div class="rb-end">
         <p><span>So the light of the Gospel will never grow dim,</span>
            <span>And the ages to come will glorify Him.</span></p>
-        <p class="rb-close"><span>Holy, Holy, Holy, the One True God forever and ever, Amen.</span>
-           <span>May God bless St. Gregorios, Bensalem, today, and crown your future with grace all the way.</span></p>
-        </div>
+        <p class="rb-close"><span>Holy, Holy, Holy, the One True God forever and ever, Amen.</span></p>
+        <p class="rb-close"><span>May God bless St. Gregorios, Bensalem, today,</span>
+           <span>and crown your future with grace all the way.</span></p>
         </div>
       </div>
       <p class="message-sign">
