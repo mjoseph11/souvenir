@@ -418,7 +418,8 @@ function styledBody(m, pg) {
   // "verseSize" (pt) and "verseLift" (in): a bigger verse, raised into empty space above it
   // (Manoj, Member Pages 8 Dec 12:44 PM: "we can maybe use bigger verses as there is more empty space")
   const vSt = [Number(m.verseSize) > 0 ? `font-size:${Number(m.verseSize)}pt` : '', Number(m.verseLift) > 0 ? `bottom:${inch(0.42 + Number(m.verseLift))}` : ''].filter(Boolean).join(';');
-  out.push(`<p class="m-verse big s-verse"${vSt ? ` style="${vSt}"` : ''}>&ldquo;${esc(vText)}&rdquo;<br><span${Number(m.verseSize) > 0 ? ` style="font-size:${Math.round(Number(m.verseSize) * 0.75)}pt"` : ''}>&mdash; ${esc(vRef)}</span></p>`);
+  // "verseRefInline": the reference follows the verse on its last line instead of its own line (Fr. Eby, Mathew 8 Dec).
+  out.push(`<p class="m-verse big s-verse"${vSt ? ` style="${vSt}"` : ''}>&ldquo;${esc(vText)}&rdquo;${m.verseRefInline ? ' ' : '<br>'}<span${Number(m.verseSize) > 0 ? ` style="font-size:${Math.round(Number(m.verseSize) * 0.75)}pt"` : ''}>&mdash; ${esc(vRef)}</span></p>`);
   out.push(`<p class="m-closing s-close">Celebrating SGMOC&rsquo;s Golden Jubilee &bull; 1976&ndash;2026</p>`);
   if (hd) {
     const head = `<div class="s-head"><p class="s-with">${esc(hd.with || 'With Best Compliments')}</p><p class="s-hnames">${lines(hd.names).map(esc).join('<br>')}</p>${hd.place ? `<p class="s-place">${esc(hd.place)}</p>` : ''}<i class="s-hrule"></i></div>`;

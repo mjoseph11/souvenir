@@ -4710,7 +4710,9 @@
           ]
         }
       ],
-      "verseNote": "Verse from Eby Achen, WhatsApp 8 Dec 11:05 PM (was the default Psalm 127:3)."
+      "verseNote": "Verse from Eby Achen, WhatsApp 8 Dec 11:05 PM (was the default Psalm 127:3).",
+      "verseRoom": 0.15,
+      "verseRefInline": true
     },
     {
       "id": "thomas-k-abraham",
