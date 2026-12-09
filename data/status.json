@@ -599,7 +599,7 @@
     },
     {
       "kind": "missing",
-      "text": "Member proofs: 113 of 134 families approved in the book (7 Dec: Raju Geevarghese via Manoj. 5 Dec: 11 more synced from the proof tracker's Approved column, changed 3 Dec 10:52 PM - Ejo John, Dr. Gregory Varghese, Jacob George, Manoj Chacko, Mathew Varghese, Ninan Parel, Richi Oommen, Shalom Mammen, Thomas Ninan, The Kuriakose Family and Rev. Fr. Dr. Paul Varki (In Memoriam); their requested changes are already in the pages), so 21 families still carry the \"Proof copy\" tag on the website (the print file has none). Tracker row Binu Philip (Approved) matches no page - asked Manoj 29 Nov. Manoj's spreadsheet tracks sending and approvals - send approvals as they come in so the tag can be removed",
+      "text": "Member proofs: 114 of 134 families approved in the book (8 Dec: Jacob Philip p210 via Mathew. 7 Dec: Raju Geevarghese via Manoj. 5 Dec: 11 more synced from the proof tracker's Approved column, changed 3 Dec 10:52 PM - Ejo John, Dr. Gregory Varghese, Jacob George, Manoj Chacko, Mathew Varghese, Ninan Parel, Richi Oommen, Shalom Mammen, Thomas Ninan, The Kuriakose Family and Rev. Fr. Dr. Paul Varki (In Memoriam); their requested changes are already in the pages), so 20 families still carry the \"Proof copy\" tag on the website (the print file has none). Tracker row Binu Philip (Approved) matches no page - asked Manoj 29 Nov. Manoj's spreadsheet tracks sending and approvals - send approvals as they come in so the tag can be removed",
       "waiting": "Editorial board",
       "asked": "2026-11-19",
       "label": ""
@@ -1854,6 +1854,12 @@
       "kind": "missing",
       "label": "IN MEMORIAM: CHURCH MEMBERS",
       "text": "p45: \"Saramma N. M. Iype\" changed to \"Saramma Iype\" (Mathew 8 Dec).",
+      "done": "2026-12-08"
+    },
+    {
+      "kind": "missing",
+      "label": "IN MEMORIAM: CHURCH MEMBERS",
+      "text": "p45: \"M. (Thomas) V. George\" changed to \"M. V. George\" (Mathew 8 Dec).",
       "done": "2026-12-08"
     }
   ],
