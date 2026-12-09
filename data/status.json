@@ -1909,6 +1909,12 @@
       "label": "MEMBER PAGE: Thomas Mammen (2 of 2)",
       "text": "p175: empty space at the top closed - main photo larger, the page evenly spread (new mainMax option); p180 Nithin Maret: verse moved clear of the second photo (Mathew 8 Dec).",
       "done": "2026-12-08"
+    },
+    {
+      "kind": "missing",
+      "label": "OUR PARISH IN PICTURES",
+      "text": "p51 title now \"Our Parish Memories\" (and in the contents); its QR code moved down to the bottom corner of the last picture so it covers no faces (Mathew 8 Dec).",
+      "done": "2026-12-08"
     }
   ],
   "acceptedLowres": [

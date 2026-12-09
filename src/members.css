@@ -473,6 +473,10 @@
 .page.framed-art .pic-qr.right, .page.m-gallery .pic-qr.right { right: calc(0.12in + var(--bleed, 0in)); }
 .page.framed-art .pic-qr.left, .page.m-gallery .pic-qr.left { left: calc(0.12in + var(--bleed, 0in)); }
 .page.framed-art .pic-qr img, .page.m-gallery .pic-qr img { width: 0.85in; height: 0.85in; display: block; image-rendering: pixelated; }
+/* on a generated picture page the badge sits inside the photo area, so it is placed from that area's corner (p51, Mathew 8 Dec: "move the QR down, it is covering a face") */
+.page.m-gallery .pic-qr { bottom: 0.08in; }
+.page.m-gallery .pic-qr.right { right: 0.08in; }
+.page.m-gallery .pic-qr.left { left: 0.08in; }
 .page.m-gallery .pic-qr.small { padding: 0.05in 0.05in 0.04in; }
 .page.m-gallery .pic-qr.small img { width: 0.62in; height: 0.62in; }
 .page.m-gallery .pic-qr.small span { font-size: 6pt; }
