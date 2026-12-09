@@ -11,14 +11,15 @@
       /* the four key phrases in bold maroon (Mathew 8 Dec) */
       .poem-key { color: var(--maroon); font-weight: bold; }
       /* two set columns (Mathew 8 Dec): the dividing line moved left so the long lines on the right fit on one line, and "From humble seeds" ends the first column */
-      .rb-poem { display: grid; grid-template-columns: 43% 1fr; margin: 0.06in 0 0; }
+      .rb-poem { display: grid; grid-template-columns: 44% 1fr; margin: 0.06in 0 0; }
       .rb-col + .rb-col { border-left: 1px solid rgba(201,162,39,0.45); padding-left: 0.22in; }
       .rb-col:first-child { padding-right: 0.18in; }
-      .rb-col + .rb-col { display: flex; flex-direction: column; justify-content: center; }
-      .rb-col + .rb-col p { line-height: 1.62; margin-bottom: 0.3in; }
-      .rb-poem p { font-size: 10.3pt; line-height: 1.5; margin: 0 0 0.16in; break-inside: avoid; color: #2b1a10; }
+      .rb-col + .rb-col { display: flex; flex-direction: column; justify-content: space-between; }
+      .rb-col p:last-child { margin-bottom: 0; } /* both columns start and end level (Mathew 8 Dec) */
+      .rb-poem p { font-size: 10.5pt; line-height: 1.66; margin: 0 0 0.22in; break-inside: avoid; color: #2b1a10; }
       .rb-poem p span { display: block; padding-left: 0.22in; text-indent: -0.22in; }
-      .rb-close { text-align: center; font-style: italic; font-size: 10.6pt; line-height: 1.5; margin: 0.08in 0 0; color: #6B0000; }
+      /* the closing blessing ends the second column (Mathew 8 Dec) */
+      .rb-poem p.rb-close { font-style: italic; color: #6B0000; }
     </style>
     <div class="section-heading">
       <h2>Psalm of a Golden Pilgrimage</h2>
@@ -73,10 +74,10 @@
            <span>And finally, Godliness to perseverance.</span></p>
         <p><span>So the light of the Gospel will never grow dim,</span>
            <span>And the ages to come will glorify Him.</span></p>
+        <p class="rb-close"><span>Holy, Holy, Holy, the One True God forever and ever, Amen.</span>
+           <span>May God bless St. Gregorios, Bensalem, today, and crown your future with grace all the way.</span></p>
         </div>
       </div>
-      <p class="rb-close">Holy, Holy, Holy, the One True God forever and ever, Amen.<br>
-        May God bless St. Gregorios, Bensalem, today, and crown your future with grace all the way.</p>
       <p class="message-sign">
         <strong>Fr. Geevarghese Dayaroyuso</strong>
       </p>
