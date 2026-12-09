@@ -1843,6 +1843,12 @@
       "label": "IN MEMORIAM: CHURCH MEMBERS",
       "text": "p45: \"Peter Kunnell\" corrected to \"Peter Kunnel\" (Mathew 8 Dec).",
       "done": "2026-12-08"
+    },
+    {
+      "kind": "missing",
+      "label": "PORTRAIT: H.G. DR. THOMAS MAR MAKARIOS",
+      "text": "p6 title now \"Late Lamented H.G. Dr. Thomas Mor Makarios\" (Mathew 8 Dec); \"Mar\" in body text unchanged.",
+      "done": "2026-12-08"
     }
   ],
   "acceptedLowres": [
