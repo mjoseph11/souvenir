@@ -30,7 +30,9 @@ PT = 72
 ap = argparse.ArgumentParser()
 ap.add_argument("--inner", required=True, help="PDF of the inner pages, already at bleed size")
 ap.add_argument("--front", default="images/cover-pilgrimage.jpg")
-ap.add_argument("--back", default="images/back-cover-jubilee.jpg")
+# back-cover-jubilee-print.jpg is src/pages/back-cover-styled.html rendered at 300 dpi
+# (name and address are live text there); re-render it after changing that page.
+ap.add_argument("--back", default="images/back-cover-jubilee-print.jpg")
 ap.add_argument("--out", required=True)
 ap.add_argument("--spine", type=float, default=0.06,
                 help="spine width in inches — take this from Vistaprint's template")

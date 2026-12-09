@@ -54,6 +54,7 @@
   /* Cover and back cover are single full-page images: let them fill the sheet
      including the bleed, cropping rather than letterboxing. */
   .page.cover-pilgrimage img,
+  .page.back-pilgrimage .bc-art { width: 100%; height: 100%; aspect-ratio: auto; }
   .page.back-pilgrimage img { width: 100%; height: 100%; object-fit: cover; }
 
   /* Picture ("gallery") pages: the white panel sits between the header and footer
