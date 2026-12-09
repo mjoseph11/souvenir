@@ -474,12 +474,15 @@
 .page.framed-art .pic-qr.left, .page.m-gallery .pic-qr.left { left: calc(0.12in + var(--bleed, 0in)); }
 .page.framed-art .pic-qr img, .page.m-gallery .pic-qr img { width: 0.85in; height: 0.85in; display: block; image-rendering: pixelated; }
 /* on a generated picture page the badge sits inside the photo area, so it is placed from that area's corner (p51, Mathew 8 Dec: "move the QR down, it is covering a face") */
-/* the one QR badge, on p253 Our Church Family (Mathew 8 Dec: removed from the picture pages) */
+/* p253 Our Church Family: two QR codes beside the "Gratefully remembering ..." lines, turned to read with the sideways design
+ (Mathew 8 Dec): the church website on the reading left, the SGMOC Pictures folder on the reading right. No white box -
+ a paper-coloured backing keeps them readable over the leaves. Centres are measured on the 8.5 x 11 page. */
+.page.full-page .pic-qr { position: absolute; z-index: 2; width: 1.2in; height: 1.05in; margin: -0.525in 0 0 -0.6in; transform: rotate(90deg); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.04in; background: #F6EDDE; border-radius: 0.12in; }
+.page.full-page .pic-qr.left { left: calc(2.0in + var(--bleed, 0in)); top: calc(1.95in + var(--bleed, 0in)); }
+.page.full-page .pic-qr.right { left: calc(2.0in + var(--bleed, 0in)); top: calc(9.05in + var(--bleed, 0in)); }
+.page.full-page .pic-qr img { width: 0.8in; height: 0.8in; display: block; }
+.page.full-page .pic-qr span { font-size: 7.5pt; line-height: 1.1; color: var(--maroon); font-weight: 600; letter-spacing: 0.3px; white-space: nowrap; }
 .page.full-page { position: relative; }
-.page.full-page .pic-qr { position: absolute; z-index: 2; right: calc(0.38in + var(--bleed, 0in)); bottom: calc(0.38in + var(--bleed, 0in)); display: flex; flex-direction: column; align-items: center; gap: 0.03in; background: #fff; padding: 0.07in 0.08in 0.05in; border: 1.5px solid var(--gold); border-radius: 4px; }
-.page.full-page .pic-qr img { width: 0.85in; height: 0.85in; display: block; image-rendering: pixelated; }
-.page.full-page .pic-qr span { font-size: 7pt; line-height: 1.1; color: var(--maroon); font-weight: 600; letter-spacing: 0.3px; white-space: nowrap; }
-.page.full-page .pic-qr .pic-qr-link { font-weight: 400; color: #333; }
 .page.m-gallery .pic-qr { bottom: 0.08in; }
 .page.m-gallery .pic-qr.right { right: 0.08in; }
 .page.m-gallery .pic-qr.left { left: 0.08in; }

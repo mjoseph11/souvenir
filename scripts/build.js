@@ -534,7 +534,8 @@ function fullPage(f) {
   const pos = f.pos ? `;object-position:${esc(f.pos)}` : '';
   return `<div class="page full-page"${f.bg ? ` style="background:${esc(f.bg)}"` : ''}>
   <img src="${esc(f.src)}" alt="${esc(f.alt || '')}" style="object-fit:${esc(f.fit || 'cover')}${pos}">${f.qr ? `
-  <div class="pic-qr right"><img src="images/qr/sgmoc-pictures.png" alt="QR code: SGMOC Pictures"><span>Scan for more pictures</span><span class="pic-qr-link">www.sgmoc.org</span></div>` : ''}
+  <div class="pic-qr left"><img src="images/qr/sgmoc-website-clear.png" alt="QR code: www.sgmoc.org"><span>www.sgmoc.org</span></div>
+  <div class="pic-qr right"><img src="images/qr/sgmoc-pictures-clear.png" alt="QR code: SGMOC Pictures"><span>Scan for more pictures</span></div>` : ''}
 </div>
 `;
 }
