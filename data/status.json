@@ -1436,9 +1436,10 @@
     {
       "kind": "question",
       "label": "OUR PARISH: CHARTER FAMILIES",
-      "text": "p43 founding members: Manoj is still verifying three names, and sends the list to the MC and board for review this evening (Manoj DM 27 Nov 11:53 AM) — more corrections applied: Saramma Joseph (27 Nov 4:42 PM), Aleyamma (Alice) Raju (4:44 PM), Susannamma Kurian (5:30 PM), Eliamma Varghese (28 Nov 6:59 AM)",
+      "text": "p43 founding members: Manoj is still verifying three names, and sends the list to the MC and board for review this evening (Manoj DM 27 Nov 11:53 AM) — more corrections applied: Saramma Joseph (27 Nov 4:42 PM), Aleyamma (Alice) Raju (4:44 PM), Susannamma Kurian (5:30 PM), Eliamma Varghese (28 Nov 6:59 AM) Resolved: Mathew 8 Dec, p43 is final.",
       "waiting": "Manoj",
-      "asked": "2026-11-27"
+      "asked": "2026-11-27",
+      "done": "2026-12-08"
     },
     {
       "kind": "missing",
