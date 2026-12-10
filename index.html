@@ -1793,7 +1793,9 @@
   /* Hand-built pages (ministries, history…): wider side margins and the same
      soft paper wash the member text has, so writing never sits on the leaves
      (Community Outreach, 12 Nov). */
-  .inner-page .page-content { padding-left: 0.56in; padding-right: 0.56in; }
+  /* + the bleed in the print file, so the text sits as on the trimmed page and stays
+     inside the cream panel (Manoj 10 Dec: on the print the text ran to the panel's edges). */
+  .inner-page .page-content { padding-left: calc(0.56in + var(--bleed-or-0)); padding-right: calc(0.56in + var(--bleed-or-0)); }
   /* The paper wash behind the text is baked into the page background (page-sample-text.jpg,
      a soft cream panel over the text column). It used to be a blurred box-shadow per
      paragraph, which iPhone's PDF viewer drew as hard pale boxes over headings and footers (16 Nov). */
