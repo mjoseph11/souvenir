@@ -1992,7 +1992,7 @@
     {
       "kind": "question",
       "label": "",
-      "text": "Print file margins (Manoj 10 Dec 11:15 AM, from the sample print): on the hand-built pages (history, ministries, messages) the text ran to the edges of the cream text panel - the print file left out the 0.12in bleed, so text sat 0.44in from the trim instead of 0.56in as on the website. Fixed (commit 3721428), print v133. Also 10 Dec: p116 'Korah, Mani and Dr. George Abraham' kept with the comma - three people (Manoj 8:31 AM, from the 2018 obituary of Annamma Abraham, mother of Mani P. Abraham).",
+      "text": "Print file margins (Manoj 10 Dec 11:15 AM, from the sample print): on the hand-built pages (history, ministries, messages) the text ran to the edges of the cream text panel - the print file left out the 0.12in bleed, so text sat 0.44in from the trim instead of 0.56in as on the website. Fixed (commit 3721428), print v133. A new check (scripts/check-print-margins.js, run with every build, in CI and before every print build) compares every page of the print file with the website; it found the same problem on p15-17 (Vicar, Trustee and Secretary messages), fixed in v134 (commit 64c3f8c). Manoj told in the group to print v134 (same link). Also 10 Dec: p116 'Korah, Mani and Dr. George Abraham' kept with the comma - three people (Manoj 8:31 AM, from the 2018 obituary of Annamma Abraham, mother of Mani P. Abraham).",
       "asked": "2026-12-10",
       "done": "2026-12-10"
     }
