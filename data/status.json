@@ -1988,6 +1988,13 @@
       "label": "",
       "text": "Whole-book review (Opus + Codex, 9 Dec), answers from Manoj (3:40 PM): Thomas Paul was Secretary in 1995 only (p206 now \"Secretary — 1995\"); James (Jimmy) Varughese (pp66, 80) and Sunitha Zacharia (p91) spelled as confirmed. Psalm 89:1, 288 backpacks, Dec 25 first worship and the trustees table stay as they are; p30 unchanged. Princeton (4:10 PM, from Kochamma): Princeton Theological Seminary, not Princeton University; the member page now says Seminary. Neethu Varghese confirmed in the group (5:45 PM, checked with Neethu); p94 now matches pp91-92. Siji John (Manoj, 5:56 PM: officially Siji John); p97 Siji Chacko changed to match pp91, 96, 97 and 100. Still open: Paul Varki Achen 1962/1965.",
       "done": "2026-12-09"
+    },
+    {
+      "kind": "question",
+      "label": "",
+      "text": "Print file margins (Manoj 10 Dec 11:15 AM, from the sample print): on the hand-built pages (history, ministries, messages) the text ran to the edges of the cream text panel - the print file left out the 0.12in bleed, so text sat 0.44in from the trim instead of 0.56in as on the website. Fixed (commit 3721428), print v133. Also 10 Dec: p116 'Korah, Mani and Dr. George Abraham' kept with the comma - three people (Manoj 8:31 AM, from the 2018 obituary of Annamma Abraham, mother of Mani P. Abraham).",
+      "asked": "2026-12-10",
+      "done": "2026-12-10"
     }
   ],
   "acceptedLowres": [
