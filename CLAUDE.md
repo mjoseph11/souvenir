@@ -57,8 +57,9 @@ Bensalem, PA. It is published as a single HTML file (`index.html`), **generated 
 | `scripts/build.js` | Builds index.html: page numbers, PAGE comments, A–Z members, Index pages |
 | `scripts/check-verified.js` | Verified-facts guard (CI). Facts can be scoped to a page label |
 | `scripts/check-layout.js` | Headless-Chrome check for overflow, text under footer, broken/squeezed images, and the same line twice on a page (e.g. the church name under the title and again under the writer's name) |
+| `scripts/check-print-margins.js` | Builds the print file (BLEED=1 → index-print.html) and fails if any page's text sits differently from the website relative to the trimmed page. Side padding must add the bleed: `calc(Xin + var(--bleed, 0in))`, never a fixed inch value in CSS or an inline style (10 Dec: text ran to the edges of the cream panel in print) |
 
-Run after any change: `node scripts/build.js && node scripts/check-verified.js && node scripts/check-layout.js && node scripts/status.js`
+Run after any change: `node scripts/build.js && node scripts/check-verified.js && node scripts/check-layout.js && node scripts/check-print-margins.js && node scripts/status.js`
 
 `status.html` (built by `scripts/status.js`) is the editorial board's open-items page: https://mjoseph11.github.io/souvenir/status.html. Placeholder pages, "Photo" circles and pictures under 150 dpi are found automatically; questions and photos asked for live in `data/status.json` (mark them `"done": "<date>"` rather than deleting).
 

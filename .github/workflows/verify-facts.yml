@@ -26,3 +26,4 @@ jobs:
         run: |
           node scripts/build.js
           node scripts/check-layout.js
+          node scripts/check-print-margins.js
