@@ -9,9 +9,12 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 const out = path.resolve(root, process.argv[2] || '_site');
-// The book itself and the board's open-items page (status.html); compare.html,
+// The full book (index.html, index-print.html) is no longer published: it went for
+// printing on 10 Dec 2026, and the family pages and photos shouldn't stay open to
+// everyone online (Member Pages group 9 Dec; Manoj: "can take down" after printing).
+// The site root gets a short landing page instead (written below). compare.html,
 // preview-style.html and the review pages are dev tools.
-const pages = ['index.html', 'index-print.html', 'status.html', 'how-we-made-it.html', 'soft-copy.html', 'history.html', 'wiki.html'].filter((f) => fs.existsSync(path.join(root, f)));
+const pages = ['status.html', 'how-we-made-it.html', 'soft-copy.html', 'history.html', 'wiki.html'].filter((f) => fs.existsSync(path.join(root, f)));
 
 const decode = (s) => {
   s = s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
@@ -43,5 +46,19 @@ for (const f of files) {
   fs.copyFileSync(src, dst);
   bytes += fs.statSync(src).size;
 }
+fs.writeFileSync(path.join(out, 'index.html'), `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SGMOC Golden Jubilee Souvenir 1976–2026</title>
+<style>body{font-family:Georgia,serif;max-width:36em;margin:3em auto;padding:0 1.2em;color:#2a2a2a;line-height:1.5}
+h1{color:#6B0000;font-weight:normal}a{color:#6B0000}li{margin:.4em 0}</style></head>
+<body><h1>SGMOC Golden Jubilee Souvenir 1976–2026</h1>
+<p>The souvenir has gone to print, so the full book is no longer online.</p>
+<ul>
+<li><a href="history.html">Our History</a></li>
+<li><a href="how-we-made-it.html">How we made the souvenir</a></li>
+</ul>
+<p><a href="https://www.sgmoc.org">St. Gregorios Malankara Orthodox Church</a> · Bensalem, PA</p>
+</body></html>
+`);
 console.log(`✓ ${out}: ${files.size} files, ${(bytes / 1048576).toFixed(1)} MB`);
 if (missing.size) console.log(`  ${missing.size} referenced file(s) not found:\n  ` + [...missing].slice(0, 20).join('\n  '));
